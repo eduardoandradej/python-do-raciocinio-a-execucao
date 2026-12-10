@@ -72,11 +72,10 @@ ls
 
 ```text
 /home/SEU_USUARIO/python-do-raciocinio-a-execucao
-00-boas-vindas              04-operadores                 08-proximos-passos  CLAUDE.md
-01-universo-computacional   05-logica-e-condicionais      AGENTS.md           DISCLAIMER.md
-02-ambiente-de-execucao     06-aplicacoes-praticas        LICENSE             README.md
-03-variaveis-e-tipos        07-conexao-com-dados-e-ia     VALIDACAO.md        ambiente
-assets                      exercicios                    instrutor           ...
+00-boas-vindas             04-operadores                08-proximos-passos  DISCLAIMER.md  VALIDACAO.md
+01-universo-computacional  05-logica-e-condicionais     AGENTS.md           LICENSE        ambiente
+02-ambiente-de-execucao    06-aplicacoes-praticas       CLAUDE.md           README.md      assets
+03-variaveis-e-tipos       07-conexao-com-dados-e-ia    exercicios          instrutor
 ```
 
 `pwd` mostra **onde você está** (*print working directory*). `ls` lista **o que existe ali**. A disposição em colunas varia com a largura da janela.
@@ -157,6 +156,8 @@ Python na Segurança Pública.
 ```
 
 ```diff
+@@ -6,4 +6,4 @@
+ print("Bem-vindos ao universo da programação!")
 -print("Dados, tecnologia e inteligência.")
 +print("Python na Segurança Pública.")
 ```
@@ -166,7 +167,7 @@ Changes not staged for commit:
         modified:   02-ambiente-de-execucao/primeiro_programa.py
 ```
 
-O `git diff` mostra a linha antiga (`-`) e a nova (`+`). O `git status` lista os arquivos modificados. O Git **percebeu** a mudança, mas ainda não a **registrou** no histórico: isso exigiria um *commit*, que fica fora desta aula.
+O `git diff` (trecho acima; o cabeçalho completo também mostra o nome do arquivo) mostra a linha antiga (`-`) e a nova (`+`). O `git status` lista os arquivos modificados. O Git **percebeu** a mudança, mas ainda não a **registrou** no histórico: isso exigiria um *commit*, que fica fora desta aula.
 </details>
 
 ### Passo 7 · Desfazer (para deixar tudo pronto para o próximo módulo)
