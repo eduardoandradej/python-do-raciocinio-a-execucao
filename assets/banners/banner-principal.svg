@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="t d">
+<title id="t">Python — Do Raciocínio à Execução</title>
+<desc id="d">Banner da aula. À esquerda, o título e o subtítulo. À direita, três etapas ligadas por setas: raciocínio humano, instruções em Python e execução no computador.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<defs><linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F2A4A"/><stop offset="1" stop-color="#1E4470"/></linearGradient></defs>
+<rect width="1200" height="360" rx="22" fill="url(#fundo)"/>
+<g opacity="0.08" stroke="#FFFFFF">
+<path d="M0 60 H1200 M0 120 H1200 M0 180 H1200 M0 240 H1200 M0 300 H1200"/>
+<path d="M100 0 V360 M200 0 V360 M300 0 V360 M400 0 V360 M500 0 V360 M600 0 V360 M700 0 V360 M800 0 V360 M900 0 V360 M1000 0 V360 M1100 0 V360"/>
+</g>
+<rect x="56" y="58" width="78" height="8" rx="4" fill="#F2B705"/>
+<text x="56" y="120" class="w" style="font-size:54px;font-weight:800;fill:#FFFFFF">Python</text>
+<text x="56" y="168" style="font-size:34px;font-weight:600;fill:#E2E8F0">Do Raciocínio à Execução</text>
+<text x="56" y="214" style="font-size:17px;fill:#CBD5E1">Uma introdução ao pensamento computacional aplicada</text>
+<text x="56" y="238" style="font-size:17px;fill:#CBD5E1">à Segurança Pública, Dados e Inteligência Artificial</text>
+<rect x="56" y="272" width="430" height="34" rx="17" fill="#1F7A4C"/>
+<text x="271" y="295" class="c" style="font-size:14px;font-weight:600;fill:#FFFFFF">Aula introdutória · 90 minutos · Python 3 · Ubuntu (WSL 2)</text>
+<!-- etapa 1: raciocínio -->
+<g transform="translate(640,92)">
+<rect width="150" height="160" rx="16" fill="#FFFFFF" opacity="0.97"/>
+<circle cx="75" cy="58" r="36" fill="#E8EEF6"/>
+<path d="M75 30 a20 20 0 0 1 12 36 v8 h-24 v-8 a20 20 0 0 1 12 -36z" fill="#F2B705" stroke="#0F2A4A" stroke-width="3"/>
+<rect x="64" y="78" width="22" height="5" rx="2" fill="#0F2A4A"/><rect x="67" y="85" width="16" height="4" rx="2" fill="#0F2A4A"/>
+<path d="M75 74 V58 l-6 -6 M75 58 l6 -6" stroke="#0F2A4A" stroke-width="2" fill="none"/>
+<text x="75" y="120" class="c h3">Raciocínio</text>
+<text x="75" y="142" class="c xs">regras e decisões</text>
+</g>
+<path d="M796 172 H836" stroke="#F2B705" stroke-width="4" marker-end="url(#setaA)"/>
+<!-- etapa 2: instruções -->
+<g transform="translate(842,92)">
+<rect width="150" height="160" rx="16" fill="#FFFFFF" opacity="0.97"/>
+<rect x="38" y="22" width="74" height="74" rx="8" fill="#0F2A4A"/>
+<text x="48" y="46" class="mono" style="font-size:12px;fill:#F2B705">if</text>
+<text x="68" y="46" class="mono" style="font-size:12px;fill:#FFFFFF">ok:</text>
+<text x="56" y="66" class="mono" style="font-size:12px;fill:#86EFAC">print</text>
+<rect x="48" y="78" width="50" height="5" rx="2" fill="#64748B"/>
+<text x="75" y="120" class="c h3">Instruções</text>
+<text x="75" y="142" class="c xs">código Python</text>
+</g>
+<path d="M998 172 H1038" stroke="#F2B705" stroke-width="4" marker-end="url(#setaA)"/>
+<!-- etapa 3: execução -->
+<g transform="translate(1044,92)">
+<rect width="130" height="160" rx="16" fill="#FFFFFF" opacity="0.97"/>
+<rect x="22" y="24" width="86" height="58" rx="6" fill="#0F172A"/>
+<text x="30" y="46" class="mono" style="font-size:12px;fill:#86EFAC">&gt;_ ok</text>
+<rect x="30" y="56" width="40" height="5" rx="2" fill="#86EFAC" opacity="0.6"/>
+<rect x="52" y="82" width="26" height="10" fill="#94A3B8"/>
+<rect x="38" y="92" width="54" height="5" rx="2" fill="#94A3B8"/>
+<text x="65" y="120" class="c h3">Execução</text>
+<text x="65" y="142" class="c xs">resultado</text>
+</g>
+<text x="1144" y="330" class="e" style="font-size:12px;fill:#94A3B8">Material complementar e independente · não oficial · dados fictícios</text>
+</svg>

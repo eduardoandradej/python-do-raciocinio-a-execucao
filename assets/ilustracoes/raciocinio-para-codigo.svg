@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" width="1100" height="360" role="img" aria-labelledby="t d">
+<title id="t">Programar é transformar raciocínio em instruções</title>
+<desc id="d">Quatro etapas: a regra pensada em português ("Se estiver chovendo, levo o guarda-chuva"), a mesma regra escrita em Python, o interpretador Python que lê as instruções e o resultado exibido na tela.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1098" height="358" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="50" class="h2">Programar é transformar raciocínio em instruções que um computador consegue executar</text>
+<g transform="translate(40,90)">
+<rect width="230" height="200" rx="14" fill="#FFF8E1" stroke="#F2B705" stroke-width="2"/>
+<text x="115" y="34" class="c h3">1. Raciocínio humano</text>
+<text x="20" y="80" class="b">"Se estiver chovendo,</text>
+<text x="20" y="104" class="b">levo o guarda-chuva.</text>
+<text x="20" y="128" class="b">Senão, saio sem ele."</text>
+<text x="115" y="178" class="c s">em português, com contexto</text>
+</g>
+<path d="M276 190 H306" stroke="#2F5D8A" stroke-width="3" marker-end="url(#seta)"/>
+<g transform="translate(312,90)">
+<rect width="270" height="200" rx="14" fill="#0F2A4A"/>
+<text x="135" y="34" class="c" style="font-size:16px;font-weight:700;fill:#FFFFFF">2. Instruções em Python</text>
+<text x="18" y="76" class="mono" style="font-size:14px"><tspan fill="#F2B705">if</tspan><tspan fill="#FFFFFF"> esta_chovendo:</tspan></text>
+<text x="18" y="100" xml:space="preserve" class="mono" style="font-size:14px"><tspan fill="#86EFAC">    print</tspan><tspan fill="#FFFFFF">("Levar...")</tspan></text>
+<text x="18" y="124" class="mono" style="font-size:14px"><tspan fill="#F2B705">else</tspan><tspan fill="#FFFFFF">:</tspan></text>
+<text x="18" y="148" xml:space="preserve" class="mono" style="font-size:14px"><tspan fill="#86EFAC">    print</tspan><tspan fill="#FFFFFF">("Sair...")</tspan></text>
+<text x="135" y="182" class="c" style="font-size:13px;fill:#CBD5E1">regras precisas, sem ambiguidade</text>
+</g>
+<path d="M588 190 H618" stroke="#2F5D8A" stroke-width="3" marker-end="url(#seta)"/>
+<g transform="translate(624,90)">
+<rect width="200" height="200" rx="14" fill="#E8EEF6" stroke="#2F5D8A" stroke-width="2"/>
+<text x="100" y="34" class="c h3">3. Interpretador</text>
+<circle cx="100" cy="100" r="36" fill="#2F5D8A"/>
+<g fill="#FFFFFF"><rect x="96" y="56" width="8" height="14"/><rect x="96" y="130" width="8" height="14"/><rect x="56" y="96" width="14" height="8"/><rect x="130" y="96" width="14" height="8"/></g>
+<circle cx="100" cy="100" r="14" fill="#F8FAFC"/>
+<text x="100" y="170" class="c mono" style="font-size:13px">python3</text>
+<text x="100" y="188" class="c s">lê e executa, linha a linha</text>
+</g>
+<path d="M830 190 H860" stroke="#2F5D8A" stroke-width="3" marker-end="url(#seta)"/>
+<g transform="translate(866,90)">
+<rect width="194" height="200" rx="14" fill="#0F172A"/>
+<circle cx="18" cy="18" r="5" fill="#EF4444"/><circle cx="34" cy="18" r="5" fill="#F2B705"/><circle cx="50" cy="18" r="5" fill="#22C55E"/>
+<text x="97" y="58" class="c" style="font-size:16px;font-weight:700;fill:#FFFFFF">4. Resultado</text>
+<text x="16" y="104" class="mono" style="font-size:13px;fill:#94A3B8">$ python3 casa.py</text>
+<text x="16" y="130" class="mono" style="font-size:14px;fill:#86EFAC">Levar guarda-chuva.</text>
+<text x="97" y="182" class="c" style="font-size:13px;fill:#CBD5E1">o computador obedece</text>
+</g>
+<text x="550" y="330" class="c s">O computador não "entende" a situação: ele segue exatamente as instruções. O raciocínio continua sendo humano.</text>
+</svg>
