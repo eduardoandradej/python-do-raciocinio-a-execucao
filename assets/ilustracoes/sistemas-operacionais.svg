@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 470" width="1120" height="470" role="img" aria-labelledby="t d">
+<title id="t">Sistemas operacionais para diferentes necessidades</title>
+<desc id="d">Três grupos: computadores pessoais (Windows, macOS e distribuições Linux), dispositivos móveis (Android e iOS) e servidores (Windows Server e distribuições Linux para servidores). Uma nota explica que "servidor" é uma função: o mesmo Linux pode estar no notebook, no celular e no servidor.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1118" height="468" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Sistemas operacionais: um para cada necessidade</text>
+<!-- pessoal -->
+<g transform="translate(40,76)">
+<rect width="400" height="270" rx="14" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+<text x="20" y="34" class="h3">Uso pessoal e de escritório</text>
+<text x="20" y="54" class="s">notebooks e desktops</text>
+<g transform="translate(30,80)"><rect width="100" height="64" rx="5" fill="#2F5D8A"/><rect x="6" y="6" width="88" height="52" fill="#DCE8F5"/><g fill="#2F5D8A"><rect x="34" y="18" width="14" height="12"/><rect x="52" y="18" width="14" height="12"/><rect x="34" y="34" width="14" height="12"/><rect x="52" y="34" width="14" height="12"/></g><path d="M-8 70 H108 L100 64 H0 z" fill="#64748B"/><text x="50" y="100" class="c" style="font-size:15px;font-weight:700">Windows</text></g>
+<g transform="translate(150,80)"><rect width="100" height="64" rx="5" fill="#64748B"/><rect x="6" y="6" width="88" height="52" fill="#EEF2F6"/><circle cx="50" cy="32" r="12" fill="#94A3B8"/><path d="M-8 70 H108 L100 64 H0 z" fill="#94A3B8"/><text x="50" y="100" class="c" style="font-size:15px;font-weight:700">macOS</text></g>
+<g transform="translate(270,80)"><rect width="100" height="64" rx="5" fill="#1F7A4C"/><rect x="6" y="6" width="88" height="52" fill="#0F172A"/><text x="14" y="28" class="mono" style="font-size:12px;fill:#86EFAC">$ _</text><path d="M-8 70 H108 L100 64 H0 z" fill="#64748B"/><text x="50" y="100" class="c" style="font-size:15px;font-weight:700">Linux</text><text x="50" y="118" class="c xs">Ubuntu, Fedora...</text></g>
+<text x="20" y="236" class="s">Interface gráfica, programas de escritório,</text>
+<text x="20" y="254" class="s">navegador — e também desenvolvimento.</text>
+</g>
+<!-- movel -->
+<g transform="translate(460,76)">
+<rect width="230" height="270" rx="14" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+<text x="20" y="34" class="h3">Dispositivos móveis</text>
+<text x="20" y="54" class="s">celulares e tablets</text>
+<g transform="translate(36,74)"><rect width="56" height="100" rx="10" fill="#1F7A4C"/><rect x="5" y="12" width="46" height="74" rx="3" fill="#E8F5EE"/><circle cx="28" cy="93" r="3" fill="#E8F5EE"/><text x="28" y="124" class="c" style="font-size:15px;font-weight:700">Android</text></g>
+<g transform="translate(136,74)"><rect width="56" height="100" rx="10" fill="#475569"/><rect x="5" y="12" width="46" height="74" rx="3" fill="#EEF2F6"/><rect x="20" y="4" width="16" height="4" rx="2" fill="#EEF2F6"/><text x="28" y="124" class="c" style="font-size:15px;font-weight:700">iOS</text></g>
+<text x="20" y="236" class="s">Toque, bateria, câmera,</text>
+<text x="20" y="254" class="s">aplicativos de loja.</text>
+</g>
+<!-- servidores -->
+<g transform="translate(710,76)">
+<rect width="370" height="270" rx="14" fill="#FFFFFF" stroke="#0F2A4A" stroke-width="2"/>
+<text x="20" y="34" class="h3">Servidores</text>
+<text x="20" y="54" class="s">prestam serviços a outros computadores</text>
+<g transform="translate(30,74)"><rect width="90" height="104" rx="6" fill="#0F2A4A"/><g fill="#2F5D8A"><rect x="8" y="10" width="74" height="20" rx="3"/><rect x="8" y="40" width="74" height="20" rx="3"/><rect x="8" y="70" width="74" height="20" rx="3"/></g><g fill="#86EFAC"><circle cx="70" cy="20" r="3"/><circle cx="70" cy="50" r="3"/><circle cx="70" cy="80" r="3"/></g></g>
+<text x="140" y="100" style="font-size:15px;font-weight:700">Windows Server</text>
+<text x="140" y="128" style="font-size:15px;font-weight:700">Linux para servidores</text>
+<text x="140" y="148" class="xs">Ubuntu Server, Debian,</text>
+<text x="140" y="164" class="xs">Red Hat Enterprise Linux...</text>
+<text x="20" y="236" class="s">Sites, sistemas institucionais, bancos de dados.</text>
+<text x="20" y="254" class="s">Normalmente sem tela, acessados pela rede.</text>
+</g>
+<rect x="40" y="366" width="1040" height="80" rx="12" fill="#FFF8E1" stroke="#F2B705" stroke-width="2"/>
+<text x="60" y="396" style="font-size:15px;font-weight:700">"Servidor" é uma função, não um tipo de caixa.</text>
+<text x="60" y="420" class="s">Um notebook pode atuar como servidor; um servidor pode ser uma máquina virtual na nuvem. O Linux está no seu notebook (ou no WSL),</text>
+<text x="60" y="438" class="s">no núcleo do Android e na maioria dos servidores da internet. Escolhe-se o sistema pela necessidade, não por "superioridade".</text>
+</svg>

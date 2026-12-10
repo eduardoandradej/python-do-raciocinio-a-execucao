@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-labelledby="t d">
+<title id="t">Operadores aritméticos e de comparação</title>
+<desc id="d">Primeira linha, operadores aritméticos que produzem números: soma (30 + 5 = 35), subtração (30 - 18 = 12), multiplicação (4 * 3 = 12) e divisão (450 / 12 = 37.5). Segunda linha, operadores de comparação que produzem True ou False: maior que, menor ou igual, igual e diferente, aplicados a pendentes = 12.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1198" height="428" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Operadores: calcular e comparar</text>
+<text x="40" y="84" style="font-size:15px;font-weight:700;fill:#2F5D8A">Aritméticos → o resultado é um NÚMERO</text>
+<g transform="translate(40,98)">
+<rect width="172" height="124" rx="12" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+<circle cx="34" cy="34" r="22" fill="#2F5D8A"/><text x="34" y="42" class="c mono" style="font-size:20px;font-weight:800;fill:#FFFFFF">+</text>
+<text x="66" y="40" style="font-size:14px;font-weight:700">soma</text>
+<text x="14" y="84" class="mono" style="font-size:14px">30 + 5</text>
+<text x="14" y="108" class="mono" style="font-size:14px;font-weight:700;fill:#2F5D8A">→ 35</text>
+</g>
+<g transform="translate(226,98)">
+<rect width="172" height="124" rx="12" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+<circle cx="34" cy="34" r="22" fill="#2F5D8A"/><text x="34" y="42" class="c mono" style="font-size:20px;font-weight:800;fill:#FFFFFF">-</text>
+<text x="66" y="40" style="font-size:14px;font-weight:700">subtração</text>
+<text x="14" y="84" class="mono" style="font-size:14px">30 - 18</text>
+<text x="14" y="108" class="mono" style="font-size:14px;font-weight:700;fill:#2F5D8A">→ 12</text>
+</g>
+<g transform="translate(412,98)">
+<rect width="172" height="124" rx="12" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+<circle cx="34" cy="34" r="22" fill="#2F5D8A"/><text x="34" y="42" class="c mono" style="font-size:20px;font-weight:800;fill:#FFFFFF">*</text>
+<text x="66" y="40" style="font-size:14px;font-weight:700">multiplicação</text>
+<text x="14" y="84" class="mono" style="font-size:14px">4 * 3</text>
+<text x="14" y="108" class="mono" style="font-size:14px;font-weight:700;fill:#2F5D8A">→ 12</text>
+</g>
+<g transform="translate(598,98)">
+<rect width="172" height="124" rx="12" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+<circle cx="34" cy="34" r="22" fill="#2F5D8A"/><text x="34" y="42" class="c mono" style="font-size:20px;font-weight:800;fill:#FFFFFF">/</text>
+<text x="66" y="40" style="font-size:14px;font-weight:700">divisão</text>
+<text x="14" y="84" class="mono" style="font-size:14px">450 / 12</text>
+<text x="14" y="108" class="mono" style="font-size:14px;font-weight:700;fill:#2F5D8A">→ 37.5</text>
+</g>
+<g transform="translate(800,98)">
+<rect width="360" height="124" rx="12" fill="#E8EEF6"/>
+<text x="20" y="34" style="font-size:14px;font-weight:700">No dia a dia</text>
+<text x="20" y="60" class="s">pendentes = recebidos - processados</text>
+<text x="20" y="82" class="s">tempo_medio = minutos / atendimentos</text>
+<text x="20" y="104" class="s">percentual = feitos / total * 100</text>
+</g>
+<text x="40" y="262" style="font-size:15px;font-weight:700;fill:#1F7A4C">Comparação → o resultado é True ou False (com pendentes = 12)</text>
+<g transform="translate(40,276)">
+<rect width="172" height="124" rx="12" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+<circle cx="34" cy="34" r="22" fill="#1F7A4C"/><text x="34" y="42" class="c mono" style="font-size:20px;font-weight:800;fill:#FFFFFF">&gt;</text>
+<text x="66" y="40" style="font-size:14px;font-weight:700">maior que</text>
+<text x="14" y="84" class="mono" style="font-size:14px">pendentes &gt; 10</text>
+<text x="14" y="108" class="mono" style="font-size:14px;font-weight:700;fill:#1F7A4C">→ True</text>
+</g>
+<g transform="translate(226,276)">
+<rect width="172" height="124" rx="12" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+<circle cx="34" cy="34" r="22" fill="#1F7A4C"/><text x="34" y="42" class="c mono" style="font-size:20px;font-weight:800;fill:#FFFFFF">&lt;=</text>
+<text x="66" y="40" style="font-size:14px;font-weight:700">menor ou igual</text>
+<text x="14" y="84" class="mono" style="font-size:14px">pendentes &lt;= 5</text>
+<text x="14" y="108" class="mono" style="font-size:14px;font-weight:700;fill:#1F7A4C">→ False</text>
+</g>
+<g transform="translate(412,276)">
+<rect width="172" height="124" rx="12" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+<circle cx="34" cy="34" r="22" fill="#1F7A4C"/><text x="34" y="42" class="c mono" style="font-size:20px;font-weight:800;fill:#FFFFFF">==</text>
+<text x="66" y="40" style="font-size:14px;font-weight:700">igual a</text>
+<text x="14" y="84" class="mono" style="font-size:14px">pendentes == 0</text>
+<text x="14" y="108" class="mono" style="font-size:14px;font-weight:700;fill:#1F7A4C">→ False</text>
+</g>
+<g transform="translate(598,276)">
+<rect width="172" height="124" rx="12" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+<circle cx="34" cy="34" r="22" fill="#1F7A4C"/><text x="34" y="42" class="c mono" style="font-size:20px;font-weight:800;fill:#FFFFFF">!=</text>
+<text x="66" y="40" style="font-size:14px;font-weight:700">diferente de</text>
+<text x="14" y="84" class="mono" style="font-size:14px">pendentes != 0</text>
+<text x="14" y="108" class="mono" style="font-size:14px;font-weight:700;fill:#1F7A4C">→ True</text>
+</g>
+<g transform="translate(800,276)">
+<rect width="360" height="124" rx="12" fill="#E8F5EE"/>
+<text x="20" y="34" style="font-size:14px;font-weight:700">Por que isso importa?</text>
+<text x="20" y="60" class="s">Toda comparação é uma pergunta de sim/não.</text>
+<text x="20" y="82" class="s">E é com True/False que o programa</text>
+<text x="20" y="104" class="s">decide o que fazer (próximo módulo).</text>
+</g>
+</svg>

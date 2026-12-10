@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 330" width="1120" height="330" role="img" aria-labelledby="t d">
+<title id="t">Git e GitHub não são a mesma coisa</title>
+<desc id="d">À esquerda, o Git: uma ferramenta instalada no computador que registra o histórico de versões dos arquivos, comparável a um livro de protocolo. À direita, o GitHub: um site que hospeda repositórios Git e permite compartilhá-los, comparável a um arquivo central compartilhado. Entre os dois, setas indicam git clone (baixar) e git push (enviar).</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1118" height="328" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Git ≠ GitHub</text>
+<g transform="translate(40,74)">
+<rect width="430" height="224" rx="14" fill="#E8F5EE" stroke="#1F7A4C" stroke-width="2"/>
+<text x="24" y="38" style="font-size:22px;font-weight:800;fill:#1F7A4C">Git</text>
+<text x="24" y="64" class="b" style="font-weight:600">ferramenta instalada no seu computador</text>
+<text x="24" y="92" class="s">• registra cada versão dos arquivos</text>
+<text x="24" y="112" class="s">• quem alterou, o quê e quando</text>
+<text x="24" y="132" class="s">• funciona sem internet</text>
+<rect x="24" y="152" width="382" height="52" rx="8" fill="#FFFFFF"/>
+<text x="40" y="176" style="font-size:13px;font-weight:700">Analogia: o livro de protocolo</text>
+<text x="40" y="194" class="xs">cada registro com data, autor e descrição</text>
+</g>
+<g transform="translate(470,120)">
+<path d="M20 40 H160" stroke="#2F5D8A" stroke-width="3" marker-start="url(#seta)"/>
+<text x="90" y="30" class="c xs" style="font-weight:700;fill:#2F5D8A">git clone (baixar)</text>
+<path d="M20 100 H160" stroke="#1F7A4C" stroke-width="3" marker-end="url(#setaV)"/>
+<text x="90" y="126" class="c xs" style="font-weight:700;fill:#1F7A4C">git push (enviar)</text>
+</g>
+<g transform="translate(650,74)">
+<rect width="430" height="224" rx="14" fill="#E8EEF6" stroke="#2F5D8A" stroke-width="2"/>
+<text x="24" y="38" style="font-size:22px;font-weight:800;fill:#2F5D8A">GitHub</text>
+<text x="24" y="64" class="b" style="font-weight:600">site (serviço) que hospeda repositórios Git</text>
+<text x="24" y="92" class="s">• guarda uma cópia na internet</text>
+<text x="24" y="112" class="s">• mostra Markdown, imagens e diagramas</text>
+<text x="24" y="132" class="s">• permite compartilhar e colaborar</text>
+<rect x="24" y="152" width="382" height="52" rx="8" fill="#FFFFFF"/>
+<text x="40" y="176" style="font-size:13px;font-weight:700">Analogia: o arquivo central compartilhado</text>
+<text x="40" y="194" class="xs">onde a equipe consulta a versão oficial</text>
+</g>
+</svg>

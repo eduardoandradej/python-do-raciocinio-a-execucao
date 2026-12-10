@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t d">
+<title id="t">Analogia dos recipientes para tipos de dados</title>
+<desc id="d">Seis recipientes etiquetados representam tipos de dados: tonel de água com 15 baldes contados (int, número inteiro); recipiente de combustível com 12,5 litros (float, número decimal); caixa de documentos com a etiqueta Unidade Alfa (str, texto); interruptor ligado ou desligado (bool, verdadeiro ou falso); recipiente vazio aguardando conteúdo (None, ausência de valor); e um tonel de óleo ao lado de um de água com aviso de não misturar, representando que tipos diferentes não se combinam automaticamente.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1198" height="498" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Cada conteúdo tem suas características — e admite operações diferentes</text>
+<text x="40" y="74" class="s">A etiqueta é o NOME da variável; o conteúdo é o VALOR; o tipo de recipiente é o TIPO do dado.</text>
+<!-- 1 água int -->
+<g transform="translate(40,100)">
+<path d="M30 40 h110 v130 q0 14 -14 14 h-82 q-14 0 -14 -14z" fill="#DBEAFE" stroke="#2F5D8A" stroke-width="3"/>
+<path d="M33 90 h104 v80 q0 11 -11 11 h-82 q-11 0 -11 -11z" fill="#60A5FA"/>
+<ellipse cx="85" cy="40" rx="55" ry="10" fill="#EFF6FF" stroke="#2F5D8A" stroke-width="3"/>
+<text x="85" y="145" class="c" style="font-size:26px;font-weight:800;fill:#FFFFFF">15</text>
+<g transform="translate(0,196)"><rect width="170" height="26" rx="13" fill="#2F5D8A"/><text x="85" y="18" class="c mono" style="font-size:12px;fill:#FFFFFF">quantidade_ocorrencias</text></g>
+<text x="85" y="250" class="c" style="font-size:18px;font-weight:800;fill:#2F5D8A">int</text>
+<text x="85" y="272" class="c s">tonel de água: contado</text>
+<text x="85" y="290" class="c s">em unidades inteiras</text>
+<text x="85" y="314" class="c xs">somar · subtrair · comparar</text>
+</g>
+<!-- 2 combustível float -->
+<g transform="translate(232,100)">
+<path d="M44 50 h70 l18 18 v104 q0 12 -12 12 h-76 q-12 0 -12 -12 v-110 q0 -12 12 -12z" fill="#FEF3C7" stroke="#C99400" stroke-width="3"/>
+<rect x="56" y="34" width="26" height="16" rx="3" fill="#C99400"/>
+<rect x="44" y="110" width="76" height="62" fill="#F2B705"/>
+<path d="M126 80 v86" stroke="#0F172A" stroke-width="2"/><path d="M120 90 h12 M122 110 h8 M120 130 h12 M122 150 h8" stroke="#0F172A" stroke-width="2"/>
+<text x="82" y="150" class="c" style="font-size:22px;font-weight:800;fill:#0F172A">12.5</text>
+<g transform="translate(0,196)"><rect width="170" height="26" rx="13" fill="#C99400"/><text x="85" y="18" class="c mono" style="font-size:12px;fill:#FFFFFF">distancia_km</text></g>
+<text x="85" y="250" class="c" style="font-size:18px;font-weight:800;fill:#C99400">float</text>
+<text x="85" y="272" class="c s">combustível: medido,</text>
+<text x="85" y="290" class="c s">admite frações</text>
+<text x="85" y="314" class="c xs">médias · percentuais</text>
+</g>
+<!-- 3 caixa str -->
+<g transform="translate(424,100)">
+<path d="M20 80 l20 -26 h90 l20 26z" fill="#B45309"/>
+<rect x="20" y="80" width="130" height="100" rx="4" fill="#D97706" stroke="#92400E" stroke-width="3"/>
+<rect x="34" y="62" width="40" height="30" fill="#FFFFFF" stroke="#94A3B8" transform="rotate(-6 54 77)"/>
+<rect x="80" y="60" width="40" height="30" fill="#FFFFFF" stroke="#94A3B8" transform="rotate(5 100 75)"/>
+<rect x="38" y="108" width="94" height="40" rx="4" fill="#FFFFFF"/>
+<text x="85" y="133" class="c" style="font-size:13px;font-weight:700">"Unidade Alfa"</text>
+<g transform="translate(0,196)"><rect width="170" height="26" rx="13" fill="#92400E"/><text x="85" y="18" class="c mono" style="font-size:12px;fill:#FFFFFF">unidade</text></g>
+<text x="85" y="250" class="c" style="font-size:18px;font-weight:800;fill:#92400E">str</text>
+<text x="85" y="272" class="c s">caixa de documentos:</text>
+<text x="85" y="290" class="c s">textos e identificadores</text>
+<text x="85" y="314" class="c xs">juntar · buscar · comparar</text>
+</g>
+<!-- 4 interruptor bool -->
+<g transform="translate(616,100)">
+<rect x="40" y="50" width="90" height="130" rx="12" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="3"/>
+<rect x="64" y="70" width="42" height="90" rx="21" fill="#1F7A4C"/>
+<circle cx="85" cy="93" r="16" fill="#FFFFFF"/>
+<text x="85" y="150" class="c" style="font-size:12px;font-weight:700;fill:#FFFFFF">ON</text>
+<g transform="translate(0,196)"><rect width="170" height="26" rx="13" fill="#1F7A4C"/><text x="85" y="18" class="c mono" style="font-size:12px;fill:#FFFFFF">documentacao_completa</text></g>
+<text x="85" y="250" class="c" style="font-size:18px;font-weight:800;fill:#1F7A4C">bool</text>
+<text x="85" y="272" class="c s">interruptor: só dois</text>
+<text x="85" y="290" class="c s">estados — True / False</text>
+<text x="85" y="314" class="c xs">decidir com if</text>
+</g>
+<!-- 5 vazio None -->
+<g transform="translate(808,100)">
+<path d="M30 40 h110 v130 q0 14 -14 14 h-82 q-14 0 -14 -14z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="3" stroke-dasharray="8 6"/>
+<ellipse cx="85" cy="40" rx="55" ry="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="3"/>
+<text x="85" y="120" class="c" style="font-size:16px;font-weight:700;fill:#64748B">vazio</text>
+<text x="85" y="140" class="c xs">aguardando</text>
+<g transform="translate(0,196)"><rect width="170" height="26" rx="13" fill="#64748B"/><text x="85" y="18" class="c mono" style="font-size:12px;fill:#FFFFFF">resultado_pendente</text></g>
+<text x="85" y="250" class="c" style="font-size:18px;font-weight:800;fill:#64748B">None</text>
+<text x="85" y="272" class="c s">recipiente reservado,</text>
+<text x="85" y="290" class="c s">ainda sem conteúdo</text>
+<text x="85" y="314" class="c xs">verificar se já existe valor</text>
+</g>
+<!-- 6 óleo x água -->
+<g transform="translate(1000,100)">
+<path d="M8 60 h66 v110 q0 10 -10 10 h-46 q-10 0 -10 -10z" fill="#60A5FA" stroke="#2F5D8A" stroke-width="3"/>
+<path d="M96 60 h66 v110 q0 10 -10 10 h-46 q-10 0 -10 -10z" fill="#A16207" stroke="#713F12" stroke-width="3"/>
+<text x="41" y="130" class="c" style="font-size:16px;font-weight:800;fill:#FFFFFF">10</text>
+<text x="129" y="130" class="c" style="font-size:16px;font-weight:800;fill:#FFFFFF">"10"</text>
+<circle cx="85" cy="40" r="20" fill="#DC2626"/><path d="M72 40 h26" stroke="#FFFFFF" stroke-width="5"/>
+<text x="85" y="232" class="c" style="font-size:15px;font-weight:800;fill:#DC2626">não misture</text>
+<text x="85" y="254" class="c mono" style="font-size:13px">10 + "10"</text>
+<text x="85" y="272" class="c s">gera erro (TypeError)</text>
+<text x="85" y="296" class="c xs">converta antes:</text>
+<text x="85" y="314" class="c mono" style="font-size:12px">10 + int("10")</text>
+</g>
+<rect x="40" y="430" width="1120" height="48" rx="10" fill="#FFF8E1"/>
+<text x="600" y="452" class="c s"><tspan style="font-weight:700;fill:#0F172A">Limite da analogia:</tspan> a memória não tem "tonéis". Em Python, a variável é uma etiqueta que aponta para um valor,</text>
+<text x="600" y="470" class="c s">e a mesma etiqueta pode passar a apontar para um valor de outro tipo. Ex.: x = 10 e depois x = "dez".</text>
+</svg>

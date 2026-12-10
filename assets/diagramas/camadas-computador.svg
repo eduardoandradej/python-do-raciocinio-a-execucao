@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-labelledby="t d">
+<title id="t">Camadas de um computador</title>
+<desc id="d">Cinco camadas empilhadas, de cima para baixo: usuário, aplicações, sistema operacional, kernel e hardware. Uma seta descendo indica o pedido do usuário e uma seta subindo indica a resposta.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="958" height="498" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="46" class="h2">Do clique ao processador: as camadas de um computador</text>
+<rect x="60" y="72" width="640" height="64" rx="12" fill="#F2B705"/>
+<text x="84" y="100" style="font-size:17px;font-weight:700;fill:#0F172A">Usuário</text>
+<text x="84" y="122" style="font-size:13px;fill:#0F172A;opacity:0.9">você: clica, digita, lê o resultado</text>
+<text x="680" y="110" class="e" style="font-size:13px;font-weight:600;fill:#0F172A">pessoa</text>
+<rect x="60" y="146" width="640" height="64" rx="12" fill="#1F7A4C"/>
+<text x="84" y="174" style="font-size:17px;font-weight:700;fill:#FFFFFF">Aplicações</text>
+<text x="84" y="196" style="font-size:13px;fill:#FFFFFF;opacity:0.9">programas que resolvem tarefas</text>
+<text x="680" y="184" class="e" style="font-size:13px;font-weight:600;fill:#FFFFFF">navegador · planilha · Python</text>
+<rect x="60" y="220" width="640" height="64" rx="12" fill="#2F5D8A"/>
+<text x="84" y="248" style="font-size:17px;font-weight:700;fill:#FFFFFF">Sistema operacional</text>
+<text x="84" y="270" style="font-size:13px;fill:#FFFFFF;opacity:0.9">organiza arquivos, janelas, usuários e programas</text>
+<text x="680" y="258" class="e" style="font-size:13px;font-weight:600;fill:#FFFFFF">Windows · Linux · macOS</text>
+<rect x="60" y="294" width="640" height="64" rx="12" fill="#1E3A5F"/>
+<text x="84" y="322" style="font-size:17px;font-weight:700;fill:#FFFFFF">Kernel (núcleo)</text>
+<text x="84" y="344" style="font-size:13px;fill:#FFFFFF;opacity:0.9">parte central do SO: conversa diretamente com o hardware</text>
+<text x="680" y="332" class="e" style="font-size:13px;font-weight:600;fill:#FFFFFF">memória · processos · dispositivos</text>
+<rect x="60" y="368" width="640" height="64" rx="12" fill="#475569"/>
+<text x="84" y="396" style="font-size:17px;font-weight:700;fill:#FFFFFF">Hardware</text>
+<text x="84" y="418" style="font-size:13px;fill:#FFFFFF;opacity:0.9">a parte física</text>
+<text x="680" y="406" class="e" style="font-size:13px;font-weight:600;fill:#FFFFFF">processador · RAM · disco · rede</text>
+<path d="M745 80 V420" stroke="#2F5D8A" stroke-width="4" marker-end="url(#seta)"/>
+<text x="760" y="200" style="font-size:14px;font-weight:700;fill:#2F5D8A">pedido</text>
+<text x="760" y="220" class="s">"abrir arquivo"</text>
+<path d="M880 420 V80" stroke="#1F7A4C" stroke-width="4" marker-end="url(#setaV)"/>
+<text x="865" y="300" class="e" style="font-size:14px;font-weight:700;fill:#1F7A4C">resposta</text>
+<text x="865" y="320" class="e s">arquivo na tela</text>
+<text x="40" y="470" class="s">Cada camada só precisa saber "conversar" com a vizinha. O Python é uma aplicação: ele pede ao sistema operacional, que pede ao hardware.</text>
+</svg>

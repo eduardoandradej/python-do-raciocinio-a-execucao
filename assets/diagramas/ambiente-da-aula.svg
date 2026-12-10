@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 540" width="1160" height="540" role="img" aria-labelledby="t d">
+<title id="t">O ambiente de execução usado na aula</title>
+<desc id="d">O computador do instrutor roda Windows. Dentro dele, o WSL 2 executa o Ubuntu. No Ubuntu, o terminal com o shell bash dá acesso ao Git, ao Python 3 e à pasta do repositório local. À direita, o navegador mostra o repositório no GitHub, projetado para a turma. Uma seta mostra que o git clone copia o repositório do GitHub para o Ubuntu, e outra mostra que o python3 executa os arquivos da pasta local.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1158" height="538" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Nosso ambiente: o GitHub para acompanhar, o Ubuntu para executar</text>
+<!-- Windows -->
+<rect x="40" y="76" width="680" height="430" rx="14" fill="#DCE8F5" stroke="#2F5D8A" stroke-width="2"/>
+<g transform="translate(60,92)" fill="#2F5D8A"><rect width="12" height="12"/><rect x="14" width="12" height="12"/><rect y="14" width="12" height="12"/><rect x="14" y="14" width="12" height="12"/></g>
+<text x="98" y="112" style="font-size:17px;font-weight:700;fill:#0F2A4A">Computador do instrutor — Windows</text>
+<text x="700" y="112" class="e s">sistema operacional principal</text>
+<!-- WSL -->
+<rect x="64" y="130" width="632" height="356" rx="12" fill="#FFF8E1" stroke="#C99400" stroke-width="2"/>
+<text x="84" y="158" style="font-size:16px;font-weight:700;fill:#0F2A4A">WSL 2</text>
+<text x="140" y="158" class="s">— Subsistema do Windows para Linux (uma VM leve, integrada)</text>
+<!-- Ubuntu -->
+<rect x="84" y="174" width="592" height="292" rx="12" fill="#FFFFFF" stroke="#C2410C" stroke-width="2"/>
+<circle cx="110" cy="200" r="11" fill="#E95420"/><circle cx="110" cy="200" r="5" fill="#FFFFFF"/>
+<text x="130" y="206" style="font-size:16px;font-weight:700;fill:#0F2A4A">Ubuntu (Linux)</text>
+<!-- terminal -->
+<rect x="104" y="222" width="552" height="140" rx="8" fill="#0F172A"/>
+<circle cx="120" cy="236" r="4" fill="#EF4444"/><circle cx="134" cy="236" r="4" fill="#F2B705"/><circle cx="148" cy="236" r="4" fill="#22C55E"/>
+<text x="380" y="240" class="c" style="font-size:12px;fill:#94A3B8">Terminal — shell bash</text>
+<text x="120" y="268" class="mono" style="font-size:13px;fill:#86EFAC">$ <tspan fill="#FFFFFF">git clone https://github.com/.../python-do-raciocinio-a-execucao</tspan></text>
+<text x="120" y="292" class="mono" style="font-size:13px;fill:#86EFAC">$ <tspan fill="#FFFFFF">cd python-do-raciocinio-a-execucao/02-ambiente-de-execucao</tspan></text>
+<text x="120" y="316" class="mono" style="font-size:13px;fill:#86EFAC">$ <tspan fill="#FFFFFF">python3 primeiro_programa.py</tspan></text>
+<text x="120" y="340" class="mono" style="font-size:13px;fill:#F2B705">Bem-vindos ao universo da programação!</text>
+<!-- tools -->
+<g transform="translate(104,378)">
+<rect width="170" height="72" rx="10" fill="#E8F5EE" stroke="#1F7A4C"/><text x="85" y="30" class="c" style="font-size:15px;font-weight:700">Git</text><text x="85" y="52" class="c xs">controla versões</text>
+<rect x="191" width="170" height="72" rx="10" fill="#E8EEF6" stroke="#2F5D8A"/><text x="276" y="30" class="c" style="font-size:15px;font-weight:700">Python 3</text><text x="276" y="52" class="c xs">interpreta e executa</text>
+<rect x="382" width="170" height="72" rx="10" fill="#F1F5F9" stroke="#64748B"/><text x="467" y="30" class="c" style="font-size:15px;font-weight:700">Pasta local</text><text x="467" y="52" class="c xs">cópia do repositório</text>
+</g>
+<!-- GitHub -->
+<rect x="790" y="120" width="330" height="270" rx="12" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+<rect x="790" y="120" width="330" height="36" rx="12" fill="#0F172A"/><rect x="790" y="140" width="330" height="16" fill="#0F172A"/>
+<rect x="808" y="128" width="294" height="20" rx="10" fill="#334155"/>
+<text x="822" y="143" class="mono" style="font-size:11px;fill:#E2E8F0">github.com/.../python-do-raciocinio...</text>
+<rect x="808" y="172" width="294" height="54" rx="6" fill="#0F2A4A"/>
+<text x="822" y="204" style="font-size:14px;font-weight:700;fill:#FFFFFF">Python — Do Raciocínio à Execução</text>
+<rect x="808" y="238" width="140" height="10" rx="3" fill="#2F5D8A"/>
+<rect x="808" y="256" width="294" height="8" rx="3" fill="#CBD5E1"/><rect x="808" y="270" width="260" height="8" rx="3" fill="#CBD5E1"/>
+<rect x="808" y="290" width="294" height="44" rx="6" fill="#E8F5EE"/>
+<path d="M830 304 l14 8 l-14 8 z" fill="#1F7A4C"/><text x="856" y="317" style="font-size:12px;fill:#0F172A">diagramas, códigos e exercícios</text>
+<text x="955" y="372" class="c" style="font-size:15px;font-weight:700;fill:#0F2A4A">GitHub no navegador</text>
+<text x="955" y="414" class="c s">site que hospeda o repositório</text>
+<text x="955" y="434" class="c s">e que a turma acompanha</text>
+<text x="955" y="454" class="c s">(projetado na tela)</text>
+<path d="M786 250 C 740 250 740 268 702 268" stroke="#1F7A4C" stroke-width="3" fill="none" marker-end="url(#setaV)"/>
+<text x="746" y="290" class="c xs" style="font-weight:700;fill:#1F7A4C">git clone</text>
+</svg>

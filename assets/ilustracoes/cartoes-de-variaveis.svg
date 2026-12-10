@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-labelledby="t d">
+<title id="t">Cartões de variáveis: nome, valor, tipo e uso</title>
+<desc id="d">Cinco cartões. quantidade_ocorrencias vale 15, tipo int, usado para contar e somar. distancia_km vale 12.5, tipo float, usado para medidas e médias. unidade vale "Unidade Alfa", tipo str, usado para nomes e identificadores. documentacao_completa vale True, tipo bool, usado para decidir com if. resultado_pendente vale None, tipo NoneType, indica que ainda não há valor.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1198" height="348" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Cartões de variáveis</text>
+<text x="290" y="48" class="s">cada variável tem um nome, aponta para um valor, e esse valor tem um tipo</text>
+<g transform="translate(40,80)">
+<rect width="212" height="230" rx="14" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+<rect width="212" height="46" rx="14" fill="#2F5D8A"/><rect y="30" width="212" height="16" fill="#2F5D8A"/>
+<text x="106" y="29" class="c mono" style="font-size:12px;fill:#FFFFFF">quantidade_ocorrencias</text>
+<text x="16" y="74" class="xs" style="font-weight:700">VALOR</text>
+<text x="106" y="108" class="c mono" style="font-size:22px;font-weight:700">15</text>
+<text x="16" y="140" class="xs" style="font-weight:700">TIPO</text>
+<text x="196" y="140" class="e mono" style="font-size:15px;font-weight:700;fill:#2F5D8A">int</text>
+<path d="M16 154 H196" stroke="#E2E8F0"/>
+<text x="16" y="176" class="xs" style="font-weight:700">POSSO USAR PARA</text>
+<text x="16" y="198" class="s">contar, somar,</text>
+<text x="16" y="216" class="s">comparar quantidades</text>
+</g>
+<g transform="translate(264,80)">
+<rect width="212" height="230" rx="14" fill="#FFFFFF" stroke="#C99400" stroke-width="2"/>
+<rect width="212" height="46" rx="14" fill="#C99400"/><rect y="30" width="212" height="16" fill="#C99400"/>
+<text x="106" y="29" class="c mono" style="font-size:12px;fill:#FFFFFF">distancia_km</text>
+<text x="16" y="74" class="xs" style="font-weight:700">VALOR</text>
+<text x="106" y="108" class="c mono" style="font-size:22px;font-weight:700">12.5</text>
+<text x="16" y="140" class="xs" style="font-weight:700">TIPO</text>
+<text x="196" y="140" class="e mono" style="font-size:15px;font-weight:700;fill:#C99400">float</text>
+<path d="M16 154 H196" stroke="#E2E8F0"/>
+<text x="16" y="176" class="xs" style="font-weight:700">POSSO USAR PARA</text>
+<text x="16" y="198" class="s">medidas, médias,</text>
+<text x="16" y="216" class="s">percentuais</text>
+</g>
+<g transform="translate(488,80)">
+<rect width="212" height="230" rx="14" fill="#FFFFFF" stroke="#92400E" stroke-width="2"/>
+<rect width="212" height="46" rx="14" fill="#92400E"/><rect y="30" width="212" height="16" fill="#92400E"/>
+<text x="106" y="29" class="c mono" style="font-size:12px;fill:#FFFFFF">unidade</text>
+<text x="16" y="74" class="xs" style="font-weight:700">VALOR</text>
+<text x="106" y="108" class="c mono" style="font-size:22px;font-weight:700">"Unidade Alfa"</text>
+<text x="16" y="140" class="xs" style="font-weight:700">TIPO</text>
+<text x="196" y="140" class="e mono" style="font-size:15px;font-weight:700;fill:#92400E">str</text>
+<path d="M16 154 H196" stroke="#E2E8F0"/>
+<text x="16" y="176" class="xs" style="font-weight:700">POSSO USAR PARA</text>
+<text x="16" y="198" class="s">nomes, descrições,</text>
+<text x="16" y="216" class="s">protocolos, matrículas</text>
+</g>
+<g transform="translate(712,80)">
+<rect width="212" height="230" rx="14" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+<rect width="212" height="46" rx="14" fill="#1F7A4C"/><rect y="30" width="212" height="16" fill="#1F7A4C"/>
+<text x="106" y="29" class="c mono" style="font-size:12px;fill:#FFFFFF">documentacao_completa</text>
+<text x="16" y="74" class="xs" style="font-weight:700">VALOR</text>
+<text x="106" y="108" class="c mono" style="font-size:22px;font-weight:700">True</text>
+<text x="16" y="140" class="xs" style="font-weight:700">TIPO</text>
+<text x="196" y="140" class="e mono" style="font-size:15px;font-weight:700;fill:#1F7A4C">bool</text>
+<path d="M16 154 H196" stroke="#E2E8F0"/>
+<text x="16" y="176" class="xs" style="font-weight:700">POSSO USAR PARA</text>
+<text x="16" y="198" class="s">responder sim/não</text>
+<text x="16" y="216" class="s">e decidir com if</text>
+</g>
+<g transform="translate(936,80)">
+<rect width="212" height="230" rx="14" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<rect width="212" height="46" rx="14" fill="#64748B"/><rect y="30" width="212" height="16" fill="#64748B"/>
+<text x="106" y="29" class="c mono" style="font-size:12px;fill:#FFFFFF">resultado_pendente</text>
+<text x="16" y="74" class="xs" style="font-weight:700">VALOR</text>
+<text x="106" y="108" class="c mono" style="font-size:22px;font-weight:700">None</text>
+<text x="16" y="140" class="xs" style="font-weight:700">TIPO</text>
+<text x="196" y="140" class="e mono" style="font-size:15px;font-weight:700;fill:#64748B">NoneType</text>
+<path d="M16 154 H196" stroke="#E2E8F0"/>
+<text x="16" y="176" class="xs" style="font-weight:700">POSSO USAR PARA</text>
+<text x="16" y="198" class="s">marcar que ainda</text>
+<text x="16" y="216" class="s">não há resultado</text>
+</g>
+<text x="600" y="336" class="c s">Para descobrir o tipo, pergunte ao Python:  print(type(quantidade_ocorrencias))  →  &lt;class 'int'&gt;</text>
+</svg>

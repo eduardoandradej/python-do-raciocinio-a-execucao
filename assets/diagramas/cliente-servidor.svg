@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 460" width="1160" height="460" role="img" aria-labelledby="t d">
+<title id="t">Arquitetura cliente-servidor com exemplo fictício</title>
+<desc id="d">Um profissional, em seu notebook (cliente, endereço IP 10.20.1.15), abre o navegador e acessa um sistema de registros fictício. O pedido atravessa a rede interna (intranet) até o servidor de aplicação (IP 10.20.5.10), que consulta o banco de dados. A resposta volta pelo mesmo caminho. Abaixo, a diferença entre intranet e internet.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1158" height="458" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Cliente, rede, servidor e banco de dados — um pedido de ponta a ponta</text>
+<!-- cliente -->
+<g transform="translate(40,90)">
+<rect width="240" height="230" rx="14" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+<text x="120" y="30" class="c h3">CLIENTE</text>
+<circle cx="56" cy="78" r="16" fill="#F2B705"/><path d="M30 126 q26 -40 52 0 z" fill="#F2B705"/>
+<rect x="100" y="60" width="110" height="70" rx="5" fill="#2F5D8A"/><rect x="105" y="65" width="100" height="60" fill="#FFFFFF"/>
+<rect x="105" y="65" width="100" height="12" fill="#CBD5E1"/><circle cx="111" cy="71" r="2.5" fill="#EF4444"/>
+<rect x="111" y="84" width="60" height="6" rx="2" fill="#2F5D8A"/><rect x="111" y="96" width="86" height="5" rx="2" fill="#CBD5E1"/><rect x="111" y="106" width="70" height="5" rx="2" fill="#CBD5E1"/>
+<path d="M92 136 H218 L210 130 H100 z" fill="#64748B"/>
+<text x="120" y="166" class="c b" style="font-weight:600">Profissional + navegador</text>
+<text x="120" y="188" class="c mono" style="font-size:13px;fill:#2F5D8A">IP 10.20.1.15</text>
+<text x="120" y="210" class="c xs">quem PEDE o serviço</text>
+</g>
+<!-- rede -->
+<g transform="translate(330,120)">
+<path d="M40 110 q-40 0 -34 -36 q-6 -40 40 -40 q14 -34 60 -26 q36 -16 64 14 q44 -4 46 38 q20 38 -24 50 z" fill="#E8EEF6" stroke="#2F5D8A" stroke-width="2"/>
+<text x="110" y="70" class="c h3">REDE</text>
+<text x="110" y="92" class="c s">intranet institucional</text>
+</g>
+<path d="M285 180 H340" stroke="#2F5D8A" stroke-width="3" marker-end="url(#seta)"/>
+<path d="M550 180 H600" stroke="#2F5D8A" stroke-width="3" marker-end="url(#seta)"/>
+<path d="M600 250 H550" stroke="#1F7A4C" stroke-width="3" marker-end="url(#setaV)"/>
+<path d="M340 250 H285" stroke="#1F7A4C" stroke-width="3" marker-end="url(#setaV)"/>
+<text x="312" y="170" class="c xs" style="fill:#2F5D8A;font-weight:700">pedido</text>
+<text x="312" y="270" class="c xs" style="fill:#1F7A4C;font-weight:700">resposta</text>
+<!-- servidor -->
+<g transform="translate(606,90)">
+<rect width="250" height="230" rx="14" fill="#FFFFFF" stroke="#0F2A4A" stroke-width="2"/>
+<text x="125" y="30" class="c h3">SERVIDOR</text>
+<rect x="85" y="46" width="80" height="94" rx="6" fill="#0F2A4A"/>
+<g fill="#2F5D8A"><rect x="93" y="54" width="64" height="20" rx="3"/><rect x="93" y="82" width="64" height="20" rx="3"/><rect x="93" y="110" width="64" height="20" rx="3"/></g>
+<g fill="#86EFAC"><circle cx="147" cy="64" r="3"/><circle cx="147" cy="92" r="3"/><circle cx="147" cy="120" r="3"/></g>
+<text x="125" y="166" class="c b" style="font-weight:600">Sistema de Registros (fictício)</text>
+<text x="125" y="188" class="c mono" style="font-size:13px;fill:#2F5D8A">IP 10.20.5.10</text>
+<text x="125" y="210" class="c xs">quem PRESTA o serviço (aplicação)</text>
+</g>
+<path d="M862 205 H912" stroke="#2F5D8A" stroke-width="3" marker-end="url(#seta)"/>
+<path d="M912 225 H862" stroke="#1F7A4C" stroke-width="3" marker-end="url(#setaV)"/>
+<!-- banco -->
+<g transform="translate(918,90)">
+<rect width="200" height="230" rx="14" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+<text x="100" y="30" class="c h3">BANCO DE DADOS</text>
+<path d="M55 60 v70 a45 14 0 0 0 90 0 v-70" fill="#1F7A4C"/>
+<ellipse cx="100" cy="60" rx="45" ry="14" fill="#2E9E63"/>
+<path d="M55 84 a45 14 0 0 0 90 0 M55 108 a45 14 0 0 0 90 0" stroke="#E8F5EE" stroke-width="2" fill="none"/>
+<text x="100" y="172" class="c b" style="font-weight:600">Tabelas de registros</text>
+<text x="100" y="194" class="c xs">guarda os dados de forma</text>
+<text x="100" y="210" class="c xs">organizada e consultável</text>
+</g>
+<rect x="40" y="342" width="530" height="96" rx="12" fill="#E8EEF6"/>
+<text x="60" y="370" style="font-size:15px;font-weight:700;fill:#0F2A4A">Intranet</text>
+<text x="60" y="392" class="s">rede interna da instituição: só quem está "dentro"</text>
+<text x="60" y="410" class="s">(ou conectado por meios autorizados) alcança os sistemas.</text>
+<rect x="590" y="342" width="528" height="96" rx="12" fill="#FFF8E1"/>
+<text x="610" y="370" style="font-size:15px;font-weight:700;fill:#0F2A4A">Internet</text>
+<text x="610" y="392" class="s">rede mundial que interliga redes. Endereço IP = o "endereço</text>
+<text x="610" y="410" class="s">postal" de cada equipamento na rede. Endereços acima são fictícios.</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 470" width="1160" height="470" role="img" aria-labelledby="t d">
+<title id="t">Computação em nuvem: recursos sob demanda</title>
+<desc id="d">Uma nuvem central representa recursos computacionais oferecidos sob demanda pela rede. Ao redor, seis tipos de serviço: servidores, armazenamento, bancos de dados, aplicações, processamento de dados e serviços de inteligência artificial.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1158" height="468" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Nuvem: usar recursos computacionais sob demanda, pela rede</text>
+<g transform="translate(420,150)">
+<path d="M60 170 q-64 0 -58 -58 q-6 -64 66 -62 q22 -54 96 -42 q58 -26 102 22 q72 -6 74 62 q34 64 -38 78 z" fill="#0F2A4A"/>
+<text x="160" y="104" class="c" style="font-size:22px;font-weight:700;fill:#FFFFFF">NUVEM</text>
+<text x="160" y="130" class="c" style="font-size:13px;fill:#CBD5E1">data centers de um provedor</text>
+<text x="160" y="148" class="c" style="font-size:13px;fill:#F2B705">usa quanto precisa, quando precisa</text>
+</g>
+<g transform="translate(40,90)">
+<rect width="280" height="92" rx="12" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+<g transform="translate(14,18)"><rect width="44" height="54" rx="4" fill="#2F5D8A"/><rect x="6" y="8" width="32" height="10" rx="2" fill="#E8EEF6"/><rect x="6" y="24" width="32" height="10" rx="2" fill="#E8EEF6"/><rect x="6" y="40" width="32" height="10" rx="2" fill="#E8EEF6"/></g>
+<text x="78" y="40" style="font-size:15px;font-weight:700;fill:#0F2A4A">Servidores</text>
+<text x="78" y="62" class="xs">máquinas virtuais</text>
+</g>
+<g transform="translate(40,200)">
+<rect width="280" height="92" rx="12" fill="#FFFFFF" stroke="#C99400" stroke-width="2"/>
+<g transform="translate(14,18)"><rect width="48" height="54" rx="4" fill="#FFF8E1" stroke="#C99400" stroke-width="3"/><path d="M0 18 H48 M0 36 H48" stroke="#C99400" stroke-width="3"/></g>
+<text x="78" y="40" style="font-size:15px;font-weight:700;fill:#0F2A4A">Armazenamento</text>
+<text x="78" y="62" class="xs">arquivos e cópias de segurança</text>
+</g>
+<g transform="translate(40,310)">
+<rect width="280" height="92" rx="12" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+<g transform="translate(14,18)"><path d="M2 8 v38 a22 7 0 0 0 44 0 v-38" fill="#1F7A4C"/><ellipse cx="24" cy="8" rx="22" ry="7" fill="#2E9E63"/></g>
+<text x="78" y="40" style="font-size:15px;font-weight:700;fill:#0F2A4A">Bancos de dados</text>
+<text x="78" y="62" class="xs">dados organizados e consultáveis</text>
+</g>
+<g transform="translate(840,90)">
+<rect width="280" height="92" rx="12" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+<g transform="translate(14,18)"><rect width="50" height="40" rx="4" fill="#E8EEF6" stroke="#2F5D8A" stroke-width="3"/><rect y="0" width="50" height="10" rx="2" fill="#2F5D8A"/><rect x="8" y="18" width="24" height="5" fill="#2F5D8A"/><rect x="8" y="28" width="34" height="5" fill="#94A3B8"/></g>
+<text x="78" y="40" style="font-size:15px;font-weight:700;fill:#0F2A4A">Aplicações</text>
+<text x="78" y="62" class="xs">e-mail, documentos, sistemas</text>
+</g>
+<g transform="translate(840,200)">
+<rect width="280" height="92" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<g transform="translate(14,18)"><path d="M4 50 V30 M18 50 V14 M32 50 V24 M46 50 V4" stroke="#64748B" stroke-width="8"/></g>
+<text x="78" y="40" style="font-size:15px;font-weight:700;fill:#0F2A4A">Processamento</text>
+<text x="78" y="62" class="xs">grandes volumes de dados</text>
+</g>
+<g transform="translate(840,310)">
+<rect width="280" height="92" rx="12" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+<g transform="translate(14,18)"><circle cx="24" cy="26" r="22" fill="#E8F5EE" stroke="#1F7A4C" stroke-width="3"/><circle cx="14" cy="20" r="4" fill="#1F7A4C"/><circle cx="34" cy="20" r="4" fill="#1F7A4C"/><circle cx="24" cy="36" r="4" fill="#1F7A4C"/><path d="M14 20 L24 36 L34 20 L14 20" stroke="#1F7A4C" stroke-width="2" fill="none"/></g>
+<text x="78" y="40" style="font-size:15px;font-weight:700;fill:#0F2A4A">Serviços de IA</text>
+<text x="78" y="62" class="xs">modelos prontos para uso</text>
+</g>
+<g stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 4">
+<path d="M320 136 L440 220"/><path d="M320 246 L425 260"/><path d="M320 356 L450 300"/>
+<path d="M840 136 L720 210"/><path d="M840 246 L740 260"/><path d="M840 356 L720 310"/>
+</g>
+<text x="580" y="440" class="c s">Na nuvem, esses recursos geralmente rodam sobre virtualização e contêineres — você não precisa ver o hardware para usá-los.</text>
+</svg>

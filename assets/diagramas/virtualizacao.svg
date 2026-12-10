@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 470" width="1160" height="470" role="img" aria-labelledby="t d">
+<title id="t">Computador físico e virtualização</title>
+<desc id="d">À esquerda, um computador físico com um único sistema operacional e suas aplicações. À direita, o mesmo tipo de hardware com um hipervisor executando três máquinas virtuais, cada uma com seu próprio sistema operacional convidado: Ubuntu, Windows Server e Debian.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1158" height="468" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Virtualização: vários "computadores" dentro de um computador físico</text>
+<g transform="translate(40,80)">
+<text x="160" y="20" class="c h3">A) Computador físico</text>
+<rect x="0" y="34" width="320" height="250" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+<rect x="20" y="54" width="135" height="50" rx="6" fill="#1F7A4C"/><text x="87" y="84" class="c" style="font-size:13px;font-weight:600;fill:#FFFFFF">Aplicação 1</text>
+<rect x="165" y="54" width="135" height="50" rx="6" fill="#1F7A4C"/><text x="232" y="84" class="c" style="font-size:13px;font-weight:600;fill:#FFFFFF">Aplicação 2</text>
+<rect x="20" y="114" width="280" height="50" rx="6" fill="#2F5D8A"/><text x="160" y="144" class="c" style="font-size:13px;font-weight:600;fill:#FFFFFF">Sistema operacional (ex.: Windows)</text>
+<rect x="20" y="174" width="280" height="90" rx="6" fill="#475569"/><text x="160" y="224" class="c" style="font-size:13px;font-weight:600;fill:#FFFFFF">Hardware físico</text>
+<text x="160" y="316" class="c s">1 máquina = 1 sistema operacional por vez</text>
+</g>
+<path d="M380 220 H430" stroke="#2F5D8A" stroke-width="4" marker-end="url(#seta)"/>
+<g transform="translate(450,80)">
+<text x="335" y="20" class="c h3">B) Mesmo hardware com máquinas virtuais (VMs)</text>
+<rect x="0" y="34" width="670" height="250" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+<g>
+<rect x="20" y="48" width="200" height="120" rx="10" fill="#E8EEF6" stroke="#2F5D8A" stroke-dasharray="5 4"/>
+<text x="120" y="66" class="c xs" style="font-weight:700;fill:#2F5D8A">VM 1</text>
+<rect x="32" y="74" width="176" height="36" rx="6" fill="#1F7A4C"/><text x="120" y="97" class="c" style="font-size:13px;font-weight:600;fill:#FFFFFF">Sistema web</text>
+<rect x="32" y="118" width="176" height="40" rx="6" fill="#2F5D8A"/><text x="120" y="143" class="c" style="font-size:13px;font-weight:600;fill:#FFFFFF">Ubuntu (convidado)</text>
+<rect x="235" y="48" width="200" height="120" rx="10" fill="#E8EEF6" stroke="#2F5D8A" stroke-dasharray="5 4"/>
+<text x="335" y="66" class="c xs" style="font-weight:700;fill:#2F5D8A">VM 2</text>
+<rect x="247" y="74" width="176" height="36" rx="6" fill="#1F7A4C"/><text x="335" y="97" class="c" style="font-size:13px;font-weight:600;fill:#FFFFFF">Serviço de arquivos</text>
+<rect x="247" y="118" width="176" height="40" rx="6" fill="#2F5D8A"/><text x="335" y="143" class="c" style="font-size:13px;font-weight:600;fill:#FFFFFF">Windows Server (conv.)</text>
+<rect x="450" y="48" width="200" height="120" rx="10" fill="#E8EEF6" stroke="#2F5D8A" stroke-dasharray="5 4"/>
+<text x="550" y="66" class="c xs" style="font-weight:700;fill:#2F5D8A">VM 3</text>
+<rect x="462" y="74" width="176" height="36" rx="6" fill="#1F7A4C"/><text x="550" y="97" class="c" style="font-size:13px;font-weight:600;fill:#FFFFFF">Banco de dados</text>
+<rect x="462" y="118" width="176" height="40" rx="6" fill="#2F5D8A"/><text x="550" y="143" class="c" style="font-size:13px;font-weight:600;fill:#FFFFFF">Debian (convidado)</text>
+</g>
+<rect x="20" y="178" width="630" height="40" rx="6" fill="#F2B705"/><text x="335" y="203" class="c" style="font-size:14px;font-weight:600;fill:#0F172A">Hipervisor — divide processador, memória e disco entre as VMs</text>
+<rect x="20" y="226" width="630" height="40" rx="6" fill="#475569"/><text x="335" y="251" class="c" style="font-size:13px;font-weight:600;fill:#FFFFFF">Hardware físico</text>
+<text x="335" y="316" class="c s">cada VM acredita ser um computador completo, com seu próprio sistema operacional convidado</text>
+</g>
+<rect x="40" y="412" width="1080" height="40" rx="10" fill="#FFF8E1"/>
+<text x="580" y="438" class="c s"><tspan style="font-weight:700;fill:#0F172A">Analogia:</tspan> um prédio (hardware) dividido em salas independentes (VMs); o hipervisor é a administração que distribui espaço, energia e chaves.</text>
+</svg>

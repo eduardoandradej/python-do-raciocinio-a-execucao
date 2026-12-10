@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="t d">
+<title id="t">Número ou texto, atribuição ou comparação</title>
+<desc id="d">Em cima, à esquerda: 10 + 10 com números resulta em 20, como numa calculadora. À direita: "10" + "10" com textos resulta em "1010", como duas tiras de papel coladas. Embaixo, à esquerda: o sinal de igual simples atribui (guarda) um valor; à direita, o sinal duplo compara dois valores e responde True ou False.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1198" height="418" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">O tipo muda o significado da operação</text>
+<g transform="translate(40,74)">
+<rect width="550" height="160" rx="14" fill="#E8EEF6" stroke="#2F5D8A" stroke-width="2"/>
+<rect x="24" y="24" width="90" height="116" rx="10" fill="#2F5D8A"/><rect x="34" y="34" width="70" height="26" rx="4" fill="#DCE8F5"/>
+<text x="98" y="53" class="e mono" style="font-size:14px;font-weight:700">20</text>
+<g fill="#DCE8F5"><rect x="34" y="70" width="18" height="14" rx="2"/><rect x="60" y="70" width="18" height="14" rx="2"/><rect x="86" y="70" width="18" height="14" rx="2"/><rect x="34" y="92" width="18" height="14" rx="2"/><rect x="60" y="92" width="18" height="14" rx="2"/><rect x="86" y="92" width="18" height="14" rx="2"/><rect x="34" y="114" width="18" height="14" rx="2"/><rect x="60" y="114" width="18" height="14" rx="2"/><rect x="86" y="114" width="18" height="14" rx="2" fill="#F2B705"/></g>
+<text x="140" y="56" class="mono" style="font-size:24px;font-weight:700">print(10 + 10)</text>
+<text x="140" y="96" class="mono" style="font-size:24px;font-weight:700;fill:#1F7A4C">→ 20</text>
+<text x="140" y="130" class="s">números (int): o + SOMA</text>
+</g>
+<g transform="translate(610,74)">
+<rect width="550" height="160" rx="14" fill="#FFF8E1" stroke="#C99400" stroke-width="2"/>
+<g transform="translate(24,40)"><rect width="44" height="34" fill="#FFFFFF" stroke="#94A3B8"/><text x="22" y="23" class="c mono" style="font-size:14px">10</text><rect x="44" width="44" height="34" fill="#FFFFFF" stroke="#94A3B8"/><text x="66" y="23" class="c mono" style="font-size:14px">10</text><path d="M44 -6 v46" stroke="#C99400" stroke-width="3" stroke-dasharray="3 3"/><text x="44" y="64" class="c xs">colados</text></g>
+<text x="140" y="56" class="mono" style="font-size:24px;font-weight:700">print("10" + "10")</text>
+<text x="140" y="96" class="mono" style="font-size:24px;font-weight:700;fill:#C99400">→ 1010</text>
+<text x="140" y="130" class="s">textos (str): o + JUNTA (concatena)</text>
+</g>
+<g transform="translate(40,252)">
+<rect width="550" height="146" rx="14" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+<text x="24" y="44" class="mono" style="font-size:24px;font-weight:700">pendencias <tspan fill="#1F7A4C">=</tspan> 3</text>
+<text x="24" y="80" style="font-size:16px;font-weight:700;fill:#1F7A4C">=  atribuição: "guarde 3 em pendencias"</text>
+<text x="24" y="104" class="s">é uma ordem; não responde nada</text>
+<path d="M420 50 h60 v-20 l30 30 l-30 30 v-20 h-60z" fill="#1F7A4C"/>
+</g>
+<g transform="translate(610,252)">
+<rect width="550" height="146" rx="14" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+<text x="24" y="44" class="mono" style="font-size:24px;font-weight:700">pendencias <tspan fill="#2F5D8A">==</tspan> 3</text>
+<text x="24" y="80" style="font-size:16px;font-weight:700;fill:#2F5D8A">== comparação: "pendencias é igual a 3?"</text>
+<text x="24" y="104" class="s">é uma pergunta; responde True ou False</text>
+<g transform="translate(440,24)"><path d="M40 0 v70 M10 70 h60" stroke="#2F5D8A" stroke-width="4"/><path d="M0 18 h80" stroke="#2F5D8A" stroke-width="4"/><path d="M0 18 l-10 26 h20z M80 18 l-10 26 h20z" fill="#93C5FD" stroke="#2F5D8A" stroke-width="2"/></g>
+</g>
+</svg>
