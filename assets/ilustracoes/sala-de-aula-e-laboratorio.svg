@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 380" width="1160" height="380" role="img" aria-labelledby="t d">
+<title id="t">O GitHub é a sala de aula; o terminal é o laboratório</title>
+<desc id="d">Duas telas lado a lado. À esquerda, o navegador com o GitHub mostra a página do módulo com ilustração, código e pergunta: é a sala de aula, onde se lê e se acompanha. À direita, o terminal Ubuntu executa o mesmo código e mostra o resultado: é o laboratório, onde se executa e se modifica. Uma seta indica copiar o comando da página e colar no terminal.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1158" height="378" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">O GitHub é a nossa sala de aula; o terminal é o nosso laboratório</text>
+<g transform="translate(40,76)">
+<rect width="480" height="260" rx="12" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+<rect width="480" height="34" rx="12" fill="#E2E8F0"/><rect y="20" width="480" height="14" fill="#E2E8F0"/>
+<rect x="60" y="8" width="380" height="18" rx="9" fill="#FFFFFF"/><text x="72" y="21" class="mono" style="font-size:11px;fill:#475569">github.com/.../05-logica-e-condicionais</text>
+<rect x="20" y="50" width="200" height="12" rx="3" fill="#0F2A4A"/>
+<rect x="20" y="74" width="200" height="100" rx="6" fill="#E8EEF6"/><path d="M50 150 l40 -40 l30 25 l40 -50 l40 65z" fill="#2F5D8A" opacity="0.6"/>
+<rect x="240" y="74" width="220" height="60" rx="6" fill="#0F172A"/><text x="252" y="98" class="mono" style="font-size:11px;fill:#C4B5FD">if <tspan fill="#E2E8F0">esta_chovendo:</tspan></text><text x="252" y="118" class="mono" xml:space="preserve" style="font-size:11px;fill:#86EFAC">    print(...)</text>
+<rect x="240" y="144" width="220" height="30" rx="6" fill="#FFF8E1"/><text x="252" y="164" style="font-size:12px;font-weight:700">🤔 O que vai acontecer?</text>
+<rect x="20" y="190" width="440" height="8" rx="3" fill="#CBD5E1"/><rect x="20" y="206" width="380" height="8" rx="3" fill="#CBD5E1"/>
+<text x="240" y="244" class="c" style="font-size:16px;font-weight:800;fill:#0F2A4A">SALA DE AULA — ler, ver, prever</text>
+</g>
+<g transform="translate(540,190)">
+<path d="M0 0 H70" stroke="#C99400" stroke-width="4" marker-end="url(#setaA)"/>
+<text x="35" y="-12" class="c xs" style="font-weight:700;fill:#A16207">copiar</text>
+<text x="35" y="26" class="c xs" style="font-weight:700;fill:#A16207">colar</text>
+</g>
+<g transform="translate(640,76)">
+<rect width="480" height="260" rx="12" fill="#0F172A"/>
+<circle cx="20" cy="18" r="5" fill="#EF4444"/><circle cx="36" cy="18" r="5" fill="#F2B705"/><circle cx="52" cy="18" r="5" fill="#22C55E"/>
+<text x="240" y="22" class="c" style="font-size:12px;fill:#94A3B8">Ubuntu (WSL 2)</text>
+<text x="20" y="64" class="mono" style="font-size:13px;fill:#86EFAC">$ <tspan fill="#E2E8F0">python3 05-logica-e-condicionais/01_saindo_de_casa.py</tspan></text>
+<text x="20" y="90" class="mono" style="font-size:13px;fill:#E2E8F0">Levar guarda-chuva.</text>
+<text x="20" y="114" class="mono" style="font-size:13px;fill:#E2E8F0">Fechar a porta.</text>
+<text x="20" y="146" class="mono" style="font-size:13px;fill:#86EFAC">$ <tspan fill="#E2E8F0">git diff</tspan></text>
+<text x="20" y="170" class="mono" style="font-size:13px;fill:#FCA5A5">-esta_chovendo = True</text>
+<text x="20" y="194" class="mono" style="font-size:13px;fill:#86EFAC">+esta_chovendo = False</text>
+<text x="240" y="244" class="c" style="font-size:16px;font-weight:800;fill:#F2B705">LABORATÓRIO — executar, alterar, comparar</text>
+</g>
+<text x="580" y="364" class="c s">Quem não tiver Python instalado acompanha tudo pelo GitHub: cada página mostra o código e o resultado esperado.</text>
+</svg>

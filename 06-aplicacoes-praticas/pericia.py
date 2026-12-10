@@ -1,27 +1,26 @@
-# Módulo 06 — Aplicação: Perícia Criminal (material complementar)
-# Problema: conferir CAMPOS DOCUMENTAIS de identificação, registro e
-# acondicionamento de um material fictício.
-# O programa NÃO examina o material e NÃO produz conclusão pericial.
+# Módulo 06 — Perícia Criminal: conferência documental (complementar)
+#     python3 06-aplicacoes-praticas/pericia.py
+#
+# Campos fictícios de identificação, registro e acondicionamento de um material.
+# O programa confere se os campos foram INFORMADOS. Não examina o material,
+# não atesta cadeia de custódia e não produz conclusão pericial.
 
 # ===== DADOS FICTÍCIOS — altere aqui =====
-numero_registro = "MAT-2026-0815"
-descricao_material = "Envelope pardo contendo documento (fictício)"
-numero_lacre = "L-000981"
-embalagem_identificada = True
-etiqueta_legivel = False
-responsavel_acondicionamento = "Servidor B (fictício)"
+numero_registro = "MAT-TREINO-0815"
+identificacao_informada = True
+registro_informado = True
+acondicionamento_informado = False
 # =========================================
 
-identificacao_ok = numero_registro != "" and descricao_material != ""
-registro_ok = numero_lacre != "" and responsavel_acondicionamento != ""
-acondicionamento_ok = embalagem_identificada and etiqueta_legivel
-
 print("Conferência documental —", numero_registro)
-print("Identificação:", identificacao_ok)
-print("Registro:", registro_ok)
-print("Acondicionamento:", acondicionamento_ok)
 
-if identificacao_ok and registro_ok and acondicionamento_ok:
-    print("Campos documentais conferidos.")
+if identificacao_informada and registro_informado and acondicionamento_informado:
+    print("Campos informados; conferir conteúdo.")
 else:
-    print("Há campos a revisar. Encaminhar ao responsável para conferência.")
+    print("Necessária conferência documental.")
+    if not identificacao_informada:
+        print("- identificação")
+    if not registro_informado:
+        print("- registro")
+    if not acondicionamento_informado:
+        print("- acondicionamento")

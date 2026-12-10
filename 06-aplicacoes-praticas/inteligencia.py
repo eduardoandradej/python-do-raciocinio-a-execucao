@@ -1,41 +1,26 @@
-# Módulo 06 — Aplicação: Inteligência (material complementar)
-# Problema: verificar se os campos de um registro FICTÍCIO foram preenchidos,
-# para identificar a necessidade de complementação de informações.
-# O programa NÃO avalia o conteúdo, a credibilidade nem a relevância da informação.
+# Módulo 06 — Inteligência: qualidade do preenchimento de um registro
+# DEMONSTRAÇÃO PRINCIPAL A
+#     python3 06-aplicacoes-praticas/inteligencia.py
+#
+# Registro fictício. O programa verifica se os campos estão PREENCHIDOS.
+# A presença de um campo não comprova veracidade, credibilidade ou relevância:
+# isso continua sendo avaliação do profissional.
 
 # ===== DADOS FICTÍCIOS — altere aqui =====
-numero_registro = "RI-2026-0042"
-data_do_fato = "2026-03-14"
-local = "Setor Norte (fictício)"
-descricao = ""                      # vazio = não preenchido
-fonte = "Relatório interno"
-responsavel_registro = ""
+identificador = "TREINO-001"
+fonte = ""                 # vazio = não preenchido
+data = "2026-12-01"
 # =========================================
 
-campos_faltantes = 0
-print("Registro:", numero_registro)
-
-if data_do_fato == "":
-    print("- Falta preencher: data do fato")
-    campos_faltantes = campos_faltantes + 1
-if local == "":
-    print("- Falta preencher: local")
-    campos_faltantes = campos_faltantes + 1
-if descricao == "":
-    print("- Falta preencher: descrição")
-    campos_faltantes = campos_faltantes + 1
-if fonte == "":
-    print("- Falta preencher: fonte")
-    campos_faltantes = campos_faltantes + 1
-if responsavel_registro == "":
-    print("- Falta preencher: responsável pelo registro")
-    campos_faltantes = campos_faltantes + 1
-
-print("Campos não preenchidos:", campos_faltantes)
-
-if campos_faltantes == 0:
-    print("Situação: preenchimento completo. Segue para análise do profissional.")
-elif campos_faltantes <= 2:
-    print("Situação: complementação pontual necessária.")
+# strip() remove espaços nas pontas: "   " vira "" (vazio).
+# Um texto vazio vale False numa condição; um texto com conteúdo vale True.
+if identificador.strip() and fonte.strip() and data.strip():
+    print("Campos preenchidos; revisar conteúdo.")
 else:
-    print("Situação: devolver ao responsável para complementação.")
+    print("Solicitar complementação do registro.")
+    if not identificador.strip():
+        print("- falta: identificador")
+    if not fonte.strip():
+        print("- falta: fonte")
+    if not data.strip():
+        print("- falta: data")

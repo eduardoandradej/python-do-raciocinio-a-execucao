@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 420" width="1160" height="420" role="img" aria-labelledby="t d">
+<title id="t">Ciclo do laboratório: do repositório à alteração versionada</title>
+<desc id="d">Oito passos: 1 git clone copia o repositório do GitHub; 2 cd entra na pasta; 3 ls lista os arquivos; 4 python3 executa um script; 5 nano edita uma variável; 6 python3 executa de novo; 7 git diff mostra o que mudou; 8 git status resume os arquivos alterados. Uma seta indica que os passos 4 a 8 se repetem a cada experimento.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1158" height="418" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">O laboratório: obter, executar, alterar, executar de novo, comparar</text>
+<g transform="translate(40,76)">
+<rect width="250" height="96" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<circle cx="26" cy="26" r="15" fill="#64748B"/><text x="26" y="31" class="c" style="font-size:13px;font-weight:800;fill:#FFFFFF">1</text>
+<rect x="50" y="12" width="188" height="28" rx="5" fill="#0F172A"/><text x="60" y="31" class="mono" style="font-size:12px;fill:#86EFAC">git clone URL</text>
+<text x="16" y="66" class="s">copia o repositório</text>
+<text x="16" y="84" class="xs">uma vez, antes da aula</text>
+</g>
+<g transform="translate(316,76)">
+<rect width="250" height="96" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<circle cx="26" cy="26" r="15" fill="#64748B"/><text x="26" y="31" class="c" style="font-size:13px;font-weight:800;fill:#FFFFFF">2</text>
+<rect x="50" y="12" width="188" height="28" rx="5" fill="#0F172A"/><text x="60" y="31" class="mono" style="font-size:12px;fill:#86EFAC">cd python-do-...</text>
+<text x="16" y="66" class="s">entra na pasta</text>
+<text x="16" y="84" class="xs">change directory</text>
+</g>
+<g transform="translate(592,76)">
+<rect width="250" height="96" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<circle cx="26" cy="26" r="15" fill="#64748B"/><text x="26" y="31" class="c" style="font-size:13px;font-weight:800;fill:#FFFFFF">3</text>
+<rect x="50" y="12" width="188" height="28" rx="5" fill="#0F172A"/><text x="60" y="31" class="mono" style="font-size:12px;fill:#86EFAC">ls</text>
+<text x="16" y="66" class="s">lista o que existe</text>
+<text x="16" y="84" class="xs">list</text>
+</g>
+<g transform="translate(868,76)">
+<rect width="250" height="96" rx="12" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+<circle cx="26" cy="26" r="15" fill="#2F5D8A"/><text x="26" y="31" class="c" style="font-size:13px;font-weight:800;fill:#FFFFFF">4</text>
+<rect x="50" y="12" width="188" height="28" rx="5" fill="#0F172A"/><text x="60" y="31" class="mono" style="font-size:12px;fill:#86EFAC">python3 arquivo.py</text>
+<text x="16" y="66" class="s">executa o programa</text>
+<text x="16" y="84" class="xs">observe a saída</text>
+</g>
+<g transform="translate(868,230)">
+<rect width="250" height="96" rx="12" fill="#FFFFFF" stroke="#C99400" stroke-width="2"/>
+<circle cx="26" cy="26" r="15" fill="#C99400"/><text x="26" y="31" class="c" style="font-size:13px;font-weight:800;fill:#FFFFFF">5</text>
+<rect x="50" y="12" width="188" height="28" rx="5" fill="#0F172A"/><text x="60" y="31" class="mono" style="font-size:12px;fill:#86EFAC">nano arquivo.py</text>
+<text x="16" y="66" class="s">altera uma variável</text>
+<text x="16" y="84" class="xs">Ctrl+O, Enter, Ctrl+X</text>
+</g>
+<g transform="translate(592,230)">
+<rect width="250" height="96" rx="12" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+<circle cx="26" cy="26" r="15" fill="#2F5D8A"/><text x="26" y="31" class="c" style="font-size:13px;font-weight:800;fill:#FFFFFF">6</text>
+<rect x="50" y="12" width="188" height="28" rx="5" fill="#0F172A"/><text x="60" y="31" class="mono" style="font-size:12px;fill:#86EFAC">python3 arquivo.py</text>
+<text x="16" y="66" class="s">executa de novo</text>
+<text x="16" y="84" class="xs">a saída mudou?</text>
+</g>
+<g transform="translate(316,230)">
+<rect width="250" height="96" rx="12" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+<circle cx="26" cy="26" r="15" fill="#1F7A4C"/><text x="26" y="31" class="c" style="font-size:13px;font-weight:800;fill:#FFFFFF">7</text>
+<rect x="50" y="12" width="188" height="28" rx="5" fill="#0F172A"/><text x="60" y="31" class="mono" style="font-size:12px;fill:#86EFAC">git diff</text>
+<text x="16" y="66" class="s">mostra o que mudou</text>
+<text x="16" y="84" class="xs">linha antiga (-) e nova (+)</text>
+</g>
+<g transform="translate(40,230)">
+<rect width="250" height="96" rx="12" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+<circle cx="26" cy="26" r="15" fill="#1F7A4C"/><text x="26" y="31" class="c" style="font-size:13px;font-weight:800;fill:#FFFFFF">8</text>
+<rect x="50" y="12" width="188" height="28" rx="5" fill="#0F172A"/><text x="60" y="31" class="mono" style="font-size:12px;fill:#86EFAC">git status</text>
+<text x="16" y="66" class="s">resume os arquivos</text>
+<text x="16" y="84" class="xs">modified: ...</text>
+</g>
+<g stroke="#94A3B8" stroke-width="3" fill="none">
+<path d="M294 124 H312" marker-end="url(#seta)"/><path d="M570 124 H588" marker-end="url(#seta)"/><path d="M846 124 H864" marker-end="url(#seta)"/>
+<path d="M993 176 V226" marker-end="url(#seta)"/>
+<path d="M864 278 H846" marker-end="url(#seta)"/><path d="M588 278 H570" marker-end="url(#seta)"/><path d="M312 278 H294" marker-end="url(#seta)"/>
+</g>
+<text x="600" y="384" class="c s">repita 4 → 8 a cada experimento · para desfazer uma alteração: <tspan class="mono" style="fill:#0F172A">git restore arquivo.py</tspan></text>
+</svg>

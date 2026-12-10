@@ -1,4 +1,5 @@
 # Módulo 05 — Situações 3 e 4: decisões na rotina administrativa
+#     python3 05-logica-e-condicionais/03_condicionais.py
 # Dados fictícios. O programa organiza a conferência;
 # a decisão final é sempre de um profissional responsável.
 
@@ -12,7 +13,7 @@ else:
     print("Necessária conferência humana.")
 
 # --- Situação 4: múltiplas condições (if / elif / else) ---
-pendencias = 8
+pendencias = 8      # contagem fictícia, nunca negativa
 
 if pendencias == 0:
     print("Nenhuma pendência.")
@@ -22,4 +23,4 @@ else:
     print("Mais de cinco pendências.")
 
 # O Python testa de cima para baixo e executa APENAS o primeiro bloco verdadeiro.
-# Experimente: pendencias = 0, pendencias = 5, pendencias = 6.
+# Experimente: pendencias = 0, depois 5, depois 6.

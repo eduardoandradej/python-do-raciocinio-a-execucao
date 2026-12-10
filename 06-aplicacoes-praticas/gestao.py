@@ -1,33 +1,32 @@
-# Módulo 06 — Aplicação: Gestão (PROGRAMA PRINCIPAL AO VIVO nº 2)
-# Problema: calcular demandas pendentes e classificar o volume de trabalho.
-# Novidades: input() lê o que é digitado (sempre como TEXTO) e int() converte para número.
+# Módulo 06 — Gestão: pendências com entrada de dados
+# DEMONSTRAÇÃO PRINCIPAL B
+#     python3 06-aplicacoes-praticas/gestao.py
+#
+# Novidades:
+#   input()  -> lê o que a pessoa digita; o resultado é sempre TEXTO (str)
+#   int()    -> converte o texto para número inteiro
+#   try/except ValueError -> se a conversão falhar (ex.: "abc"), mostra uma
+#                            mensagem em vez de interromper o programa com erro
+# Os limites (0 e 5) são apenas didáticos.
 
-texto_recebidas = input("Demandas recebidas no período: ").strip()
-texto_concluidas = input("Demandas concluídas no período: ").strip()
-
-# isdigit() verifica se o texto contém apenas dígitos (0 a 9)
-if not (texto_recebidas.isdigit() and texto_concluidas.isdigit()):
-    print("Entrada inválida: digite apenas números inteiros, sem letras ou sinais.")
+try:
+    recebidos = int(input("Demandas recebidas: "))
+    concluidos = int(input("Demandas concluídas: "))
+except ValueError:
+    print("Informe números inteiros.")
 else:
-    recebidas = int(texto_recebidas)
-    concluidas = int(texto_concluidas)
-
-    if recebidas == 0:
-        print("Nenhuma demanda recebida no período.")
-    elif concluidas > recebidas:
-        print("Inconsistência: há mais demandas concluídas do que recebidas. Revise os dados.")
+    # Coerência: nada negativo e não é possível concluir mais do que foi recebido.
+    if not 0 <= concluidos <= recebidos:
+        print("Contagens incoerentes.")
     else:
-        pendentes = recebidas - concluidas
-        percentual = concluidas / recebidas * 100
+        pendencias = recebidos - concluidos
+        print("Pendências:", pendencias)
+        if recebidos > 0:
+            print("Concluído:", round(concluidos / recebidos * 100, 1), "%")
 
-        print("Pendentes:", pendentes)
-        print("Concluído:", round(percentual, 1), "%")
-
-        if pendentes == 0:
-            print("Volume de trabalho: sem pendências.")
-        elif pendentes <= 5:
-            print("Volume de trabalho: baixo.")
-        elif pendentes <= 15:
-            print("Volume de trabalho: moderado.")
+        if pendencias == 0:
+            print("Nenhuma pendência.")
+        elif pendencias <= 5:
+            print("Até cinco pendências.")
         else:
-            print("Volume de trabalho: elevado. Avaliar priorização com a equipe.")
+            print("Mais de cinco pendências.")

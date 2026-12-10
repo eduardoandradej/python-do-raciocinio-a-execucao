@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 440" width="1180" height="440" role="img" aria-labelledby="t d">
+<title id="t">Operadores lógicos and, or e not</title>
+<desc id="d">Três analogias. and: uma porta com duas fechaduras em sequência; só abre se as duas estiverem destrancadas. or: duas portas lado a lado; basta uma estar aberta para passar. not: um interruptor inversor que transforma True em False e False em True. Abaixo de cada um, a tabela-verdade resumida.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1178" height="438" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Combinando condições: and, or, not</text>
+<!-- AND -->
+<g transform="translate(40,74)">
+<rect width="350" height="340" rx="14" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+<text x="20" y="36" style="font-size:22px;font-weight:800;fill:#2F5D8A" class="mono">and</text>
+<text x="80" y="36" class="b" style="font-weight:600">"e" — TODAS precisam valer</text>
+<rect x="125" y="56" width="100" height="130" rx="6" fill="#DCE8F5" stroke="#2F5D8A" stroke-width="3"/>
+<g fill="#2F5D8A"><circle cx="205" cy="96" r="8"/><rect x="202" y="96" width="6" height="14"/><circle cx="205" cy="146" r="8"/><rect x="202" y="146" width="6" height="14"/></g>
+<text x="110" y="104" class="e xs">fechadura 1</text><text x="110" y="154" class="e xs">fechadura 2</text>
+<text x="175" y="206" class="c s">porta com duas fechaduras</text>
+<g class="mono" style="font-size:13px">
+<text x="40" y="244">True  and True  → <tspan fill="#1F7A4C" font-weight="700">True</tspan></text>
+<text x="40" y="266">True  and False → <tspan fill="#DC2626" font-weight="700">False</tspan></text>
+<text x="40" y="288">False and True  → <tspan fill="#DC2626" font-weight="700">False</tspan></text>
+<text x="40" y="310">False and False → <tspan fill="#DC2626" font-weight="700">False</tspan></text>
+</g>
+</g>
+<!-- OR -->
+<g transform="translate(415,74)">
+<rect width="350" height="340" rx="14" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+<text x="20" y="36" style="font-size:22px;font-weight:800;fill:#1F7A4C" class="mono">or</text>
+<text x="62" y="36" class="b" style="font-weight:600">"ou" — BASTA UMA valer</text>
+<rect x="80" y="56" width="80" height="130" rx="6" fill="#E8F5EE" stroke="#1F7A4C" stroke-width="3"/>
+<rect x="190" y="56" width="80" height="130" rx="6" fill="#E8F5EE" stroke="#1F7A4C" stroke-width="3"/>
+<circle cx="146" cy="124" r="6" fill="#1F7A4C"/><circle cx="256" cy="124" r="6" fill="#1F7A4C"/>
+<text x="120" y="50" class="c xs">guarda-chuva</text><text x="230" y="50" class="c xs">capa</text>
+<text x="175" y="206" class="c s">duas portas: qualquer uma serve</text>
+<g class="mono" style="font-size:13px">
+<text x="40" y="244">True  or True  → <tspan fill="#1F7A4C" font-weight="700">True</tspan></text>
+<text x="40" y="266">True  or False → <tspan fill="#1F7A4C" font-weight="700">True</tspan></text>
+<text x="40" y="288">False or True  → <tspan fill="#1F7A4C" font-weight="700">True</tspan></text>
+<text x="40" y="310">False or False → <tspan fill="#DC2626" font-weight="700">False</tspan></text>
+</g>
+</g>
+<!-- NOT -->
+<g transform="translate(790,74)">
+<rect width="350" height="340" rx="14" fill="#FFFFFF" stroke="#C99400" stroke-width="2"/>
+<text x="20" y="36" style="font-size:22px;font-weight:800;fill:#A16207" class="mono">not</text>
+<text x="80" y="36" class="b" style="font-weight:600">"não" — INVERTE o valor</text>
+<rect x="40" y="90" width="90" height="44" rx="22" fill="#1F7A4C"/><circle cx="108" cy="112" r="16" fill="#FFFFFF"/><text x="62" y="117" class="c" style="font-size:12px;font-weight:700;fill:#FFFFFF">True</text>
+<path d="M142 112 H200" stroke="#C99400" stroke-width="4" marker-end="url(#setaA)"/>
+<text x="171" y="88" class="c mono" style="font-size:13px;font-weight:700;fill:#A16207">not</text>
+<rect x="214" y="90" width="90" height="44" rx="22" fill="#94A3B8"/><circle cx="236" cy="112" r="16" fill="#FFFFFF"/><text x="276" y="117" class="c" style="font-size:12px;font-weight:700;fill:#FFFFFF">False</text>
+<text x="175" y="176" class="c s">um interruptor inversor</text>
+<g class="mono" style="font-size:13px">
+<text x="40" y="244">not True  → <tspan fill="#DC2626" font-weight="700">False</tspan></text>
+<text x="40" y="266">not False → <tspan fill="#1F7A4C" font-weight="700">True</tspan></text>
+</g>
+<text x="40" y="300" class="s">Ex.: if not estou_atrasado:</text>
+<text x="40" y="318" class="s">  "se NÃO estou atrasado..."</text>
+</g>
+</svg>

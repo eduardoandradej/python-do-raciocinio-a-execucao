@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 400" width="1160" height="400" role="img" aria-labelledby="t d">
+<title id="t">Entrada, processamento e saída no programa de gestão</title>
+<desc id="d">Três blocos. Entrada: a pessoa digita 20 demandas recebidas e 15 concluídas; input() entrega textos "20" e "15". Processamento: int() converte os textos em números, o programa confere se são coerentes, calcula pendências 20 - 15 = 5 e classifica com if, elif e else. Saída: o programa mostra Pendências: 5 e Até cinco pendências.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1158" height="398" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Todo programa: entrada → processamento → saída</text>
+<g transform="translate(40,80)">
+<rect width="300" height="260" rx="14" fill="#FFF8E1" stroke="#C99400" stroke-width="2"/>
+<text x="150" y="36" class="c" style="font-size:18px;font-weight:800;fill:#A16207">ENTRADA</text>
+<rect x="30" y="58" width="240" height="40" rx="6" fill="#0F172A"/><text x="44" y="83" class="mono" style="font-size:13px;fill:#E2E8F0">Demandas recebidas: <tspan fill="#F2B705">20</tspan></text>
+<rect x="30" y="106" width="240" height="40" rx="6" fill="#0F172A"/><text x="44" y="131" class="mono" style="font-size:13px;fill:#E2E8F0">Demandas concluídas: <tspan fill="#F2B705">15</tspan></text>
+<text x="150" y="178" class="c mono" style="font-size:14px">input() → "20", "15"</text>
+<text x="150" y="204" class="c s">o teclado sempre entrega</text>
+<text x="150" y="222" class="c s">TEXTO (str)</text>
+</g>
+<path d="M346 210 H386" stroke="#2F5D8A" stroke-width="4" marker-end="url(#seta)"/>
+<g transform="translate(392,80)">
+<rect width="380" height="260" rx="14" fill="#E8EEF6" stroke="#2F5D8A" stroke-width="2"/>
+<text x="190" y="36" class="c" style="font-size:18px;font-weight:800;fill:#2F5D8A">PROCESSAMENTO</text>
+<g style="font-size:14px">
+<circle cx="34" cy="70" r="12" fill="#2F5D8A"/><text x="34" y="75" class="c" style="font-size:12px;font-weight:700;fill:#FFFFFF">1</text><text x="56" y="75">converter: <tspan class="mono">int("20")</tspan> → 20</text>
+<circle cx="34" cy="110" r="12" fill="#2F5D8A"/><text x="34" y="115" class="c" style="font-size:12px;font-weight:700;fill:#FFFFFF">2</text><text x="56" y="115">validar: são números coerentes?</text>
+<circle cx="34" cy="150" r="12" fill="#2F5D8A"/><text x="34" y="155" class="c" style="font-size:12px;font-weight:700;fill:#FFFFFF">3</text><text x="56" y="155">calcular: <tspan class="mono">20 - 15</tspan> → 5</text>
+<circle cx="34" cy="190" r="12" fill="#2F5D8A"/><text x="34" y="195" class="c" style="font-size:12px;font-weight:700;fill:#FFFFFF">4</text><text x="56" y="195">classificar: <tspan class="mono">if / elif / else</tspan></text>
+</g>
+<text x="190" y="236" class="c s">tudo o que vimos hoje, trabalhando junto</text>
+</g>
+<path d="M778 210 H818" stroke="#2F5D8A" stroke-width="4" marker-end="url(#seta)"/>
+<g transform="translate(824,80)">
+<rect width="296" height="260" rx="14" fill="#E8F5EE" stroke="#1F7A4C" stroke-width="2"/>
+<text x="148" y="36" class="c" style="font-size:18px;font-weight:800;fill:#1F7A4C">SAÍDA</text>
+<rect x="24" y="58" width="248" height="90" rx="6" fill="#0F172A"/>
+<text x="38" y="88" class="mono" style="font-size:13px;fill:#86EFAC">Pendências: 5</text>
+<text x="38" y="112" class="mono" style="font-size:13px;fill:#86EFAC">Concluído: 75.0 %</text>
+<text x="38" y="136" class="mono" style="font-size:13px;fill:#86EFAC">Até cinco pendências.</text>
+<text x="148" y="186" class="c s">informação organizada</text>
+<text x="148" y="204" class="c s">para quem vai decidir</text>
+</g>
+<text x="580" y="378" class="c s">Planilhas, sistemas e modelos de IA seguem o mesmo esquema — com entradas e processamentos maiores.</text>
+</svg>

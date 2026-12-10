@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-labelledby="t d">
+<title id="t">Trilha de aprendizagem depois desta aula</title>
+<desc id="d">Um caminho sinuoso com estações. Começa em "Você está aqui": variáveis, tipos, operadores e condicionais. Segue para listas, dicionários, estruturas de repetição, funções, arquivos, CSV e JSON, bancos de dados, APIs, pandas, visualização de dados, Machine Learning e Inteligência Artificial.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1198" height="478" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">A trilha continua: cada passo se apoia no anterior</text>
+<path d="M90 150 H1080 q50 0 50 50 v20 q0 50 -50 50 H140 q-50 0 -50 50 v20 q0 50 50 50 H1100" fill="none" stroke="#CBD5E1" stroke-width="16" stroke-linecap="round"/>
+<path d="M90 150 H1080 q50 0 50 50 v20 q0 50 -50 50 H140 q-50 0 -50 50 v20 q0 50 50 50 H1100" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="10 10"/>
+<!-- você está aqui -->
+<g transform="translate(90,150)"><circle r="22" fill="#F2B705" stroke="#0F2A4A" stroke-width="3"/><text y="6" class="c" style="font-size:16px;font-weight:800">★</text></g>
+<rect x="40" y="70" width="230" height="44" rx="10" fill="#0F2A4A"/>
+<text x="155" y="89" class="c" style="font-size:13px;font-weight:700;fill:#F2B705">VOCÊ ESTÁ AQUI</text>
+<text x="155" y="106" class="c" style="font-size:11px;fill:#FFFFFF">variáveis · tipos · operadores · if</text>
+<g transform="translate(300,150)"><circle r="14" fill="#2F5D8A" stroke="#FFFFFF" stroke-width="3"/><text y="-26" class="c" style="font-size:14px;font-weight:700;fill:#0F2A4A">Listas</text><text y="36" class="c xs">vários valores</text></g>
+<g transform="translate(480,150)"><circle r="14" fill="#2F5D8A" stroke="#FFFFFF" stroke-width="3"/><text y="-26" class="c" style="font-size:14px;font-weight:700;fill:#0F2A4A">Dicionários</text><text y="36" class="c xs">campo → valor</text></g>
+<g transform="translate(660,150)"><circle r="14" fill="#2F5D8A" stroke="#FFFFFF" stroke-width="3"/><text y="-26" class="c" style="font-size:14px;font-weight:700;fill:#0F2A4A">Repetição</text><text y="36" class="c xs">for / while</text></g>
+<g transform="translate(840,150)"><circle r="14" fill="#2F5D8A" stroke="#FFFFFF" stroke-width="3"/><text y="-26" class="c" style="font-size:14px;font-weight:700;fill:#0F2A4A">Funções</text><text y="36" class="c xs">reutilizar lógica</text></g>
+<g transform="translate(1020,150)"><circle r="14" fill="#1F7A4C" stroke="#FFFFFF" stroke-width="3"/><text y="-26" class="c" style="font-size:14px;font-weight:700;fill:#0F2A4A">Arquivos</text><text y="36" class="c xs">ler e gravar</text></g>
+<g transform="translate(980,270)"><circle r="14" fill="#1F7A4C" stroke="#FFFFFF" stroke-width="3"/><text y="-26" class="c" style="font-size:14px;font-weight:700;fill:#0F2A4A">CSV e JSON</text><text y="36" class="c xs">formatos de dados</text></g>
+<g transform="translate(780,270)"><circle r="14" fill="#1F7A4C" stroke="#FFFFFF" stroke-width="3"/><text y="-26" class="c" style="font-size:14px;font-weight:700;fill:#0F2A4A">Bancos de dados</text><text y="36" class="c xs">SQL</text></g>
+<g transform="translate(580,270)"><circle r="14" fill="#1F7A4C" stroke="#FFFFFF" stroke-width="3"/><text y="-26" class="c" style="font-size:14px;font-weight:700;fill:#0F2A4A">APIs</text><text y="36" class="c xs">sistemas conversando</text></g>
+<g transform="translate(380,270)"><circle r="14" fill="#C99400" stroke="#FFFFFF" stroke-width="3"/><text y="-26" class="c" style="font-size:14px;font-weight:700;fill:#0F2A4A">Pandas</text><text y="36" class="c xs">tabelas de dados</text></g>
+<g transform="translate(180,270)"><circle r="14" fill="#C99400" stroke="#FFFFFF" stroke-width="3"/><text y="-26" class="c" style="font-size:14px;font-weight:700;fill:#0F2A4A">Visualização</text><text y="36" class="c xs">gráficos</text></g>
+<g transform="translate(420,390)"><circle r="14" fill="#64748B" stroke="#FFFFFF" stroke-width="3"/><text y="-26" class="c" style="font-size:14px;font-weight:700;fill:#0F2A4A">Machine Learning</text><text y="36" class="c xs">aprender com dados</text></g>
+<g transform="translate(760,390)"><circle r="14" fill="#0F2A4A" stroke="#FFFFFF" stroke-width="3"/><text y="-26" class="c" style="font-size:14px;font-weight:700;fill:#0F2A4A">Inteligência Artificial</text><text y="36" class="c xs">modelos e aplicações</text></g>
+<text x="1100" y="462" class="e xs">fora do tempo desta aula — roteiro para estudo e para o MBA</text>
+</svg>

@@ -27,20 +27,20 @@ text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172
 <text x="95" y="98" class="c" style="fill:#C99400">usuário</text>
 <text x="201" y="98" class="c" style="fill:#1F7A4C">computador</text>
 <text x="300" y="98" class="c" style="fill:#2F5D8A">pasta atual</text>
-<text x="347" y="98" class="c" style="fill:#64748B">pronto!</text>
+<text x="368" y="128" style="fill:#64748B">pronto</text>
 <text x="413" y="98" class="c" style="fill:#DC2626">comando</text>
 <text x="605" y="98" class="c" style="fill:#7C3AED">argumento (arquivo)</text>
 </g>
 <g stroke-width="2">
 <path d="M95 104 V140" stroke="#C99400"/><path d="M201 104 V140" stroke="#1F7A4C"/><path d="M300 104 V140" stroke="#2F5D8A"/>
-<path d="M347 104 V140" stroke="#64748B"/><path d="M413 104 V140" stroke="#DC2626"/><path d="M605 104 V140" stroke="#7C3AED"/>
+<path d="M347 122 V140 M347 122 H364" stroke="#64748B"/><path d="M413 104 V140" stroke="#DC2626"/><path d="M605 104 V140" stroke="#7C3AED"/>
 </g>
 <rect x="40" y="140" width="1040" height="170" rx="10" fill="#0F172A"/>
 <text x="62" y="186" class="mono" xml:space="preserve" style="font-size:22px"><tspan fill="#F2B705">aluno</tspan><tspan fill="#E2E8F0">@</tspan><tspan fill="#86EFAC">notebook</tspan><tspan fill="#E2E8F0">:</tspan><tspan fill="#93C5FD">~/aula</tspan><tspan fill="#E2E8F0">$ </tspan><tspan fill="#FCA5A5">python3</tspan><tspan fill="#E2E8F0"> </tspan><tspan fill="#C4B5FD">primeiro_programa.py</tspan></text>
 <text x="62" y="230" class="mono" style="font-size:20px;fill:#E2E8F0">Bem-vindos ao universo da programação!</text>
 <text x="62" y="262" class="mono" style="font-size:20px;fill:#E2E8F0">Dados, tecnologia e inteligência.</text>
 <text x="62" y="294" class="mono" style="font-size:20px;fill:#E2E8F0">aluno@notebook:~/aula$ <tspan fill="#86EFAC">▌</tspan></text>
-<path d="M1000 230 V262" stroke="#F2B705" stroke-width="3"/>
-<text x="1010" y="252" style="font-size:12px;font-weight:700;fill:#F2B705">saída</text>
+<path d="M600 214 V270" stroke="#F2B705" stroke-width="3"/>
+<text x="610" y="248" style="font-size:12px;font-weight:700;fill:#F2B705">saída</text>
 <text x="40" y="346" class="s">O "~" representa a sua pasta pessoal. O "$" indica que o shell está esperando um comando. Você digita apenas o que vem depois do "$".</text>
 </svg>

@@ -70,7 +70,7 @@ text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172
 <g transform="translate(226,276)">
 <rect width="172" height="124" rx="12" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
 <circle cx="34" cy="34" r="22" fill="#1F7A4C"/><text x="34" y="42" class="c mono" style="font-size:20px;font-weight:800;fill:#FFFFFF">&lt;=</text>
-<text x="66" y="40" style="font-size:14px;font-weight:700">menor ou igual</text>
+<text x="66" y="40" style="font-size:14px;font-weight:700">menor/igual</text>
 <text x="14" y="84" class="mono" style="font-size:14px">pendentes &lt;= 5</text>
 <text x="14" y="108" class="mono" style="font-size:14px;font-weight:700;fill:#1F7A4C">→ False</text>
 </g>

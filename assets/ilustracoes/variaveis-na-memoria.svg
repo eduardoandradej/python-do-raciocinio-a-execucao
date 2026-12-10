@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 420" width="1160" height="420" role="img" aria-labelledby="t d">
+<title id="t">Variáveis como etiquetas que apontam para valores</title>
+<desc id="d">Dois momentos. Antes: as etiquetas quantidade_ocorrencias e unidade apontam para os valores 15 e "Unidade Alfa" na memória. Depois da instrução quantidade_ocorrencias = quantidade_ocorrencias + 1, a etiqueta quantidade_ocorrencias passa a apontar para o valor 16; a seta antiga aparece tracejada.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1158" height="418" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">O que acontece quando escrevemos  nome = valor</text>
+<text x="40" y="74" class="s">O Python cria (ou encontra) o valor na memória e prende nele uma etiqueta com o nome escolhido.</text>
+<!-- antes -->
+<g transform="translate(40,96)">
+<rect width="520" height="280" rx="14" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>
+<text x="20" y="34" class="h3">1. Depois das atribuições</text>
+<text x="20" y="60" class="mono" style="font-size:13px">quantidade_ocorrencias = 15</text>
+<text x="20" y="80" class="mono" style="font-size:13px">unidade = "Unidade Alfa"</text>
+<g transform="translate(20,110)"><path d="M0 0 h190 l14 14 l-14 14 h-190z" fill="#2F5D8A"/><text x="10" y="19" class="mono" style="font-size:12px;fill:#FFFFFF">quantidade_ocorrencias</text></g>
+<g transform="translate(20,190)"><path d="M0 0 h90 l14 14 l-14 14 h-90z" fill="#92400E"/><text x="10" y="19" class="mono" style="font-size:12px;fill:#FFFFFF">unidade</text></g>
+<rect x="310" y="100" width="190" height="160" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-dasharray="6 4"/>
+<text x="405" y="252" class="c xs">memória</text>
+<rect x="350" y="112" width="70" height="44" rx="8" fill="#DBEAFE" stroke="#2F5D8A" stroke-width="2"/><text x="385" y="141" class="c mono" style="font-size:18px;font-weight:700">15</text>
+<rect x="330" y="186" width="160" height="44" rx="8" fill="#FEF3C7" stroke="#92400E" stroke-width="2"/><text x="410" y="214" class="c mono" style="font-size:14px;font-weight:700">"Unidade Alfa"</text>
+<path d="M230 124 C 280 124 300 134 346 134" stroke="#2F5D8A" stroke-width="3" fill="none" marker-end="url(#seta)"/>
+<path d="M130 204 C 220 204 260 208 326 208" stroke="#92400E" stroke-width="3" fill="none" marker-end="url(#seta)"/>
+</g>
+<!-- depois -->
+<g transform="translate(600,96)">
+<rect width="520" height="280" rx="14" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+<text x="20" y="34" class="h3">2. Depois de um novo registro</text>
+<text x="20" y="60" class="mono" style="font-size:13px">quantidade_ocorrencias = quantidade_ocorrencias + 1</text>
+<text x="20" y="80" class="xs">lê-se: "pegue o valor atual, some 1 e mova a etiqueta para o resultado"</text>
+<g transform="translate(20,150)"><path d="M0 0 h190 l14 14 l-14 14 h-190z" fill="#2F5D8A"/><text x="10" y="19" class="mono" style="font-size:12px;fill:#FFFFFF">quantidade_ocorrencias</text></g>
+<rect x="310" y="100" width="190" height="160" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-dasharray="6 4"/>
+<text x="405" y="252" class="c xs">memória</text>
+<rect x="330" y="112" width="70" height="44" rx="8" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/><text x="365" y="141" class="c mono" style="font-size:18px;font-weight:700;fill:#94A3B8">15</text>
+<rect x="400" y="186" width="70" height="44" rx="8" fill="#DCFCE7" stroke="#1F7A4C" stroke-width="3"/><text x="435" y="215" class="c mono" style="font-size:18px;font-weight:700">16</text>
+<path d="M230 160 C 270 150 290 140 326 136" stroke="#94A3B8" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+<path d="M230 168 C 300 180 340 206 396 208" stroke="#1F7A4C" stroke-width="3" fill="none" marker-end="url(#setaV)"/>
+<text x="250" y="236" class="xs" style="font-weight:700;fill:#1F7A4C">nova seta</text>
+</g>
+<text x="580" y="402" class="c s">Por isso dizemos que a variável "referencia" um valor. O valor tem tipo; a etiqueta pode ser movida para outro valor, de qualquer tipo.</text>
+</svg>

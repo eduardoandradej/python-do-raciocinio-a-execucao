@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="t d">
+<title id="t">Jornada dos dados até o apoio à decisão</title>
+<desc id="d">Seis etapas em sequência: dados (registros brutos), organização (padronizar e validar), processamento (calcular e cruzar), análise (estatísticas e padrões), informação (relatórios e painéis) e apoio à decisão, que termina sempre em um profissional responsável. Abaixo de cada etapa, um exemplo de como Python participa.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1198" height="378" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Da planilha à decisão: onde o Python trabalha</text>
+<g stroke="#94A3B8" stroke-width="3">
+<path d="M206 194 H226" marker-end="url(#seta)"/><path d="M398 194 H418" marker-end="url(#seta)"/><path d="M590 194 H610" marker-end="url(#seta)"/><path d="M782 194 H802" marker-end="url(#seta)"/><path d="M974 194 H994" marker-end="url(#seta)"/>
+</g>
+<g transform="translate(40,96)">
+<rect width="160" height="196" rx="14" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<circle cx="80" cy="0" r="18" fill="#64748B"/><text x="80" y="6" class="c" style="font-size:15px;font-weight:800;fill:#FFFFFF">1</text>
+<text x="80" y="48" class="c" style="font-size:16px;font-weight:700;fill:#0F2A4A">Dados</text>
+<path d="M20 62 H140" stroke="#E2E8F0"/>
+<text x="80" y="88" class="c s">registros, planilhas,</text>
+<text x="80" y="108" class="c s">arquivos, sistemas</text>
+<text x="80" y="152" class="c xs" style="font-weight:700;fill:#64748B">Python:</text>
+<text x="80" y="172" class="c xs">ler arquivos CSV</text>
+</g>
+<g transform="translate(232,96)">
+<rect width="160" height="196" rx="14" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+<circle cx="80" cy="0" r="18" fill="#2F5D8A"/><text x="80" y="6" class="c" style="font-size:15px;font-weight:800;fill:#FFFFFF">2</text>
+<text x="80" y="48" class="c" style="font-size:16px;font-weight:700;fill:#0F2A4A">Organização</text>
+<path d="M20 62 H140" stroke="#E2E8F0"/>
+<text x="80" y="88" class="c s">padronizar, validar,</text>
+<text x="80" y="108" class="c s">corrigir campos</text>
+<text x="80" y="152" class="c xs" style="font-weight:700;fill:#2F5D8A">Python:</text>
+<text x="80" y="172" class="c xs">if / validações</text>
+</g>
+<g transform="translate(424,96)">
+<rect width="160" height="196" rx="14" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+<circle cx="80" cy="0" r="18" fill="#2F5D8A"/><text x="80" y="6" class="c" style="font-size:15px;font-weight:800;fill:#FFFFFF">3</text>
+<text x="80" y="48" class="c" style="font-size:16px;font-weight:700;fill:#0F2A4A">Processamento</text>
+<path d="M20 62 H140" stroke="#E2E8F0"/>
+<text x="80" y="88" class="c s">calcular, cruzar,</text>
+<text x="80" y="108" class="c s">agrupar</text>
+<text x="80" y="152" class="c xs" style="font-weight:700;fill:#2F5D8A">Python:</text>
+<text x="80" y="172" class="c xs">operadores, pandas</text>
+</g>
+<g transform="translate(616,96)">
+<rect width="160" height="196" rx="14" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+<circle cx="80" cy="0" r="18" fill="#1F7A4C"/><text x="80" y="6" class="c" style="font-size:15px;font-weight:800;fill:#FFFFFF">4</text>
+<text x="80" y="48" class="c" style="font-size:16px;font-weight:700;fill:#0F2A4A">Análise</text>
+<path d="M20 62 H140" stroke="#E2E8F0"/>
+<text x="80" y="88" class="c s">estatísticas,</text>
+<text x="80" y="108" class="c s">padrões, tendências</text>
+<text x="80" y="152" class="c xs" style="font-weight:700;fill:#1F7A4C">Python:</text>
+<text x="80" y="172" class="c xs">estatística, ML</text>
+</g>
+<g transform="translate(808,96)">
+<rect width="160" height="196" rx="14" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/>
+<circle cx="80" cy="0" r="18" fill="#1F7A4C"/><text x="80" y="6" class="c" style="font-size:15px;font-weight:800;fill:#FFFFFF">5</text>
+<text x="80" y="48" class="c" style="font-size:16px;font-weight:700;fill:#0F2A4A">Informação</text>
+<path d="M20 62 H140" stroke="#E2E8F0"/>
+<text x="80" y="88" class="c s">relatórios, gráficos,</text>
+<text x="80" y="108" class="c s">painéis</text>
+<text x="80" y="152" class="c xs" style="font-weight:700;fill:#1F7A4C">Python:</text>
+<text x="80" y="172" class="c xs">visualização</text>
+</g>
+<g transform="translate(1000,96)">
+<rect width="160" height="196" rx="14" fill="#FFFFFF" stroke="#C99400" stroke-width="2"/>
+<circle cx="80" cy="0" r="18" fill="#C99400"/><text x="80" y="6" class="c" style="font-size:15px;font-weight:800;fill:#FFFFFF">6</text>
+<text x="80" y="48" class="c" style="font-size:16px;font-weight:700;fill:#0F2A4A">Apoio à decisão</text>
+<path d="M20 62 H140" stroke="#E2E8F0"/>
+<text x="80" y="88" class="c s">subsídio para quem</text>
+<text x="80" y="108" class="c s">decide</text>
+<text x="80" y="152" class="c xs" style="font-weight:700;fill:#C99400">Python:</text>
+<text x="80" y="172" class="c xs">a decisão é humana</text>
+</g>
+<text x="600" y="350" class="c s">Hoje você aprende a base das etapas 2 e 3: variáveis, tipos, operadores e condições. O resto do MBA constrói sobre isso.</text>
+</svg>

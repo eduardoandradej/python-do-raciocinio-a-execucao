@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 470" width="1160" height="470" role="img" aria-labelledby="t d">
+<title id="t">Anatomia de um if/else em Python</title>
+<desc id="d">O código if esta_chovendo: print("Levar guarda-chuva.") else: print("Sair sem guarda-chuva.") print("Fechar a porta.") com rótulos: a palavra if, a condição que vale True ou False, os dois-pontos que abrem um bloco, o recuo de quatro espaços que marca o bloco, o else para o caso contrário, e a última linha sem recuo que fica fora do bloco e sempre executa.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+<rect x="1" y="1" width="1158" height="468" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Anatomia de uma decisão: if / else</text>
+<rect x="40" y="76" width="640" height="300" rx="12" fill="#0F172A"/>
+<!-- bloco verdadeiro -->
+<rect x="96" y="134" width="540" height="40" rx="6" fill="#1F7A4C" opacity="0.35"/>
+<rect x="96" y="234" width="540" height="40" rx="6" fill="#C99400" opacity="0.35"/>
+<rect x="60" y="134" width="36" height="40" fill="#F2B705" opacity="0.25"/>
+<rect x="60" y="234" width="36" height="40" fill="#F2B705" opacity="0.25"/>
+<text x="64" y="120" class="mono" xml:space="preserve" style="font-size:22px"><tspan fill="#C4B5FD" font-weight="700">if</tspan><tspan fill="#E2E8F0"> </tspan><tspan fill="#93C5FD">esta_chovendo</tspan><tspan fill="#F2B705" font-weight="800">:</tspan></text>
+<text x="64" y="162" class="mono" xml:space="preserve" style="font-size:22px;fill:#E2E8F0">    <tspan fill="#86EFAC">print</tspan>("Levar guarda-chuva.")</text>
+<text x="64" y="220" class="mono" xml:space="preserve" style="font-size:22px"><tspan fill="#C4B5FD" font-weight="700">else</tspan><tspan fill="#F2B705" font-weight="800">:</tspan></text>
+<text x="64" y="262" class="mono" xml:space="preserve" style="font-size:22px;fill:#E2E8F0">    <tspan fill="#86EFAC">print</tspan>("Sair sem guarda-chuva.")</text>
+<text x="64" y="334" class="mono" xml:space="preserve" style="font-size:22px;fill:#E2E8F0"><tspan fill="#86EFAC">print</tspan>("Fechar a porta.")</text>
+<!-- rótulos -->
+<g style="font-size:14px">
+<path d="M690 112 H720" stroke="#C4B5FD" stroke-width="2"/>
+<text x="728" y="104" style="font-size:14px;font-weight:700;fill:#6D28D9">if = "se"</text>
+<text x="728" y="122" class="s">seguido de uma condição (True ou False)</text>
+<path d="M690 154 H720" stroke="#1F7A4C" stroke-width="2"/>
+<text x="728" y="150" style="font-size:14px;font-weight:700;fill:#1F7A4C">bloco do "sim"</text>
+<text x="728" y="168" class="s">executa só se a condição for True</text>
+<path d="M690 212 H720" stroke="#C4B5FD" stroke-width="2"/>
+<text x="728" y="208" style="font-size:14px;font-weight:700;fill:#6D28D9">else = "senão"</text>
+<text x="728" y="226" class="s">o caso contrário (não leva condição)</text>
+<path d="M690 254 H720" stroke="#C99400" stroke-width="2"/>
+<text x="728" y="250" style="font-size:14px;font-weight:700;fill:#A16207">bloco do "não"</text>
+<text x="728" y="268" class="s">executa só se a condição for False</text>
+<path d="M690 326 H720" stroke="#94A3B8" stroke-width="2"/>
+<text x="728" y="322" style="font-size:14px;font-weight:700;fill:#475569">fora do bloco (sem recuo)</text>
+<text x="728" y="340" class="s">executa sempre, depois da decisão</text>
+</g>
+<g transform="translate(40,394)">
+<rect width="360" height="56" rx="10" fill="#FFF8E1"/>
+<text x="16" y="24" style="font-size:14px;font-weight:700">: dois-pontos</text>
+<text x="16" y="44" class="s">"a seguir vem um bloco"</text>
+<rect x="380" width="360" height="56" rx="10" fill="#FFF8E1"/>
+<text x="396" y="24" style="font-size:14px;font-weight:700">recuo de 4 espaços</text>
+<text x="396" y="44" class="s">marca quais linhas pertencem ao bloco</text>
+<rect x="760" width="320" height="56" rx="10" fill="#FEE2E2"/>
+<text x="776" y="24" style="font-size:14px;font-weight:700;fill:#991B1B">esqueceu o : ou o recuo?</text>
+<text x="776" y="44" class="s">o Python avisa com um erro de sintaxe</text>
+</g>
+</svg>
