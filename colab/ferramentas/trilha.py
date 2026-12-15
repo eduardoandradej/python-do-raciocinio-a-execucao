@@ -2,6 +2,7 @@
 # Cada capítulo continua a história do anterior e ensina o conceito do módulo correspondente no GitHub.
 import textwrap
 from nb import NB, REPO, COLAB
+from aprenda import A as APRENDA
 
 GH = REPO + "/blob/main/"
 CAPS = [
@@ -52,6 +53,7 @@ def cap(i, historia, problema):
     arq, titulo, conceito, mods, grupo = CAPS[i]
     n = NB(f"🕵️ Capítulo {i:02d} · {titulo}", f"Caso Rio Morto · {conceito}",
            refs=[(f"{m} · {NOMES_MOD[m]}", p) for m, p in mods])
+    n.aprenda_de = lambda j: APRENDA[(i, j)]
     n.meta = {"i": i, "historia": textwrap.dedent(historia).strip(), "problema": problema}
     md = _nav(i) + "\n\n" + AVISO + "\n"
     if ATE_AQUI[i]:

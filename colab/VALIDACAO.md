@@ -17,6 +17,7 @@ Este documento separa o que **foi testado** do que **não foi**. Vale para os 11
 | Desafio integrador | as soluções do gabarito aplicadas no capítulo 10: a célula ✅ confere os 5 itens | ✅ 5/5 |
 | Coerência dos dados | mesmos identificadores em todos os capítulos; no capítulo 10, os indicadores são **calculados** dos registros (7 documentos, 60 unidades, 3 pendências, 1110 mensagens, 3 de 4 laudos) | ✅ |
 | Página do GitHub × notebooks | os blocos "Resultado" de [README.md](README.md) são produzidos executando as mesmas células dos notebooks (`gerar_paginas.py`) | ✅ idênticos |
+| Blocos "📘 Aprenda sobre" | 40 blocos, um por código exibido; os mesmos textos na página e nos notebooks; tabelas conferidas (2 colunas) | ✅ |
 | Links e âncoras | verificador de links do repositório, incluindo os links dos módulos para os capítulos | ✅ |
 | Mermaid | renderização em navegador sem interface | ✅ 0 erros |
 | SVGs (3) | XML válido, `<title>`/`<desc>`, fundo próprio; conferidos visualmente | ✅ |
@@ -25,7 +26,7 @@ Este documento separa o que **foi testado** do que **não foi**. Vale para os 11
 
 ## O que NÃO foi testado
 
-- **Execução no Google Colab real**: não houve acesso a uma conta Colab. Formulários (`#@param`), `display-mode: "form"`, sumário lateral, `<details>` das pistas e o aspecto no tema escuro do Colab **não foram vistos no Colab**. A infraestrutura usa só `matplotlib` e `IPython`, que o Colab já traz.
+- **Execução no Google Colab real**: não houve acesso a uma conta Colab. Formulários (`#@param`), `display-mode: "form"`, sumário lateral, `<details>` das pistas e dos blocos "Aprenda sobre" e o aspecto no tema escuro do Colab **não foram vistos no Colab**. A infraestrutura usa só `matplotlib` e `IPython`, que o Colab já traz.
 - **Salvar uma cópia no Drive** não foi testado.
 - Acessibilidade dos gráficos com leitores de tela não foi avaliada.
 

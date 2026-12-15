@@ -49,6 +49,7 @@ A cada capítulo a história avança **e** um novo conceito de Python aparece, e
 3. Execute primeiro a célula **🔧 Infraestrutura didática** (ela só desenha cartões, tabelas e gráficos e não é conteúdo da aula). Depois siga as células **em ordem**.
 4. Em cada código: **Prever → Executar → Observar → Explicar → Modificar**. Escreva a previsão no formulário 🔮 e confira.
 5. Sem Colab? Esta página mostra o código **e** o resultado de cada capítulo, e qualquer trecho roda no seu Ubuntu com `python3`.
+6. Abaixo de cada código há dois blocos recolhidos: **▶️ Resultado** (abra só depois de prever) e **📘 Aprenda sobre**, que revisa o que cada parte do código representa e o conceito por trás dela.
 
 | 👀 Acompanhar | 🧪 Experimentar | 🛠️ Construir |
 |---|---|---|
@@ -90,6 +91,20 @@ Acionadas: 5
 Chegaram: 3
 2
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: variáveis e o ciclo de previsão</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `acionadas = 5` | cria uma **variável**: o nome `acionadas` passa a apontar para o valor 5 |
+| `faltam = acionadas - chegaram` | o lado direito é **calculado primeiro**; o resultado é guardado no nome da esquerda |
+| `print(faltam)` | mostra o **valor** guardado, não o nome |
+
+💡 **Conceito:** o `=` em Python é **atribuição** (guardar), não igualdade matemática. O programa executa de cima para baixo, uma linha por vez.
+
+⚠️ **Cuidado:** se você mudar `chegaram` depois de calcular `faltam`, `faltam` **não** se atualiza sozinho: é preciso calcular de novo.
 
 </details>
 
@@ -136,6 +151,21 @@ vítimas: 1 | identificação confirmada: False
 
 </details>
 
+<details><summary><b>📘 Aprenda sobre: tipos de dados</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `"RO-0147/2026-DFRM"` | texto (`str`): vai entre aspas; serve para identificadores, nomes, descrições |
+| `1` | número inteiro (`int`): contagens, quantidades |
+| `False` | valor lógico (`bool`): só `True` ou `False`; responde perguntas sim/não |
+| `type(x)` | pergunta ao Python **qual é o tipo** do valor guardado em `x` |
+
+💡 **Conceito:** todo valor tem um **tipo**, e o tipo define o que se pode fazer com ele (somar números, juntar textos, testar condições).
+
+⚠️ **Cuidado:** `True`/`False` começam com maiúscula e **não** levam aspas; `"False"` com aspas é texto.
+
+</details>
+
 ```python
 comunicacao = 7 * 60 + 40      # 07:40 em minutos
 chegada_pericia = 9 * 60 + 10  # 09:10 em minutos
@@ -151,6 +181,20 @@ print("=", intervalo // 60, "hora(s) e", intervalo % 60, "minuto(s)")
 Intervalo: 90 minutos
 = 1 hora(s) e 30 minuto(s)
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: operadores aritméticos</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `7 * 60 + 40` | converte 07:40 em minutos desde a meia-noite; `*` vem antes de `+` |
+| `chegada_pericia - comunicacao` | diferença entre dois instantes, em minutos |
+| `intervalo // 60` | **divisão inteira**: quantas horas cheias cabem no intervalo |
+| `intervalo % 60` | **resto** da divisão: os minutos que sobram |
+| `# 07:40 em minutos` | **comentário**: o Python ignora tudo depois de `#`; serve para quem lê |
+
+💡 **Conceito:** converter tudo para **uma mesma unidade** (minutos) antes de calcular evita erros; `//` e `%` desfazem a conversão no final.
 
 </details>
 
@@ -174,6 +218,19 @@ Falta algum campo? True
 Local preservado e perícia acionada? True
 Identificação pendente? True
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: comparação e lógica</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `==` | **compara** se dois valores são iguais (diferente de `=`, que guarda) |
+| `<` | compara se o da esquerda é menor; o resultado é `True` ou `False` |
+| `and` | `True` só se **os dois lados** forem verdadeiros |
+| `not` | **inverte** o valor lógico |
+
+💡 **Conceito:** toda comparação produz um `bool`. É assim que o programa "faz perguntas" sobre os dados; no próximo capítulo, essas perguntas decidem o caminho.
 
 </details>
 
@@ -211,6 +268,21 @@ Faltam 3 campo(s)
 
 </details>
 
+<details><summary><b>📘 Aprenda sobre: if / else</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `#@param {...}` | infraestrutura do Colab: vira um controle deslizante; no Python é só comentário |
+| `if condição:` | pergunta; se a resposta for `True`, executa o bloco recuado abaixo |
+| `else:` | caminho alternativo, executado quando a condição é `False` |
+| recuo de 4 espaços | marca **o que pertence** a cada bloco |
+
+💡 **Conceito:** a condicional transforma uma **regra administrativa** ("só encaminhar se completo") em instrução. Apenas **um** dos dois blocos é executado.
+
+⚠️ **Cuidado:** esquecer os dois-pontos `:` ou o recuo gera `SyntaxError`/`IndentationError`.
+
+</details>
+
 ```python
 pericia_requisitada = True #@param {type:"boolean"}
 ml_requisitada = False #@param {type:"boolean"}
@@ -227,6 +299,18 @@ print(ultima)
 ```text
 Requisições pendentes
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: or e not</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `not pericia_requisitada` | "a perícia **não** foi requisitada?" |
+| `... or ...` | basta **um** lado verdadeiro para o todo ser verdadeiro |
+| `ultima = ...` | guarda o resultado da decisão numa variável para usar depois |
+
+💡 **Conceito:** combinações lógicas resumem várias verificações numa só pergunta: "falta **alguma** requisição?".
 
 </details>
 
@@ -248,6 +332,20 @@ print("Etapa:", etapa)
 ```text
 Etapa: aguardando confronto papiloscópico
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: if / elif / else</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `if identificacao_confirmada:` | primeiro teste: o caso mais avançado |
+| `elif impressoes_coletadas:` | "senão, se…": só é testado se o anterior for `False` |
+| `else:` | o que resta quando nenhum teste deu `True` |
+
+💡 **Conceito:** os testes são feitos **de cima para baixo** e só o **primeiro** verdadeiro executa. A ordem é parte da regra.
+
+⚖️ O programa mostra a **etapa administrativa**; o confronto papiloscópico é trabalho pericial.
 
 </details>
 
@@ -291,6 +389,19 @@ Todas as 5 equipes no local.
 
 </details>
 
+<details><summary><b>📘 Aprenda sobre: while</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `chegaram = 0` | valor inicial, **antes** do laço |
+| `while chegaram < acionadas:` | repete o bloco **enquanto** a condição for verdadeira |
+| `chegaram = chegaram + 1` | **atualiza** a variável da condição; sem isso, o laço nunca terminaria |
+| `passos.append(...)` | guarda cada volta para o teste de mesa (apoio visual) |
+
+💡 **Conceito:** `while` serve quando **não se sabe** quantas voltas serão necessárias: o laço depende de uma condição, não de uma quantidade fixa.
+
+</details>
+
 ```python
 quantidade = 6 #@param {type:"slider", min:1, max:12}
 for i in range(1, quantidade + 1):
@@ -307,6 +418,18 @@ VST-04
 VST-05
 VST-06
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: for com range</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `range(1, quantidade + 1)` | a sequência 1, 2, …, quantidade (o fim **não** entra, por isso o `+ 1`) |
+| `for i in ...:` | a cada volta, `i` recebe o próximo número da sequência |
+| `f"VST-{i:02d}"` | texto formatado: `{i:02d}` escreve `i` com 2 dígitos (01, 02…) |
+
+💡 **Conceito:** `for` serve quando **se sabe** quantas voltas dar (ou sobre o que percorrer). É o jeito natural de numerar e percorrer.
 
 </details>
 
@@ -328,6 +451,21 @@ print("Equipes:", equipes, "| horas:", horas)
 ```text
 Equipes: 5 | horas: 12
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: contador e acumulador</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `equipes = 0` · `horas = 0` | começam em zero **antes** do `for` |
+| `for h in horas_por_equipe:` | `h` recebe cada valor da lista, um por volta |
+| `equipes = equipes + 1` | **contador**: soma 1 por item |
+| `horas = horas + h` | **acumulador**: soma o **valor** do item |
+
+💡 **Conceito:** contador responde "quantos?"; acumulador responde "quanto, no total?". Os dois são a base de qualquer indicador.
+
+⚠️ **Cuidado:** iniciar a variável **dentro** do `for` zera o resultado a cada volta.
 
 </details>
 
@@ -369,6 +507,19 @@ Impressão papilar
 
 </details>
 
+<details><summary><b>📘 Aprenda sobre: listas e índices</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `[ ..., ... ]` | **lista**: vários valores, em ordem, numa só variável |
+| `len(materiais)` | quantos elementos a lista tem |
+| `materiais[0]` | o **primeiro** elemento: o índice começa em 0 |
+| `materiais[-1]` | o **último** elemento: índices negativos contam do fim |
+
+💡 **Conceito:** a lista guarda a **ordem de registro**. A posição de cada item é o seu índice, de `0` até `len - 1`.
+
+</details>
+
 ```python
 materiais.append("Dispositivo de armazenamento")   # incluir no fim
 materiais[1] = "Documento de identificação"         # alterar
@@ -393,6 +544,19 @@ True
 
 </details>
 
+<details><summary><b>📘 Aprenda sobre: operações com listas</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `.append(x)` | **inclui** no fim; a lista cresce |
+| `materiais[1] = ...` | **altera** o elemento da posição 1 (listas podem mudar) |
+| `"…" in materiais` | **procura**: `True` se o valor está na lista |
+| `for material in materiais:` | **percorre**: cada volta recebe um elemento |
+
+💡 **Conceito:** incluir, alterar, procurar e percorrer são as quatro operações do dia a dia com qualquer relação de itens.
+
+</details>
+
 ```python
 situacao_requisicoes = ["concluída", "pendente", "pendente", "concluída", "pendente", "em análise"]
 pendentes = 0
@@ -407,6 +571,18 @@ print("Pendentes:", pendentes, "de", len(situacao_requisicoes))
 ```text
 Pendentes: 3 de 6
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: contar dentro da lista</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `for s in situacao_requisicoes:` | visita cada situação registrada |
+| `if s == "pendente":` | filtro: só interessa o que é pendente |
+| `pendentes = pendentes + 1` | contador, executado **só** quando a condição é verdadeira |
+
+💡 **Conceito:** `for` + `if` + contador = **contagem com filtro**, o padrão mais usado em análise de dados.
 
 </details>
 
@@ -452,6 +628,19 @@ for horario, local in registros:
 
 </details>
 
+<details><summary><b>📘 Aprenda sobre: tuplas e desempacotamento</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `("08:00", "Ponto A")` | **tupla**: registro fixo; horário e local andam juntos |
+| `[ (...), (...) ]` | **lista de tuplas**: o conjunto pode crescer; cada registro não muda |
+| `for horario, local in registros:` | **desempacota** cada tupla em duas variáveis |
+| `contador += 1` | forma curta de `contador = contador + 1` |
+
+💡 **Conceito:** use tupla para dados que **formam um registro** e não devem ser alterados; use lista para o **conjunto** de registros.
+
+</details>
+
 ```python
 linha_do_tempo = registros + [("19:00", "Ponto E")]   # último compromisso público conhecido
 for horario, local in linha_do_tempo:
@@ -469,6 +658,19 @@ print("16/03 07:40 | comunicação à DFRM")
 19:00 | agenda pública | Ponto E
 16/03 07:40 | comunicação à DFRM
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: juntar listas</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `registros + [(...)]` | cria uma **nova** lista com os registros e mais um |
+| `for horario, local in linha_do_tempo:` | percorre a nova lista, já desempacotando |
+
+💡 **Conceito:** `+` entre listas **concatena**. A lista original não muda.
+
+⚠️ A linha do tempo mostra **o que foi documentado**; o intervalo sem registros é uma **lacuna**, não uma informação.
 
 </details>
 
@@ -496,6 +698,18 @@ DEP-03 | 17/03/2026 | T-03 familiar
 DEP-04 | 18/03/2026 | T-04 assessor
 Termos em 17/03: 2
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: tuplas com três campos</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `("DEP-01", "16/03/2026", "T-01 testemunha")` | termo de declaração: identificador, data, condição de quem declarou |
+| `for ident, data, condicao in depoimentos:` | três nomes para os três campos, na mesma ordem |
+| `if data == "17/03/2026":` | filtro por data |
+
+💡 **Conceito:** o número de variáveis no `for` deve ser **igual** ao número de campos da tupla; senão, `ValueError`.
 
 </details>
 
@@ -545,6 +759,19 @@ dispositivos 3 int
 
 </details>
 
+<details><summary><b>📘 Aprenda sobre: dicionários</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `{ chave: valor }` | **dicionário**: cada categoria (chave) aponta para uma quantidade (valor) |
+| `apreensoes["celulares"]` | busca **pelo nome** da categoria, não pela posição |
+| `.keys()` · `.values()` | só as chaves · só os valores |
+| `.items()` | os pares (chave, valor), prontos para desempacotar no `for` |
+
+💡 **Conceito:** o dicionário é uma **ficha**: campo → informação. Chaves não se repetem.
+
+</details>
+
 ```python
 total = 0
 for quantidade in apreensoes.values():
@@ -557,6 +784,20 @@ print(total)
 ```text
 60
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: acumular valores de um dicionário</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `total = 0` | acumulador iniciado antes do laço |
+| `for quantidade in apreensoes.values():` | percorre só as quantidades |
+| `total += quantidade` | soma cada quantidade ao total |
+
+💡 **Conceito:** é o mesmo acumulador do capítulo 03, agora sobre os valores de um dicionário.
+
+📏 O total soma **unidades** de categorias diferentes: não é massa, valor nem gravidade.
 
 </details>
 
@@ -582,6 +823,19 @@ leu Relatório -> {'Depoimento': 2, 'Relatório': 2, 'Laudo': 1}
 leu Depoimento -> {'Depoimento': 3, 'Relatório': 2, 'Laudo': 1}
 leu Laudo -> {'Depoimento': 3, 'Relatório': 2, 'Laudo': 2}
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: contar por categoria</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `contagem = {}` | dicionário vazio: ainda nenhuma categoria vista |
+| `if documento in contagem:` | a categoria **já apareceu**? |
+| `contagem[documento] += 1` | sim: soma 1 ao contador **daquela** categoria |
+| `contagem[documento] = 1` | não: cria a categoria com 1 |
+
+💡 **Conceito:** um dicionário de contagem é **um contador por categoria**. É o *group by* de SQL e das ferramentas de BI.
 
 </details>
 
@@ -616,6 +870,20 @@ Quantidade divergente: ['LC-1004']
 Só no auto: ['LC-1005']
 Só no depósito: ['LC-1006']
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: comparar duas fontes</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `for lacre in auto:` | percorre as **chaves** (lacres) do auto de apreensão |
+| `if lacre in deposito:` | o lacre existe também no depósito? |
+| `auto[lacre] == deposito[lacre]` | as quantidades registradas são iguais? |
+| quatro listas vazias | uma para cada resultado: confere, diverge, só no auto, só no depósito |
+| segundo `for` (no depósito) | acha o que existe no depósito e **não** no auto |
+
+💡 **Conceito:** cruzar duas fontes pela mesma **chave** é o *join* de bancos de dados. Diferenças são **perguntas de conferência**, não conclusões.
 
 </details>
 
@@ -661,6 +929,21 @@ Total de pendências: 3
 
 </details>
 
+<details><summary><b>📘 Aprenda sobre: lista de dicionários</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `[ {…}, {…}, {…} ]` | **lista** = conjunto de registros; cada **dicionário** = um registro |
+| `flagrante["documentos_pendentes"]` | o valor de um **campo** do registro atual |
+| `if ... > 0:` | filtro: só os registros com pendência |
+| `total_pendencias += ...` | acumulador sobre um campo de todos os registros |
+
+💡 **Conceito:** lista → tabela; dicionário → linha; chave → coluna; valor → célula. É o formato JSON trocado entre sistemas.
+
+⚖️ Pendência **administrativa** não diz nada sobre validade jurídica.
+
+</details>
+
 ```python
 como_listas = [["APF-0031/2026", 8, 0], ["APF-0032/2026", 6, 2], ["APF-0033/2026", 7, 1]]
 como_tuplas = [("APF-0031/2026", 8, 0), ("APF-0032/2026", 6, 2), ("APF-0033/2026", 7, 1)]
@@ -682,6 +965,19 @@ Pendentes do 2º auto:
   lista de dicionários:  2
   dicionário de listas:  2
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: quatro representações da mesma tabela</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `como_listas[1][2]` | linha 1, coluna 2: é preciso **decorar** a posição de cada coluna |
+| `como_tuplas[1][2]` | igual, mas os registros não podem ser alterados |
+| `flagrantes[1]["documentos_pendentes"]` | linha 1, campo **com nome**: mais legível |
+| `como_colunas["pendentes"][1]` | organização **por coluna**: prática para somar uma coluna inteira |
+
+💡 **Conceito:** a escolha da estrutura muda **como se acessa** o dado, não o dado. Escolha pela pergunta que você vai fazer.
 
 </details>
 
@@ -713,6 +1009,20 @@ Vídeos: 47
 
 </details>
 
+<details><summary><b>📘 Aprenda sobre: vários acumuladores</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| três variáveis iniciadas em 0 | um acumulador para cada campo |
+| `for dispositivo in dados_digitais:` | uma volta por relatório de dispositivo |
+| `total_mensagens += dispositivo["mensagens"]` | soma o campo de cada registro |
+
+💡 **Conceito:** consolidar = somar o mesmo campo de muitos registros.
+
+🧠 Volume não é relevância: o significado depende da análise profissional.
+
+</details>
+
 ```python
 redes_sociais = [
     {"id": "RS-001", "categoria": "Publicação", "documentado": True},
@@ -730,6 +1040,17 @@ for registro in redes_sociais:
 RS-001 Publicação
 RS-002 Imagem
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: booleanos como filtro</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `"documentado": True` | campo lógico do registro |
+| `if registro["documentado"]:` | não precisa de `== True`: o próprio valor já é a resposta |
+
+💡 **Conceito:** campos `bool` funcionam como **marcadores** prontos para filtrar.
 
 </details>
 
@@ -765,6 +1086,20 @@ Eventos por contato: {'C-07': 3, 'C-02': 2, 'C-11': 1}
 22:31 | chamada efetuada | C-02
 Mesmo horário na agenda e no relatório: 19:00 -> marcar para revisão humana
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: contar, ordenar e comparar</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `por_contato.get(contato, 0) + 1` | contagem por categoria numa linha: `get` devolve 0 se a chave ainda não existe |
+| `sorted(eventos)` | ordena as tuplas pela **primeira** posição (a hora) |
+| `if hora in agenda:` | procura o mesmo horário em outra fonte |
+
+💡 **Conceito:** horas no formato `HH:MM` com dois dígitos se ordenam corretamente como texto.
+
+⚠️ **Coincidência entre registros não comprova autoria nem presença**: é só um ponto para revisão humana.
 
 </details>
 
@@ -805,6 +1140,19 @@ APF-0032/2026
 APF-0033/2026
 Total: 3
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: do português estruturado ao Python</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `para … em …:` | `for … in …:` |
+| `se … :` | `if … :` |
+| `escreva(…)` | `print(…)` |
+| `total = total + …` | igual nos dois: operadores, dois-pontos e recuo **não mudam** |
+
+💡 **Conceito:** o raciocínio é o mesmo; só o vocabulário muda. Por isso escrever o algoritmo em português primeiro ajuda a programar.
 
 </details>
 
@@ -852,6 +1200,17 @@ Registros nas 24 horas: 14
 
 </details>
 
+<details><summary><b>📘 Aprenda sobre: um conjunto de registros do dia</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| cada `{...}` | um registro com cinco campos: hora, setor, tipo, natureza, pendente |
+| `len(registros)` | quantos registros existem nas 24 horas |
+
+💡 **Conceito:** quando todos os registros têm **os mesmos campos**, qualquer pergunta vira um `for` com `if`: é a padronização que torna os dados processáveis.
+
+</details>
+
 ```python
 total_ro = 0
 por_natureza = {}
@@ -870,6 +1229,18 @@ ROs: 7 | {'furto': 3, 'perda de documento': 1, 'estelionato': 2, 'dano': 1}
 
 </details>
 
+<details><summary><b>📘 Aprenda sobre: filtrar e agrupar ao mesmo tempo</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `if r["tipo"] == "RO":` | filtro: só registros de ocorrência |
+| `total_ro = total_ro + 1` | contador geral |
+| `por_natureza[...] = por_natureza.get(..., 0) + 1` | contador **por natureza**, dentro do mesmo filtro |
+
+💡 **Conceito:** um mesmo laço pode produzir vários resultados; aqui, o total e a distribuição.
+
+</details>
+
 ```python
 pendentes = 0
 for r in registros:
@@ -884,6 +1255,20 @@ print("Pendências:", pendentes, "de", len(registros), f"({percentual} %)")
 ```text
 Pendências: 4 de 14 (28.6 %)
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: percentual</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `if r["pendente"]:` | filtro pelo campo lógico |
+| `pendentes / len(registros) * 100` | proporção transformada em percentual |
+| `round(..., 1)` | arredonda para uma casa decimal |
+
+💡 **Conceito:** percentual = parte ÷ todo × 100. Indicadores são quase sempre contagens divididas por um total.
+
+⚠️ Se o total for 0, a divisão gera `ZeroDivisionError` (capítulo 08).
 
 </details>
 
@@ -911,6 +1296,19 @@ LAU-CRIM-10 | 6 dias | no prazo
 
 </details>
 
+<details><summary><b>📘 Aprenda sobre: faixas com elif</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `for laudo, dias in laudos_crim:` | desempacota cada tupla (laudo, dias na fila) |
+| `if dias > prazo:` | faixa 1: passou do prazo |
+| `elif dias >= prazo - 2:` | faixa 2: a dois dias ou menos do prazo |
+| `else:` | faixa 3: o restante |
+
+💡 **Conceito:** `if/elif/else` dentro de um `for` classifica **cada** registro numa faixa administrativa.
+
+</details>
+
 ```python
 recebidas = {"seg": 14, "ter": 11, "qua": 16, "qui": 12, "sex": 15}
 concluidas = {"seg": 12, "ter": 11, "qua": 13, "qui": 12, "sex": 10}
@@ -926,6 +1324,18 @@ print("Taxa de conclusão na semana:", round(total_c / total_r * 100, 1), "%")
 ```text
 Taxa de conclusão na semana: 85.3 %
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: dois dicionários com as mesmas chaves</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `for dia in recebidas:` | percorrer um dicionário entrega as **chaves** |
+| `recebidas[dia]` · `concluidas[dia]` | a mesma chave busca o valor correspondente nos dois |
+| `total_c / total_r * 100` | taxa de conclusão na semana |
+
+💡 **Conceito:** dicionários com chaves iguais funcionam como **colunas** de uma mesma tabela.
 
 </details>
 
@@ -946,6 +1356,18 @@ Maior volume na semana: Posto 3 com 143
 
 </details>
 
+<details><summary><b>📘 Aprenda sobre: encontrar o maior</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `maior_posto, maior = postos[0]` | começa supondo que o **primeiro** é o maior |
+| `if qtd > maior:` | achou um maior? |
+| `maior_posto, maior = posto, qtd` | troca o campeão (duas variáveis ao mesmo tempo) |
+
+💡 **Conceito:** o algoritmo do maior (ou do menor) guarda o melhor **até agora** e compara cada novo item.
+
+</details>
+
 ```python
 viaturas = [("VTR-01", 9800), ("VTR-02", 15200), ("VTR-03", 10050), ("VTR-12", 4300)]
 limite_km = 10000 #@param {type:"slider", min:1000, max:20000, step:500}
@@ -960,6 +1382,17 @@ for prefixo, km in viaturas:
 VTR-02 -> agendar revisão ( 15200 km )
 VTR-03 -> agendar revisão ( 10050 km )
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: filtro com limite ajustável</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `limite_km` (formulário) | o critério vira um **parâmetro**: muda sem mexer na lógica |
+| `if km >= limite_km:` | seleciona as viaturas que atingiram o limite |
+
+💡 **Conceito:** separar o **critério** (parâmetro) da **regra** (código) é o que permite reaproveitar o programa.
 
 </details>
 
@@ -978,6 +1411,18 @@ print("Horas extras:", extras, "| média diária:", sum(horas) / len(horas))
 ```text
 Horas extras: 7 | média diária: 9.4
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: acumular só o excedente</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `if h > jornada:` | só os dias acima da jornada |
+| `extras + (h - jornada)` | soma apenas a **diferença**, não o dia inteiro |
+| `sum(horas) / len(horas)` | média com funções prontas: soma ÷ quantidade |
+
+💡 **Conceito:** o valor acumulado pode ser um **cálculo** a partir do item, não só o item.
 
 </details>
 
@@ -1000,6 +1445,18 @@ Registro 3 -> campo vazio: lacre
 
 </details>
 
+<details><summary><b>📘 Aprenda sobre: laço dentro de laço</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `for i in range(len(bens)):` | percorre as **posições** para poder dizer "registro 1, 2, 3" |
+| `for campo, valor in bens[i].items():` | laço interno: cada campo do registro atual |
+| `if valor == "":` | campo vazio = pendência de preenchimento |
+
+💡 **Conceito:** laços aninhados percorrem **registros** e, dentro de cada um, **campos**. É uma verificação de **qualidade de dados**.
+
+</details>
+
 ```python
 mandados = [("DFRM", "cumprido"), ("DP Vale Seco", "recebido"), ("DFRM", "recebido"), ("DFRM", "cumprido")]
 resumo = {}
@@ -1015,6 +1472,18 @@ print(resumo)
 ```text
 {'DFRM': {'cumprido': 2, 'recebido': 1}, 'DP Vale Seco': {'recebido': 1}}
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: dicionário de dicionários</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `if unidade not in resumo:` | primeira vez que a unidade aparece? |
+| `resumo[unidade] = {}` | cria uma contagem vazia **para aquela unidade** |
+| `resumo[unidade][situacao] = ...get(situacao, 0) + 1` | conta a situação **dentro** da unidade |
+
+💡 **Conceito:** um dicionário pode guardar outros dicionários: unidade → (situação → quantidade). É uma tabela cruzada.
 
 </details>
 
@@ -1065,6 +1534,17 @@ laudos = [
 ]
 ```
 
+<details><summary><b>📘 Aprenda sobre: os registros do caso reunidos</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| listas, tuplas e dicionários | as mesmas estruturas dos capítulos 04 a 07, com os mesmos dados |
+| comentários `# IP-0062…` | ligam cada procedimento ao seu registro de origem |
+
+💡 **Conceito:** um conjunto único e coerente de dados (a "fonte da verdade") permite que todos os indicadores sejam **calculados** e não digitados.
+
+</details>
+
 ```python
 situacoes = {}
 for procedimento in procedimentos:
@@ -1086,6 +1566,18 @@ for procedimento in procedimentos:
 Pendente: PROC-005 Relatório
 Pendente: PROC-006 Exame
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: agrupar e filtrar procedimentos</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `situacao = procedimento["situacao"]` | guarda o campo numa variável para deixar o código legível |
+| bloco `if/else` com `contagem` | contador por situação (capítulo 06) |
+| segundo `for` com `if` | lista só os pendentes (filtro) |
+
+💡 **Conceito:** a mesma lista de registros responde a perguntas diferentes: "quantos em cada situação?" e "quais estão pendentes?".
 
 </details>
 
@@ -1147,6 +1639,19 @@ SETOR: dados_digitais
 
 </details>
 
+<details><summary><b>📘 Aprenda sobre: integrar com dicionário aninhado</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| os quatro blocos iniciais | recalculam contagens e totais **a partir dos registros** |
+| `resumo = { setor: { categoria: valor } }` | dicionário **aninhado**: setor → suas categorias |
+| `for setor, informacoes in resumo.items():` | laço externo: cada setor |
+| `for categoria, quantidade in informacoes.items():` | laço interno: cada categoria do setor |
+
+💡 **Conceito:** integrar é **reunir** resultados de várias fontes numa estrutura só, sem redigitar números. Se um registro muda, o resumo muda junto.
+
+</details>
+
 ```python
 percentual_laudos = round(laudos_concluidos / len(laudos) * 100, 1)
 pendencias = 0
@@ -1177,6 +1682,19 @@ Procedimentos por situação: {'Em andamento': 1, 'Formalizado': 3, 'Pendente': 
 ----------------------------------------------------
 Situação: investigação em andamento. Conclusões cabem às autoridades competentes.
 ```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: relatório de situação</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `round(... * 100, 1)` | indicador em percentual |
+| `"-" * 52` | texto repetido: uma linha separadora |
+| vários `print` com rótulos | relatório **textual**: cada indicador com o seu nome |
+| última linha | deixa explícito que a conclusão é das autoridades competentes |
+
+💡 **Conceito:** o relatório transforma **dados** em **informação** para a gestão. Decidir continua sendo humano.
 
 </details>
 

@@ -5,6 +5,7 @@ import io, os, sys, contextlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from trilha import CAPS, NOTEBOOKS, NOMES_MOD, DESAFIOS, COLAB
 from gabaritos import G
+from aprenda import A as APRENDA
 
 BADGE = "https://colab.research.google.com/assets/colab-badge.svg"
 URL = lambda nome: f"{COLAB}colab/{nome}.ipynb"
@@ -64,6 +65,7 @@ A cada capítulo a história avança **e** um novo conceito de Python aparece, e
 3. Execute primeiro a célula **🔧 Infraestrutura didática** (ela só desenha cartões, tabelas e gráficos e não é conteúdo da aula). Depois siga as células **em ordem**.
 4. Em cada código: **Prever → Executar → Observar → Explicar → Modificar**. Escreva a previsão no formulário 🔮 e confira.
 5. Sem Colab? Esta página mostra o código **e** o resultado de cada capítulo, e qualquer trecho roda no seu Ubuntu com `python3`.
+6. Abaixo de cada código há dois blocos recolhidos: **▶️ Resultado** (abra só depois de prever) e **📘 Aprenda sobre**, que revisa o que cada parte do código representa e o conceito por trás dela.
 
 | 👀 Acompanhar | 🧪 Experimentar | 🛠️ Construir |
 |---|---|---|
@@ -85,11 +87,13 @@ for i, (nome, f) in enumerate(list(NOTEBOOKS.items())[:len(CAPS)]):
     s += f"`👥 {c[4]}` · `🐍 {c[2]}` · 📚 {mods_links(c[3])} · [![Open in Colab]({BADGE})]({URL(nome)})\n\n"
     s += n.meta["historia"] + f"\n\n**❓ Problema:** {n.meta['problema']}\n\n"
     ns = {}
-    for tipo, codigo in n.pagina:
+    for j, (tipo, codigo) in enumerate(n.pagina):
         saida = executar(codigo, ns)
         s += f"```python\n{codigo}\n```\n\n"
         if saida:
             s += f"<details><summary><b>▶️ Resultado</b> (preveja antes de abrir)</summary>\n\n```text\n{saida}\n```\n\n</details>\n\n"
+        titulo, texto = APRENDA[(i, j)]
+        s += f"<details><summary><b>📘 Aprenda sobre: {titulo}</b> (o que cada parte do código representa)</summary>\n\n{texto}\n\n</details>\n\n"
     s += (f"| 🧾 Registros documentados | Hipóteses | Lacunas |\n|---|---|---|\n| {n.meta['fatos']} | {n.meta['hipoteses']} | {n.meta['lacunas']} |\n\n"
           f"**🔗 Ponte com os dados:** {n.meta['ponte']}\n")
     if i == 6:

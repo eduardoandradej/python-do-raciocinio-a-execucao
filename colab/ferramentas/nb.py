@@ -55,6 +55,9 @@ class NB:
             meta["tags"] = ["raises-exception"]
         self.cells.append({"cell_type": "code", "metadata": meta, "execution_count": None,
                            "outputs": [], "source": _src(t)})
+        if pagina and getattr(self, "aprenda_de", None):
+            titulo, texto = self.aprenda_de(len(self.pagina) - 1)
+            self.md(f"<details><summary><b>📘 Aprenda sobre: {titulo}</b> (o que cada parte do código representa)</summary>\n\n{texto}\n\n</details>")
 
     # ---- atalhos pedagógicos ----
     def secao(self, titulo, texto=""):
