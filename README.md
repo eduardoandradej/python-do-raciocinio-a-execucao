@@ -60,6 +60,14 @@ Uma só história fictícia acompanha o curso inteiro: a morte do Vereador X, no
 
 **▶ [Ler a história e abrir os capítulos](colab/README.md)** · [🔑 Gabarito](colab/GABARITO.md)
 
+### [🧰 Manual de apoio · VS Code, Git, GitHub e Claude Code](manual/README.md)
+
+<sub>PDF · 29 páginas · para quem nunca configurou um ambiente</sub>
+
+A base que costuma faltar antes do código: instalar e configurar o VS Code, criar a conta e o repositório no GitHub (público ou privado), clonar, versionar com commit, push, pull e branches, e usar o Claude Code com limites e permissões. Traz telas oficiais inteiras, diagramas e passos numerados.
+
+**▶ [Abrir o manual (PDF)](manual/Manual_de_Apoio_Desenvolvimento_com_IA.pdf)**
+
 ---
 
 ## 🏫 Como esta aula funciona

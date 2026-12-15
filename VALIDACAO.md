@@ -63,3 +63,13 @@ bash ambiente/testar_exemplos.sh
 | 12 notebooks executados em kernel limpo, com gabarito e com parâmetros extremos | ✅ detalhes em [colab/VALIDACAO.md](colab/VALIDACAO.md) |
 | Links dos 14 módulos, das páginas das partes e desta página para os capítulos | ✅ verificados |
 | Execução no Google Colab real | ❌ **não testada** |
+
+## Manual de apoio (PDF)
+
+| Verificação | Resultado |
+|---|---|
+| Passos conferidos com o texto das páginas oficiais (VS Code, Git, Python, GitHub Docs, GitLab Docs, Claude Code) em 15/12/2026 | ✅ |
+| Telas oficiais baixadas das próprias páginas, com licença conferida (VS Code docs: CC BY 3.0 US; GitHub Docs: CC BY 4.0) | ✅ |
+| PDF gerado (A4, 29 páginas); cada página renderizada e conferida: nenhuma figura cortada entre páginas | ✅ |
+| Diagramas SVG gerados por script e válidos como XML | ✅ |
+| Instalações, criação de conta, autenticação e extensão Claude Code executadas num Windows real | ❌ **não testado** |

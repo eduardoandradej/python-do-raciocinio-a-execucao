@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Manual de apoio ao desenvolvimento de códigos com IA</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<!-- ============================ PÁGINA INICIAL ============================ -->
+<section class="inicio">
+  <div class="rotulo">Guia para iniciantes · Fundamentos</div>
+  <h1>Manual de apoio ao desenvolvimento de códigos com IA</h1>
+  <p class="sub">VS Code, Git, GitHub e Claude Code: como instalar, configurar e trabalhar, do primeiro repositório à rotina de atualização.</p>
+  <div class="meta"><span>Edição 2.0</span><span>Windows 10/11 (64 bits)</span><span>Sites oficiais consultados em 15/12/2026</span></div>
+
+  <p>Muita gente começa a programar pelo código e só depois descobre que faltava a base: onde o código fica, como guardar versões, como não perder trabalho, como colaborar e como usar a IA sem perder o controle do que está sendo feito. Este manual organiza essa base em ordem, com telas oficiais, diagramas e passos numerados.</p>
+  <p>Ele complementa a edição anterior (1.1) e segue o mesmo roteiro, agora com explicações mais completas, telas reais retiradas da documentação oficial e conferência dos passos nos sites de cada ferramenta.</p>
+
+  <ol class="sumario">
+    <li><span>1</span>Por onde começar: o fluxo completo</li>
+    <li><span>2</span>O que é o quê</li>
+    <li><span>3</span>Versionamento em uma página</li>
+    <li><span>4</span>Instalar VS Code, Git e Python</li>
+    <li><span>5</span>Conhecer e configurar o VS Code</li>
+    <li><span>6</span>Criar a conta no GitHub</li>
+    <li><span>7</span>Criar o primeiro repositório</li>
+    <li><span>8</span>Público ou privado (e como mudar)</li>
+    <li><span>9</span>Clonar o repositório no VS Code</li>
+    <li><span>10</span>Instalar e configurar o Claude Code</li>
+    <li><span>11</span>O prompt que cria a estrutura</li>
+    <li><span>12</span>Executar e revisar</li>
+    <li><span>13</span>Salvar não é publicar: commit e push</li>
+    <li><span>14</span>Branches e pull requests</li>
+    <li><span>15</span>Claude salvando e atualizando o código</li>
+    <li><span>16</span>Rotina de trabalho e problemas comuns</li>
+    <li><span>17</span>GitLab: as equivalências</li>
+    <li><span>18</span>Segurança e checklist final</li>
+    <li><span>19</span>Referências oficiais e créditos</li>
+  </ol>
+
+  <div class="nota">
+    <span class="t">Como ler este manual</span>
+    <p>Siga os capítulos em ordem. As <b>telas oficiais</b> vêm da documentação pública do VS Code e do GitHub e são reproduzidas inteiras, com marcações numeradas em vermelho acrescentadas para este manual. Os <b>esquemas</b> foram desenhados para este manual e estão identificados como tal. As interfaces mudam com o tempo: se uma tela estiver diferente, procure o mesmo nome de botão ou menu, ou consulte o link oficial do capítulo.</p>
+  </div>
+  <p class="pequeno">Material complementar, independente e não oficial, de uso educacional (MBA em Big Data e Inteligência Artificial, FGV/SEPOL). Não substitui orientações institucionais. Exercícios com dados exclusivamente fictícios.</p>
+</section>
+
+<!-- ============================ 1 FLUXO ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 1 · Visão geral</div>
+  <h2>Por onde começar: o fluxo completo</h2>
+  <p class="lead">Antes de instalar qualquer coisa, vale ver o caminho inteiro. Cada ferramenta resolve uma parte do problema, e todas se encaixam em um ciclo que se repete.</p>
+
+  <p>A ideia nasce no papel. Para virar código, ela precisa de um <b>lugar para morar</b> (o repositório), de uma <b>bancada de trabalho</b> (o editor VS Code), de um <b>registro de versões</b> (o Git) e, cada vez mais, de um <b>assistente</b> que ajuda a escrever e revisar (o Claude Code). O GitHub, ou o GitLab, guarda uma cópia na nuvem e permite colaborar.</p>
+
+  <figure>
+    <img style="max-height:118mm" src="diagramas/fluxo-completo.svg" alt="Fluxo de nove passos e relação entre as ferramentas">
+    <figcaption><b>Figura 1.</b> Os nove passos do fluxo e a relação entre as ferramentas. O clone e o pull trazem o projeto da nuvem para o computador; o push envia de volta. O Claude Code trabalha na pasta do computador e só altera arquivos dentro das permissões que você define. Esquema autoral.</figcaption>
+  </figure>
+
+  <h3>Três ideias que evitam a maior parte dos erros</h3>
+  <ul>
+    <li><b>Editor não é repositório.</b> O VS Code mostra e edita arquivos. Quem guarda as versões é o Git, e quem guarda a cópia na nuvem é o GitHub ou o GitLab.</li>
+    <li><b>Salvar não é publicar.</b> Salvar grava no disco. Só o <i>commit</i> cria uma versão, e só o <i>push</i> envia essa versão para a nuvem (capítulo 13).</li>
+    <li><b>A IA propõe; você decide.</b> O assistente pode criar e alterar arquivos, mas cabe a você revisar, testar e autorizar o que vai para o histórico e para a nuvem.</li>
+  </ul>
+</section>
+
+<!-- ============================ 2 GLOSSÁRIO ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 2 · Conceitos</div>
+  <h2>O que é o quê</h2>
+  <p class="lead">Um editor, um sistema de versões e uma plataforma de hospedagem não são a mesma coisa. Separar os papéis é o primeiro passo para entender o que está acontecendo na tela.</p>
+
+  <figure>
+    <img src="diagramas/mapa-ferramentas.svg" alt="O que fica no computador e o que fica na nuvem">
+    <figcaption><b>Figura 2.</b> O que fica no seu computador e o que fica na nuvem. Esquema autoral.</figcaption>
+  </figure>
+
+  <table>
+    <thead><tr><th>Termo</th><th>O que é</th><th>Analogia de trabalho</th></tr></thead>
+    <tbody>
+      <tr><td>VS Code</td><td>Editor de código gratuito da Microsoft. Reúne arquivos, terminal, extensões e comparação de mudanças.</td><td>a mesa de trabalho</td></tr>
+      <tr><td>Extensão</td><td>Complemento instalado no VS Code que acrescenta recursos (Python, idioma, Claude Code).</td><td>um equipamento acoplado à mesa</td></tr>
+      <tr><td>Python</td><td>Linguagem e interpretador que executa os programas <code>.py</code>. Instalar o editor não instala o Python.</td><td>quem executa as instruções</td></tr>
+      <tr><td>Git</td><td>Sistema de controle de versões. Registra o histórico na própria pasta do projeto (pasta oculta <code>.git</code>).</td><td>o livro de protocolo</td></tr>
+      <tr><td>Git Bash</td><td>Terminal que acompanha o Git para Windows. Permite usar comandos do Git; neste manual, não é obrigatório.</td><td>um balcão de atendimento alternativo</td></tr>
+      <tr><td>Repositório</td><td>Pasta de projeto com histórico de versões. Existe a cópia local (no computador) e a remota (na nuvem).</td><td>o processo com todas as folhas</td></tr>
+      <tr><td>GitHub</td><td>Serviço na nuvem que hospeda repositórios Git, com colaboração, revisão e permissões.</td><td>o arquivo central compartilhado</td></tr>
+      <tr><td>GitLab</td><td>Alternativa ao GitHub. Pode ser usado como serviço ou instalado em infraestrutura própria.</td><td>outro arquivo central</td></tr>
+      <tr><td>Commit</td><td>Uma versão registrada no histórico, com autor, data e mensagem.</td><td>um despacho assinado e datado</td></tr>
+      <tr><td>Clone · Pull · Push</td><td>Clone copia o repositório remoto; pull traz as novidades; push envia seus commits.</td><td>retirar, atualizar e devolver o processo</td></tr>
+      <tr><td>Branch</td><td>Linha de trabalho paralela, para mudar algo sem mexer na versão principal (<code>main</code>).</td><td>uma minuta em separado</td></tr>
+      <tr><td>Pull request</td><td>No GitHub, pedido para revisar e integrar uma branch. No GitLab: <i>merge request</i>.</td><td>a minuta enviada para revisão</td></tr>
+      <tr><td>README.md</td><td>Arquivo que apresenta o projeto e explica como usá-lo.</td><td>a capa do processo</td></tr>
+      <tr><td>.gitignore</td><td>Lista do que o Git deve ignorar (ambientes, caches, arquivos de segredo).</td><td>o que não entra no protocolo</td></tr>
+      <tr><td>Claude Code</td><td>Assistente da Anthropic que lê e edita arquivos e executa comandos na pasta aberta, conforme as permissões.</td><td>um assistente que propõe e executa sob supervisão</td></tr>
+      <tr><td>Prompt</td><td>O pedido escrito ao assistente, em linguagem natural.</td><td>a ordem de serviço</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============================ 3 VERSIONAMENTO ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 3 · Conceitos</div>
+  <h2>Versionamento em uma página</h2>
+  <p class="lead">Versionar é guardar fotografias do projeto ao longo do tempo, cada uma com autor, data e uma frase dizendo o que mudou.</p>
+
+  <p>Sem versionamento, o comum é criar cópias como <i>projeto_final</i>, <i>projeto_final2</i> e <i>projeto_agora_vai</i>. Ninguém sabe qual é a correta, nem o que mudou entre elas. Com o Git, a pasta é sempre uma só, e o histórico fica guardado dentro dela. Cada <b>commit</b> é uma fotografia completa do projeto naquele momento. É possível comparar duas fotografias, ver quem mudou o quê e voltar a qualquer uma delas.</p>
+
+  <figure>
+    <img src="diagramas/versionamento.svg" alt="Linha do tempo de commits">
+    <figcaption><b>Figura 3.</b> O histórico como linha do tempo. Cada círculo é um commit, com mensagem, identificador e data. Esquema autoral.</figcaption>
+  </figure>
+
+  <h3>Por que isso importa para quem está começando</h3>
+  <ul>
+    <li><b>Segurança para experimentar:</b> se uma alteração, sua ou da IA, quebrar o programa, a versão anterior continua disponível.</li>
+    <li><b>Rastreabilidade:</b> cada mudança tem autor, data e motivo, o que facilita revisar e explicar o trabalho.</li>
+    <li><b>Colaboração:</b> várias pessoas trabalham no mesmo projeto, cada uma em sua cópia, e as mudanças são integradas de forma controlada.</li>
+  </ul>
+
+  <div class="nota">
+    <span class="t">Boa mensagem de commit</span>
+    <p>Escreva no imperativo e diga o que a versão faz: “Adiciona contador por categoria”, “Corrige o total de documentos”. Evite “ajustes” ou “teste”: daqui a um mês, ninguém saberá o que significam.</p>
+  </div>
+</section>
+
+<!-- ============================ 4 INSTALAÇÃO ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 4 · Instalação</div>
+  <h2>Instalar VS Code, Git e Python</h2>
+  <p class="lead">Percurso escolhido: Windows 10 ou 11, 64 bits, com as três ferramentas instaladas localmente. Use apenas os sites oficiais. Em computador institucional, confirme antes se a instalação é autorizada.</p>
+
+  <h3>1. Visual Studio Code</h3>
+  <ol class="passos">
+    <li>Acesse <a href="https://code.visualstudio.com/download">code.visualstudio.com/download</a> e escolha <b>Windows</b>. O site indica que o VS Code requer Windows 10 ou 11, 64 bits.</li>
+    <li>Prefira o instalador <b>User setup</b>. Segundo a documentação oficial, ele não exige permissão de administrador, instala na sua conta de usuário e facilita as atualizações automáticas. O <b>System setup</b> instala para todos os usuários e exige administrador.</li>
+    <li>Execute o arquivo <code>VSCodeUserSetup-{versão}.exe</code>. O instalador adiciona o VS Code ao PATH do Windows, o que permite abri-lo pelo terminal.</li>
+    <li>Se aparecer uma página sobre o <b>GitHub Copilot CLI</b> (produto separado), você pode escolher <i>Don't add the copilot command</i>. Ao final, abra o VS Code pelo menu Iniciar; ele se atualiza automaticamente.</li>
+  </ol>
+
+  <h3>2. Git para Windows (inclui o Git Bash)</h3>
+  <ol class="passos">
+    <li>Acesse <a href="https://git-scm.com/install/windows">git-scm.com/install/windows</a>. Na consulta de 15/12/2026, a versão mantida mais recente era a <b>2.56.1(2)</b>, lançada em 30/11/2026, para x64.</li>
+    <li>Baixe o <b>Standalone Installer</b> (x64 ou ARM64, conforme o computador) e execute.</li>
+    <li>Mantenha as opções recomendadas do instalador, salvo orientação da sua instituição. O <b>Git Bash</b> é instalado junto.</li>
+  </ol>
+
+  <h3>3. Python</h3>
+  <ol class="passos">
+    <li>Acesse <a href="https://www.python.org/downloads/windows/">python.org/downloads/windows</a>. Na consulta de 15/12/2026, a página apresentava em primeiro lugar o <b>Python install manager 26.5</b> (instalador MSIX ou pacote MSI), e a versão mais recente do Python 3 era a <b>3.15.3</b>.</li>
+    <li>Use o <b>Python install manager</b>, ou o <b>Windows installer (64-bit)</b> de uma versão estável, se preferir o instalador tradicional. Siga as telas do instalador.</li>
+  </ol>
+
+  <h3>Conferência</h3>
+  <p>No VS Code, abra <b>Terminal &gt; New Terminal</b> e confira as versões. A própria documentação do VS Code usa este teste para o Git. Se um comando não for encontrado, feche e reabra o VS Code. Isso é necessário quando o programa foi instalado com o editor já aberto.</p>
+  <pre class="codigo">git --version
+python --version</pre>
+</section>
+
+<!-- ============================ 5 VS CODE ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 5 · Configuração</div>
+  <h2>Conhecer e configurar o VS Code</h2>
+  <p class="lead">Antes de pedir qualquer coisa à IA, localize as cinco áreas da tela. Quase todas as instruções deste manual usam esses nomes.</p>
+
+  <figure class="tela">
+    <div class="moldura"><img src="img/vsc-interface.png" style="width:165mm" alt="Interface do VS Code com as áreas A a E"></div>
+    <figcaption><b>Figura 4.</b> Interface do VS Code. Tela oficial da documentação do VS Code (Microsoft, CC BY 3.0 US), com as marcações A a E do original.</figcaption>
+  </figure>
+
+  <table>
+    <thead><tr><th>Área</th><th>Nome na tela</th><th>Para que serve</th></tr></thead>
+    <tbody>
+      <tr><td>A</td><td>Activity Bar</td><td>Ícones à esquerda: Explorer (arquivos), Search, <b>Source Control</b> (Git), Run and Debug, <b>Extensions</b>.</td></tr>
+      <tr><td>B</td><td>Primary Side Bar</td><td>Mostra o conteúdo do ícone escolhido, por exemplo a árvore de arquivos.</td></tr>
+      <tr><td>C</td><td>Editor Groups</td><td>Onde os arquivos abertos aparecem, em abas.</td></tr>
+      <tr><td>D</td><td>Panel</td><td>Terminal, saída e problemas. É onde aparece o resultado do programa.</td></tr>
+      <tr><td>E</td><td>Status Bar</td><td>Barra inferior: branch atual, versão do Python, erros e avisos.</td></tr>
+    </tbody>
+  </table>
+
+  <h3>A paleta de comandos</h3>
+  <p>A <b>Command Palette</b> (<code>Ctrl+Shift+P</code>) é um menu de ações com busca: digite parte do nome e escolha. Não é um terminal e não exige saber comandos.</p>
+  <figure class="tela">
+    <div class="moldura"><img src="img/vsc-paleta.png" style="width:135mm" alt="Command Palette do VS Code"></div>
+    <figcaption><b>Figura 5.</b> Command Palette. Tela oficial da documentação do VS Code (CC BY 3.0 US).</figcaption>
+  </figure>
+
+  <h3>Configurações iniciais recomendadas</h3>
+  <ol class="passos">
+    <li><b>Extensão Python.</b> Clique em <b>Extensions</b> na Activity Bar, procure <i>Python</i> e instale a extensão publicada pela Microsoft. A documentação explica que são três peças diferentes: o editor, a extensão Python e o interpretador Python.</li>
+    <li><b>Idioma (opcional).</b> O VS Code vem em inglês. Ele costuma sugerir o pacote de idioma do sistema. Se não sugerir, abra a paleta e execute <i>Configure Display Language</i>. Os rótulos deste manual estão em inglês, como nas telas oficiais.</li>
+    <li><b>Auto Save (opcional).</b> Em <b>File &gt; Auto Save</b>, o VS Code passa a gravar os arquivos sozinho. Lembre-se: gravar no disco não é o mesmo que registrar uma versão.</li>
+  </ol>
+  <figure class="tela">
+    <div class="moldura"><img src="img/vsc-idioma-comando.png" style="width:90mm" alt="Comando Configure Display Language"></div>
+    <figcaption><b>Figura 6.</b> Comando para trocar o idioma da interface. Tela oficial da documentação do VS Code (CC BY 3.0 US).</figcaption>
+  </figure>
+</section>
+
+<!-- ============================ 6 CONTA GITHUB ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 6 · Conta</div>
+  <h2>Criar a conta no GitHub</h2>
+  <p class="lead">O GitHub ajuda a tirar a ideia do papel e guardá-la com segurança: hospeda o repositório, mantém o histórico na nuvem, permite trabalhar de mais de um computador e colaborar com pessoas autorizadas.</p>
+
+  <h3>Cadastro</h3>
+  <ol class="passos">
+    <li>Acesse <a href="https://github.com/signup">github.com/signup</a>. A documentação oficial também permite criar a conta com o Google (<i>Continue with Google</i>) ou com a Apple.</li>
+    <li>Siga as telas: e-mail, senha e nome de usuário. Durante o cadastro, o GitHub pede a <b>verificação do e-mail</b>.</li>
+    <li>Para este manual, uma conta pessoal <b>GitHub Free</b> é suficiente.</li>
+  </ol>
+  <p>Se aparecer <i>This email can't be used</i> ou <i>We couldn't create your account</i>, a documentação sugere usar outro navegador, limpar cookies e cache, desativar extensões do navegador, tentar outra rede ou dispositivo e aguardar antes de tentar de novo.</p>
+
+  <h3>Autenticação em dois fatores (2FA)</h3>
+  <p>O GitHub recomenda fortemente ativar a 2FA logo depois de criar a conta. O caminho oficial é este:</p>
+  <ol class="passos">
+    <li>Clique na sua foto de perfil, no canto superior direito, e depois em <b>Settings</b>.</li>
+    <li>Na seção <b>Access</b> da barra lateral, clique em <b>Password and authentication</b>.</li>
+    <li>Na seção <i>Two-factor authentication</i>, clique em <b>Enable two-factor authentication</b>.</li>
+    <li>Leia o QR code com um aplicativo autenticador (ou use o <i>setup key</i>) e digite o código.</li>
+    <li>Em <i>Save your recovery codes</i>, clique em <b>Download</b>. Guarde os códigos em local seguro, <b>fora do repositório</b>. Depois clique em <i>I have saved my recovery codes</i>. A conta entra em um período de verificação de 28 dias: basta usar a 2FA com sucesso nesse prazo.</li>
+  </ol>
+  <figure class="tela">
+    <div class="moldura"><img src="img/gh-2fa-qr.png" style="width:62mm" alt="Etapa Scan the QR code da configuração de 2FA"></div>
+    <figcaption><b>Figura 7.</b> Etapa “Scan the QR code”, com o link <i>setup key</i> destacado. Tela oficial do GitHub Docs (CC BY 4.0). O QR code aparece em preto no original.</figcaption>
+  </figure>
+
+  <div class="nota">
+    <span class="t">Três identidades diferentes</span>
+    <p>A <b>conta do GitHub</b> autentica o acesso ao repositório remoto. A <b>identidade do Git</b> (nome e e-mail) aparece como autor dos commits. A <b>conta do Claude</b> dá acesso ao assistente. São cadastros diferentes, e cada um é configurado no seu capítulo.</p>
+  </div>
+</section>
+
+<!-- ============================ 7 REPOSITÓRIO ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 7 · Repositório</div>
+  <h2>Criar o primeiro repositório</h2>
+  <p class="lead">O exercício usa um projeto simples e fictício: um contador de documentos de um plantão inventado. Não use dados institucionais reais.</p>
+
+  <ol class="passos">
+    <li>No canto superior direito de qualquer página do GitHub, clique no <b>+</b> e depois em <b>New repository</b> (ou acesse <a href="https://github.com/new">github.com/new</a>).</li>
+  </ol>
+  <figure class="tela">
+    <div class="moldura"><img src="img/gh-menu-novo.png" style="width:52mm" alt="Menu + com a opção New repository">
+      <span class="marca" style="left:55%;top:7%">1</span><span class="marca" style="left:46%;top:30%">2</span></div>
+    <ul class="legenda"><li><b class="n">1</b>Botão <b>+</b> no topo da página.</li><li><b class="n">2</b>Opção <b>New repository</b>.</li></ul>
+    <figcaption><b>Figura 8.</b> Menu de criação. Tela oficial do GitHub Docs (CC BY 4.0); marcações numeradas acrescentadas.</figcaption>
+  </figure>
+
+  <ol class="passos" start="2" style="counter-reset: p 1">
+    <li>Em <b>Owner</b>, escolha a sua conta. Em <b>Repository name</b>, digite <code>laboratorio-python-ia</code>. O nome aceita até 100 caracteres: letras sem acento, números, ponto, hífen e sublinhado. O GitHub avisa se o nome está disponível.</li>
+  </ol>
+  <figure class="tela">
+    <div class="moldura"><img src="img/gh-nome-repo.png" style="width:128mm" alt="Campos Owner e Repository name"></div>
+    <figcaption><b>Figura 9.</b> Campos <i>Owner</i> e <i>Repository name</i>. Tela oficial do GitHub Docs (CC BY 4.0).</figcaption>
+  </figure>
+
+  <ol class="passos" start="3" style="counter-reset: p 2">
+    <li>Escreva uma descrição curta, por exemplo “Exercício introdutório com dados fictícios”.</li>
+    <li>Em visibilidade, escolha <b>Private</b> (capítulo 8).</li>
+    <li>Ative a criação do <b>README</b> e escolha o modelo <b>Python</b> em <b>.gitignore</b>. Deixe a licença em branco por enquanto.</li>
+    <li>Mantenha o algoritmo de hash padrão (SHA-1). O SHA-256 está em prévia e não pode ser alterado depois.</li>
+    <li>Clique em <b>Create repository</b>. Confira o nome, a indicação <i>Private</i> e o arquivo <code>README.md</code>.</li>
+  </ol>
+  <div class="nota">
+    <span class="t">Quando NÃO marcar README e .gitignore</span>
+    <p>Se você for importar um projeto que já tem histórico Git no computador, crie o repositório vazio. A documentação avisa que preencher esses itens pode causar conflito. Neste manual, o caminho é o inverso: criar no GitHub primeiro e depois clonar.</p>
+  </div>
+</section>
+
+<!-- ============================ 8 VISIBILIDADE ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 8 · Visibilidade</div>
+  <h2>Público ou privado (e como mudar)</h2>
+  <p class="lead">A visibilidade é escolhida na criação e pode ser alterada depois por quem tem permissão de administrador no repositório. Privado restringe o acesso, mas não autoriza guardar qualquer informação.</p>
+
+  <figure>
+    <img src="diagramas/publico-privado.svg" alt="Comparação entre público e privado e passos para mudar">
+    <figcaption><b>Figura 10.</b> Diferença entre público e privado e o caminho para mudar depois. Esquema autoral baseado no GitHub Docs.</figcaption>
+  </figure>
+
+  <h3>Mudar a visibilidade de um repositório existente</h3>
+  <ol class="passos">
+    <li>Na página principal do repositório, clique na aba <b>Settings</b>. Se ela não aparecer, abra o menu de reticências e escolha <i>Settings</i>.</li>
+    <li>Na seção <b>Danger Zone</b>, ao lado de <i>Change repository visibility</i>, clique em <b>Change visibility</b>.</li>
+    <li>Escolha a nova visibilidade, confirme que é o repositório certo e clique em <b>I have read and understand these effects</b>.</li>
+  </ol>
+  <figure class="tela">
+    <div class="moldura"><img src="img/gh-aba-settings.png" style="width:174mm" alt="Aba Settings do repositório"></div>
+    <figcaption><b>Figura 11.</b> Aba <i>Settings</i> no cabeçalho do repositório (destaque do original). Tela oficial do GitHub Docs (CC BY 4.0).</figcaption>
+  </figure>
+
+  <h3>Consequências que a documentação destaca</h3>
+  <div class="duas">
+    <div class="nota"><span class="t">De privado para público</span><p>O histórico e os registros de automações (Actions) ficam visíveis para todos, inclusive arquivos apagados em commits posteriores. Revise o histórico inteiro antes de abrir.</p></div>
+    <div class="nota"><span class="t">De público para privado</span><p>Estrelas e observadores são apagados, e cópias (forks) públicas não se tornam privadas. Tornar privado não recolhe o que outras pessoas já copiaram.</p></div>
+  </div>
+</section>
+
+<!-- ============================ 9 CLONAR ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 9 · Clonagem</div>
+  <h2>Clonar o repositório no VS Code</h2>
+  <p class="lead">Clonar cria no computador uma cópia completa do repositório, com todo o histórico. O repositório remoto continua no GitHub, e as duas cópias passam a ser sincronizadas por pull e push.</p>
+
+  <h3>No GitHub: copiar o endereço</h3>
+  <figure class="tela">
+    <div class="moldura"><img src="img/gh-url-https.png" style="width:105mm" alt="Menu Code com a aba HTTPS e o botão de copiar">
+      <span class="marca" style="left:74%;top:6%">1</span><span class="marca" style="left:23%;top:49%">2</span><span class="marca" style="left:92%;top:67%">3</span></div>
+    <ul class="legenda"><li><b class="n">1</b>Botão verde <b>Code</b>, acima da lista de arquivos.</li><li><b class="n">2</b>Aba <b>HTTPS</b>, dentro de <i>Local &gt; Clone</i>.</li><li><b class="n">3</b>Botão de copiar o endereço <code>.git</code>.</li></ul>
+    <figcaption><b>Figura 12.</b> Menu <i>Code</i>. Tela oficial do GitHub Docs (CC BY 4.0); marcações numeradas acrescentadas.</figcaption>
+  </figure>
+
+  <h3>No VS Code: Clone Repository</h3>
+  <ol class="passos">
+    <li>Com nenhuma pasta aberta (se houver, use <b>File &gt; New Window</b>), clique no ícone <b>Source Control</b> na Activity Bar.</li>
+    <li>Clique em <b>Clone Repository</b>, cole o endereço copiado e pressione Enter. Outra opção é escolher <i>Clone from GitHub</i> e selecionar o repositório na lista.</li>
+    <li>Escolha a pasta onde o projeto ficará (por exemplo, <i>Documentos\Projetos</i>) e, ao final, clique em <b>Open</b>.</li>
+    <li>Se o VS Code pedir para entrar no GitHub, clique em <b>Allow</b>, conclua no navegador e volte ao editor. Para repositórios privados, isso é esperado.</li>
+    <li>Se o VS Code perguntar se você confia nos autores da pasta, confirme apenas para projetos seus ou de origem conhecida.</li>
+  </ol>
+  <figure class="tela">
+    <div class="moldura"><img src="img/vsc-login-github.png" style="width:150mm" alt="Source Control com Clone Repository e pedido de login do GitHub">
+      <span class="marca" style="left:4.5%;top:20%">1</span><span class="marca" style="left:52%;top:35%">2</span><span class="marca" style="left:64%;top:84%">3</span></div>
+    <ul class="legenda"><li><b class="n">1</b>Ícone <b>Source Control</b>.</li><li><b class="n">2</b>Botão <b>Clone Repository</b>.</li><li><b class="n">3</b><b>Allow</b>: autoriza o login com o GitHub.</li></ul>
+    <figcaption><b>Figura 13.</b> Clonagem e autenticação no VS Code. Tela oficial da documentação do VS Code (CC BY 3.0 US); marcações numeradas acrescentadas.</figcaption>
+  </figure>
+  <p>Ao final, o <b>Explorer</b> deve mostrar <code>README.md</code> e <code>.gitignore</code>, e a Status Bar deve mostrar a branch <code>main</code>.</p>
+</section>
+
+<!-- ============================ 10 CLAUDE CODE ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 10 · Assistente no editor</div>
+  <h2>Instalar e configurar o Claude Code</h2>
+  <p class="lead">A extensão Claude Code adiciona ao VS Code um painel de conversa ao lado dos arquivos. Diferente do chat em uma página web, ela trabalha diretamente na pasta aberta: lê, cria e edita arquivos e executa comandos, sempre conforme o modo de permissão escolhido.</p>
+
+  <h3>Pré-requisitos (documentação oficial, 15/12/2026)</h3>
+  <ul>
+    <li>VS Code <b>1.94.0</b> ou posterior.</li>
+    <li>Um <b>plano pago do Claude</b> (Pro, Max, Ultra, Team ou Enterprise) ou uma conta no <b>Claude Console</b> com cobrança por uso da API. Instalar a extensão não dá acesso gratuito ao assistente.</li>
+  </ul>
+
+  <h3>Instalação e primeiro acesso</h3>
+  <ol class="passos">
+    <li>Em <b>Extensions</b>, procure <b>Claude Code</b>, confira se o publicador é a <b>Anthropic</b> e clique em <b>Install</b>.</li>
+    <li>Abra a pasta <code>laboratorio-python-ia</code> e qualquer arquivo. Clique no <b>ícone do Claude</b> (um asterisco laranja), no canto superior direito do editor. Outra opção é clicar em <i>Claude Code</i> na Status Bar.</li>
+    <li>Na tela de entrada, escolha <b>Claude.ai subscription</b> (plano pago) ou <b>Anthropic Console</b> (cobrança por API). Conclua no navegador.</li>
+    <li>Para um tour guiado, abra a paleta e execute <i>Claude Code: Open Walkthrough</i>.</li>
+  </ol>
+
+  <figure>
+    <img src="diagramas/painel-claude-code.svg" alt="Esquema do VS Code com o painel do Claude Code">
+    <ul class="legenda">
+      <li><b class="n">1</b>Ícone do Claude na Activity Bar: lista de sessões.</li>
+      <li><b class="n">2</b>Ícone do Claude no editor: abre o chat.</li>
+      <li><b class="n">3</b>Painel de chat: a conversa.</li>
+      <li><b class="n">4</b>Caixa de prompt: onde você escreve.</li>
+      <li><b class="n">5</b>Modo de permissão (Auto, Manual, Plan…).</li>
+      <li><b class="n">6</b>Branch atual na Status Bar.</li>
+      <li><b class="n">7</b>Atalho <i>Claude Code</i> na Status Bar.</li>
+    </ul>
+    <figcaption><b>Figura 14.</b> Partes do painel, conforme a documentação oficial. Esquema autoral, não é captura de tela.</figcaption>
+  </figure>
+
+  <h3>O ajuste mais importante: o modo de permissão</h3>
+  <p>Segundo a documentação, a partir da versão 2.1.283 as conversas começam no modo <b>Auto</b>, em que outro modelo revisa a maioria das ações em vez de perguntar a você. Para quem está aprendendo, troque o modo clicando no nome do modo, na parte de baixo da caixa de prompt:</p>
+  <table>
+    <thead><tr><th>Modo</th><th>O que acontece</th><th>Quando usar</th></tr></thead>
+    <tbody>
+      <tr><td>Plan</td><td>O Claude descreve o que pretende fazer e espera sua aprovação antes de mudar qualquer coisa.</td><td>início de cada tarefa</td></tr>
+      <tr><td>Manual</td><td>Pede permissão antes de editar arquivos e da maioria dos comandos. Cada edição abre uma comparação para você aceitar (<i>Yes</i>) ou recusar (<i>No</i>).</td><td><b>recomendado para iniciantes</b></td></tr>
+      <tr><td>Accept edits</td><td>Edita a maioria dos arquivos da pasta sem perguntar.</td><td>quando já houver confiança e revisão posterior</td></tr>
+      <tr><td>Auto</td><td>Outro modelo revisa as ações em vez de perguntar a você.</td><td>usuários experientes</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============================ 11 PROMPT ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 11 · Prompt</div>
+  <h2>O prompt que cria a estrutura</h2>
+  <p class="lead">Um bom prompt funciona como uma ordem de serviço bem escrita: diz o que fazer, para quem, o que entregar, o que não fazer e como conferir.</p>
+
+  <figure>
+    <img src="diagramas/anatomia-prompt.svg" alt="Anatomia de um bom prompt">
+    <figcaption><b>Figura 15.</b> As cinco partes de um prompt. Esquema autoral.</figcaption>
+  </figure>
+
+  <p>Com o modo <b>Plan</b> ativo (ou começando a mensagem com <code>/plan</code>), envie o prompt abaixo. O plano abre no editor como um documento: leia, comente se necessário e só então aprove.</p>
+  <pre class="prompt" data-titulo="Prompt 1 · Criar a estrutura do repositório">Estamos no repositório laboratorio-python-ia. Sou iniciante em Python.
+
+Objetivo: criar um pequeno programa que conte documentos fictícios de um
+plantão por categoria (por exemplo: relatório, depoimento, ofício).
+
+Contexto: projeto de estudo. Use somente Python 3 e a biblioteca padrão,
+com listas, dicionários, for e if. Código simples e comentado em português.
+
+Entrega:
+- main.py com o programa;
+- dados/documentos_exemplo.py com uma lista de registros inventados;
+- README.md explicando o objetivo e como executar;
+- .gitignore conferido para excluir .env, .venv e __pycache__;
+- CLAUDE.md com as regras deste projeto.
+
+Limites: não use dados reais nem bibliotecas externas. Não altere arquivos
+fora desta pasta. Não faça commit nem push sem minha autorização.
+
+Validação: execute o programa, mostre a saída e compare com o resultado
+esperado. No fim, liste os arquivos criados e alterados.</pre>
+
+  <figure>
+    <img src="diagramas/estrutura-repositorio.svg" alt="Estrutura sugerida do repositório">
+    <figcaption><b>Figura 16.</b> Estrutura esperada depois da tarefa. Esquema autoral.</figcaption>
+  </figure>
+
+  <div class="nota">
+    <span class="t">Regra de ouro</span>
+    <p>Não peça apenas “faça um sistema”. Diga o problema, as entradas, a saída, o nível de complexidade e as regras de segurança. Peça uma mudança pequena por vez: é mais fácil revisar e voltar atrás.</p>
+  </div>
+  <p>Outra opção é deixar o próprio Claude gerar um primeiro <code>CLAUDE.md</code> a partir do projeto, digitando <code>/init</code> na caixa de prompt. Depois, revise e enxugue o arquivo. A documentação recomenda menos de 200 linhas.</p>
+</section>
+
+<!-- ============================ 12 EXECUTAR ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 12 · Execução e revisão</div>
+  <h2>Executar e revisar</h2>
+  <p class="lead">A IA gera os arquivos; você executa, confere o resultado e revisa cada mudança antes de registrar a versão.</p>
+
+  <h3>Executar pelo botão</h3>
+  <ol class="passos">
+    <li>No Explorer, abra <code>main.py</code>. Confira, na Status Bar, se o interpretador Python foi reconhecido.</li>
+    <li>Clique no botão <b>Run Python File in Terminal</b> (triângulo, no canto superior direito do editor). A saída aparece no terminal integrado, sem digitar nada.</li>
+  </ol>
+  <figure class="tela">
+    <div class="moldura"><img src="img/vsc-executar-python.png" style="width:125mm" alt="Botão Run Python File in Terminal"></div>
+    <figcaption><b>Figura 17.</b> Botão de execução (destaque do original). Tela oficial da documentação do VS Code (CC BY 3.0 US).</figcaption>
+  </figure>
+
+  <h3>Revisar o que mudou</h3>
+  <ul>
+    <li><b>Durante a edição (modo Manual):</b> cada alteração proposta abre uma comparação. Aceite ou recuse no painel com <i>Yes</i> ou <i>No</i>. Deixe a comparação aberta e sem salvar até responder.</li>
+    <li><b>Depois da sessão:</b> pela paleta, <i>Claude Code: Review Session Changes</i> mostra os arquivos editados pelo Claude.</li>
+    <li><b>No Git:</b> o painel Source Control lista cada arquivo com <b>U</b> (novo, ainda não rastreado) ou <b>M</b> (modificado). Clique no arquivo para ver a comparação lado a lado.</li>
+    <li><b>Desfazer:</b> no chat, passe o mouse sobre a mensagem anterior às edições, clique na seta curva e escolha <i>Rewind code to here</i>.</li>
+  </ul>
+  <div class="nota">
+    <span class="t">Peça explicações</span>
+    <p>No painel do Claude, peça: “Explique em linguagem simples o que cada parte do main.py faz e por que a saída é esta.” Entender o código é parte do trabalho, não um extra.</p>
+  </div>
+</section>
+
+<!-- ============================ 13 COMMIT/PUSH ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 13 · Versionamento na prática</div>
+  <h2>Salvar não é publicar: commit e push</h2>
+  <p class="lead">O erro mais comum é achar que, ao salvar um arquivo, ele já está no GitHub. Um arquivo passa por quatro lugares, e cada passagem é uma decisão sua.</p>
+
+  <figure>
+    <img src="diagramas/salvar-nao-e-publicar.svg" alt="Os quatro lugares de um arquivo">
+    <figcaption><b>Figura 18.</b> Pasta de trabalho, preparação (stage), histórico local e repositório remoto. Esquema autoral baseado na documentação do VS Code.</figcaption>
+  </figure>
+
+  <figure class="tela">
+    <div class="moldura"><img src="img/vsc-controle-fonte.png" style="width:165mm" alt="Painel Source Control com mudanças preparadas e comparação">
+      <span class="marca" style="left:4%;top:24%">1</span><span class="marca" style="left:42%;top:23%">2</span><span class="marca" style="left:34%;top:30%">3</span><span class="marca" style="left:30%;top:37%">4</span><span class="marca" style="left:34.5%;top:79%">5</span><span class="marca" style="left:96%;top:14%">6</span></div>
+    <ul class="legenda">
+      <li><b class="n">1</b>Ícone <b>Source Control</b> (com o número de mudanças).</li>
+      <li><b class="n">2</b>Caixa da <b>mensagem</b> do commit.</li>
+      <li><b class="n">3</b>Botão <b>Commit</b>.</li>
+      <li><b class="n">4</b><b>Staged Changes</b>: o que vai entrar na versão.</li>
+      <li><b class="n">5</b><b>Changes</b>: o <b>+</b> ao lado do arquivo o prepara.</li>
+      <li><b class="n">6</b>Comparação: vermelho saiu, verde entrou.</li>
+    </ul>
+    <figcaption><b>Figura 19.</b> Painel Source Control. Tela oficial da documentação do VS Code (CC BY 3.0 US); marcações numeradas acrescentadas.</figcaption>
+  </figure>
+
+  <h3>Passo a passo</h3>
+  <ol class="passos">
+    <li><b>Identidade do autor (só na primeira vez).</b> Peça ao Claude: “Configure a identidade do autor do Git usando o nome e o e-mail que eu fornecer. Não altere outras configurações.” Se preferir privacidade, use o endereço <i>noreply</i> do GitHub (Settings &gt; Emails). Esses dados identificam o autor no histórico e não são sua senha.</li>
+    <li><b>Preparar.</b> Em <i>Changes</i>, passe o mouse sobre cada arquivo revisado e clique em <b>+</b> (<i>Stage Changes</i>).</li>
+    <li><b>Registrar.</b> Escreva a mensagem (ex.: “Adiciona contador de documentos”) e clique em <b>Commit</b>. Para conferir, abra <i>Source Control Graph</i>: o commit deve aparecer lá.</li>
+    <li><b>Enviar.</b> Clique em <b>… (More Actions) &gt; Push</b>. Se pedir autenticação, confirme no navegador. Confira o commit na página do GitHub.</li>
+  </ol>
+  <div class="nota">
+    <span class="t">Push ou Sync Changes?</span>
+    <p><b>Push</b> só envia. <b>Sync Changes</b> faz mais: primeiro traz as mudanças do remoto (pull) e depois envia as suas. Se um push falhar, não insista nem force o envio: veja a causa (capítulo 16).</p>
+  </div>
+</section>
+
+<!-- ============================ 14 BRANCHES ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 14 · Colaboração</div>
+  <h2>Branches e pull requests</h2>
+  <p class="lead">Uma branch é uma linha de trabalho paralela. Ela permite desenvolver uma melhoria separadamente, sem mexer na versão principal, e integrá-la só depois de revisada.</p>
+
+  <figure>
+    <img src="diagramas/branches.svg" alt="Branch, pull request e merge">
+    <figcaption><b>Figura 20.</b> Criar a branch, fazer commits nela, abrir o pull request e integrar (merge). Esquema autoral.</figcaption>
+  </figure>
+
+  <h3>No VS Code: criar a branch</h3>
+  <ol class="passos">
+    <li>Comece com a <code>main</code> atualizada (pull) e sem mudanças pendentes.</li>
+    <li>Clique no nome da branch na Status Bar e escolha <b>Create new branch…</b>. Digite <code>melhoria/total</code>.</li>
+    <li>Peça a melhoria ao Claude, por exemplo: “Acrescente a impressão do total de documentos, preservando a contagem por categoria. Teste antes de concluir.” Revise, faça o commit e clique em <b>Publish Branch</b> para enviá-la pela primeira vez.</li>
+  </ol>
+  <figure class="tela">
+    <div class="moldura"><img src="img/vsc-branch-criar.png" style="width:120mm" alt="Seletor de branches com Create new branch"></div>
+    <figcaption><b>Figura 21.</b> (1) nome da branch na Status Bar; (2) a branch no painel; no alto, o seletor com <i>Create new branch…</i>. Marcações do original. Tela oficial da documentação do VS Code (CC BY 3.0 US).</figcaption>
+  </figure>
+
+  <h3>No GitHub: abrir e integrar o pull request</h3>
+  <ol class="passos">
+    <li>Na página do repositório, clique em <b>Compare &amp; pull request</b>, no aviso amarelo que aparece logo após o envio.</li>
+    <li>Revise a aba <b>Files changed</b>, escreva um título e clique em <b>Create pull request</b>.</li>
+    <li>Depois da revisão, clique em <b>Merge pull request</b>. No VS Code, volte para a <code>main</code> e faça <b>Pull</b>.</li>
+  </ol>
+  <figure class="tela">
+    <div class="moldura"><img src="img/gh-compare-pr.png" style="width:170mm" alt="Aviso com o botão Compare and pull request"></div>
+    <figcaption><b>Figura 22.</b> Aviso com o botão <i>Compare &amp; pull request</i>. Tela oficial do GitHub Docs (CC BY 4.0).</figcaption>
+  </figure>
+</section>
+
+<!-- ============================ 15 AUTOMAÇÃO ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 15 · Automação</div>
+  <h2>Claude salvando e atualizando o código</h2>
+  <p class="lead">Sim, o Claude pode salvar, registrar e enviar o código. O melhor caminho para iniciantes é automatizar o repetitivo e manter uma confirmação humana antes de enviar algo para a nuvem.</p>
+
+  <figure>
+    <img src="diagramas/niveis-automacao.svg" alt="Níveis de automação">
+    <figcaption><b>Figura 23.</b> Seis níveis de automação. Suba um nível de cada vez, e só depois de dominar o anterior. Esquema autoral.</figcaption>
+  </figure>
+
+  <h3>Nível 3: o Claude prepara o commit, você autoriza</h3>
+  <p>Ao fim de cada etapa, use este prompt. Ele aproveita o que o Claude faz bem (testar, comparar e redigir a mensagem) e mantém a decisão com você.</p>
+  <pre class="prompt" data-titulo="Prompt 2 · Finalizar uma etapa">Confira as alterações, execute o programa e mostre o estado do repositório
+e a comparação dos arquivos. Se o resultado estiver correto, proponha uma
+mensagem de commit e aguarde minha aprovação. Depois do commit, mostre a
+branch atual e peça uma autorização separada para o push.</pre>
+
+  <h3>Instruções permanentes: o arquivo CLAUDE.md</h3>
+  <p>O <code>CLAUDE.md</code>, na raiz do projeto, é lido pelo Claude no início de cada sessão. É o lugar das regras que valem sempre:</p>
+  <pre class="codigo"># Regras deste projeto
+- Use Python 3, biblioteca padrão e somente dados fictícios.
+- Antes de editar, apresente um plano curto.
+- Ao concluir, execute o programa e mostre o estado do Git e a comparação.
+- Não leia nem publique arquivos de segredos (.env, chaves, senhas).
+- Não altere arquivos fora desta pasta.
+- Faça commit somente depois da minha aprovação, com mensagem descritiva.
+- Peça autorização separada antes de cada git push.
+- Nunca force a publicação nem apague arquivos sem autorização.</pre>
+
+  <h3>Nível 4: regras de permissão</h3>
+  <p>O <code>CLAUDE.md</code> orienta, mas <b>não bloqueia</b>. Quem efetivamente bloqueia ou libera ações são as <b>regras de permissão</b>, no arquivo <code>.claude/settings.json</code> do projeto. Há três listas: <code>allow</code> (executa sem perguntar), <code>ask</code> (sempre pergunta) e <code>deny</code> (proibido). O exemplo abaixo libera o commit e faz o push sempre pedir confirmação. As regras <code>PowerShell(…)</code> cobrem o Windows, onde o Claude pode usar o PowerShell em vez do Bash.</p>
+  <pre class="codigo">{
+  "permissions": {
+    "allow": ["Bash(git add *)", "Bash(git commit *)",
+              "PowerShell(git add *)", "PowerShell(git commit *)"],
+    "ask":   ["Bash(git push *)", "PowerShell(git push *)"],
+    "deny":  ["Read(./.env)", "Bash(git push --force *)"]
+  }
+}</pre>
+  <p>Você pode pedir ao Claude que crie esse arquivo e explique cada linha. Ao responder um pedido de permissão com uma aprovação permanente, o Claude grava a regra em <code>.claude/settings.local.json</code>, que vale só no seu computador.</p>
+
+  <h3>Nível 5: Claude na nuvem, direto no GitHub</h3>
+  <p>Em <b>claude.ai/code</b> (Claude Code na web), o Claude trabalha em um ambiente na nuvem, ligado ao seu GitHub pelo aplicativo <i>Claude GitHub App</i>. Ele clona o repositório, faz as mudanças em uma branch, envia (push) e pode abrir um pull request. Você revisa e integra pelo GitHub, e depois faz pull no VS Code. É útil para tarefas mais longas ou para trabalhar pelo celular. Exige plano pago e autorização de acesso aos repositórios.</p>
+  <div class="nota azul">
+    <span class="t">Limite importante</span>
+    <p>Quanto mais automação, mais importante é a revisão. Não libere permissões amplas e permanentes para todos os comandos, não use o modo Auto em projetos com informação sensível e mantenha o push sob confirmação até dominar o fluxo.</p>
+  </div>
+</section>
+
+<!-- ============================ 16 ROTINA ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 16 · Rotina</div>
+  <h2>Rotina de trabalho e problemas comuns</h2>
+  <p class="lead">Quando você volta ao projeto em outro dia, confira a pasta, a branch e o estado do Git antes de pedir novas alterações à IA.</p>
+
+  <div class="duas">
+    <figure style="margin-top:0">
+      <img src="diagramas/rotina.svg" alt="Rotina de cada sessão">
+      <figcaption><b>Figura 24.</b> Rotina de cada sessão. Esquema autoral.</figcaption>
+    </figure>
+    <div>
+      <ol class="passos">
+        <li><b>File &gt; Open Folder</b>: abra a pasta do projeto.</li>
+        <li>Confira a <b>branch</b> na Status Bar.</li>
+        <li>Faça <b>Pull</b>: traga o que mudou no remoto.</li>
+        <li>Peça <b>uma</b> mudança ao Claude, em modo Plan ou Manual.</li>
+        <li><b>Execute</b> e confira a saída.</li>
+        <li><b>Revise</b> as diferenças no Source Control.</li>
+        <li><b>Commit</b> com mensagem clara.</li>
+        <li><b>Push</b> e confira no GitHub.</li>
+      </ol>
+    </div>
+  </div>
+
+  <h3>Erros comuns e primeiros passos</h3>
+  <table>
+    <thead><tr><th>Sintoma</th><th>O que fazer</th></tr></thead>
+    <tbody>
+      <tr><td>Git não encontrado</td><td>Reabra o VS Code depois de instalar o Git. Teste <code>git --version</code> no terminal.</td></tr>
+      <tr><td>Python não encontrado</td><td>Confira a instalação e escolha o interpretador pela Status Bar ou pela paleta.</td></tr>
+      <tr><td>Repository not found</td><td>Confira o endereço, a conta conectada, a permissão no repositório e o login no navegador.</td></tr>
+      <tr><td>Nothing to commit</td><td>Nada foi preparado: confira <i>Changes</i> e clique em <b>+</b> nos arquivos.</td></tr>
+      <tr><td>Push rejeitado</td><td>O remoto tem mudanças novas. Faça pull antes. Não force o envio.</td></tr>
+      <tr><td>Conflito de merge</td><td>Abra os arquivos marcados, compare as versões e decida o conteúdo correto. Peça ajuda ao Claude para explicar o conflito.</td></tr>
+      <tr><td>Claude alterou algo indevido</td><td>Pare. Revise a comparação, use <i>Rewind code to here</i> ou recuse a mudança.</td></tr>
+      <tr><td>Ícone do Claude não aparece</td><td>Abra um arquivo (o ícone fica no editor) ou use <i>Claude Code</i> na Status Bar. Confira a versão do VS Code (1.94.0 ou posterior).</td></tr>
+    </tbody>
+  </table>
+  <div class="nota">
+    <span class="t">Atalho de diagnóstico</span>
+    <p>Antes de corrigir, peça: “Analise esta mensagem de erro, identifique a causa provável e proponha uma solução sem apagar arquivos nem alterar o histórico.”</p>
+  </div>
+</section>
+
+<!-- ============================ 17 GITLAB ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 17 · Alternativa</div>
+  <h2>GitLab: as equivalências</h2>
+  <p class="lead">Se a sua instituição ou equipe usa GitLab, o fluxo é o mesmo. Mudam alguns nomes e a organização das telas.</p>
+  <table>
+    <thead><tr><th>Conceito</th><th>GitHub</th><th>GitLab</th></tr></thead>
+    <tbody>
+      <tr><td>Onde o código mora</td><td>Repositório</td><td>Projeto (o repositório é parte do projeto e não existe sem ele)</td></tr>
+      <tr><td>Visibilidade</td><td>Público ou privado</td><td>Privado, interno ou público</td></tr>
+      <tr><td>Pedido de integração</td><td>Pull request</td><td>Merge request (MR)</td></tr>
+      <tr><td>Automação</td><td>GitHub Actions</td><td>CI/CD (pipelines)</td></tr>
+      <tr><td>Hospedagem</td><td>Serviço na nuvem (github.com)</td><td>GitLab.com, Self-Managed (infraestrutura própria) ou Dedicated</td></tr>
+    </tbody>
+  </table>
+  <p>No VS Code, clonar, fazer commit, push e pull funciona da mesma forma: cole o endereço HTTPS do projeto do GitLab em <b>Clone Repository</b>. A autenticação segue o método configurado no GitLab da sua organização.</p>
+  <div class="nota"><span class="t">Projeto interno</span><p>No GitLab, “interno” significa visível para usuários autenticados da instância. Em uma instância institucional, isso pode incluir muitas pessoas. Na dúvida, use “privado”.</p></div>
+</section>
+
+<!-- ============================ 18 SEGURANÇA ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 18 · Boas práticas</div>
+  <h2>Segurança e checklist final</h2>
+  <p class="lead">Quem trabalha com segurança pública precisa de atenção redobrada ao usar IA e repositórios externos.</p>
+  <h3>Não coloque em projetos de estudo</h3>
+  <p>Registros de ocorrência reais, laudos, inquéritos, dados pessoais, credenciais, informações de inteligência, imagens operacionais ou arquivos institucionais não autorizados. Use exemplos sintéticos, <b>mesmo em repositório privado</b>.</p>
+  <pre class="prompt" data-titulo="Prompt 3 · Proteger arquivos locais">Confira o arquivo .gitignore e inclua configurações locais, ambientes
+virtuais, caches e arquivos de segredos. Não leia o conteúdo desses
+arquivos, não publique segredos e mostre as alterações para revisão.</pre>
+  <p>O <code>.gitignore</code> evita rastrear arquivos ainda não versionados, mas não apaga o que já entrou no histórico. Se um segredo vazar, revogue ou troque a credencial imediatamente, comunique conforme as regras institucionais e avalie a remoção segura do histórico (veja a referência do GitHub sobre dados sensíveis).</p>
+
+  <h3>Conferência antes de encerrar</h3>
+  <ul class="check">
+    <li>VS Code, Git e Python instalados e verificados no terminal.</li>
+    <li>Conta no GitHub criada, com e-mail verificado e 2FA ativa.</li>
+    <li>Repositório privado criado, com README e .gitignore.</li>
+    <li>Repositório clonado e aberto no VS Code.</li>
+    <li>Claude Code instalado, conectado e em modo Manual ou Plan.</li>
+    <li>Estrutura criada pelo prompt e programa executado com a saída conferida.</li>
+    <li>Diferenças revisadas e arquivos sensíveis excluídos.</li>
+    <li>Commit registrado e push autorizado e realizado.</li>
+    <li>Branch e pull request testados e histórico conferido no GitHub.</li>
+    <li>CLAUDE.md e regras de permissão criados e revisados.</li>
+  </ul>
+  <div class="nota"><span class="t">Próximo passo</span><p>Reutilize este fluxo na atividade prática do repositório <i>Python: Do Raciocínio à Execução</i>: faça uma mudança pequena por vez, execute, revise, versione e só então compartilhe.</p></div>
+</section>
+
+<!-- ============================ 19 REFERÊNCIAS ============================ -->
+<section class="cap">
+  <div class="cap-rotulo">Capítulo 19 · Fontes</div>
+  <h2>Referências oficiais e créditos</h2>
+  <p class="lead">Páginas consultadas em 15/12/2026. Use-as para conferir mudanças de interface, de instalação e de recursos disponíveis.</p>
+  <h3>Instalação</h3>
+  <ol class="refs">
+    <li>VS Code, download: https://code.visualstudio.com/download</li>
+    <li>VS Code no Windows: https://code.visualstudio.com/docs/setup/windows</li>
+    <li>Git para Windows: https://git-scm.com/install/windows</li>
+    <li>Python para Windows: https://www.python.org/downloads/windows/</li>
+  </ol>
+  <h3>VS Code</h3>
+  <ol class="refs">
+    <li>Interface: https://code.visualstudio.com/docs/getstarted/userinterface</li>
+    <li>Idioma: https://code.visualstudio.com/docs/configure/locales</li>
+    <li>Edição e Auto Save: https://code.visualstudio.com/docs/editing/codebasics</li>
+    <li>Python (início rápido): https://code.visualstudio.com/docs/python/python-quick-start</li>
+    <li>Controle de versão (início rápido): https://code.visualstudio.com/docs/sourcecontrol/quickstart</li>
+    <li>Controle de versão (visão geral): https://code.visualstudio.com/docs/sourcecontrol/overview</li>
+    <li>Branches: https://code.visualstudio.com/docs/sourcecontrol/branches-worktrees</li>
+    <li>GitHub no VS Code: https://code.visualstudio.com/docs/sourcecontrol/github</li>
+  </ol>
+  <h3>GitHub</h3>
+  <ol class="refs">
+    <li>Criar conta: https://docs.github.com/pt/get-started/start-your-journey/creating-an-account-on-github</li>
+    <li>Configurar 2FA: https://docs.github.com/pt/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication</li>
+    <li>Criar repositório: https://docs.github.com/pt/repositories/creating-and-managing-repositories/creating-a-new-repository</li>
+    <li>Sobre repositórios: https://docs.github.com/pt/repositories/creating-and-managing-repositories/about-repositories</li>
+    <li>Visibilidade: https://docs.github.com/pt/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility</li>
+    <li>Clonar: https://docs.github.com/pt/repositories/creating-and-managing-repositories/cloning-a-repository</li>
+    <li>E-mail de commit: https://docs.github.com/pt/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address</li>
+    <li>Pull request: https://docs.github.com/pt/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request</li>
+    <li>Dados sensíveis: https://docs.github.com/pt/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository</li>
+  </ol>
+  <h3>GitLab</h3>
+  <ol class="refs">
+    <li>Repositório: https://docs.gitlab.com/user/project/repository/</li>
+    <li>Merge requests: https://docs.gitlab.com/user/project/merge_requests/</li>
+    <li>Visibilidade: https://docs.gitlab.com/user/public_access/</li>
+  </ol>
+  <h3>Claude Code (Anthropic)</h3>
+  <ol class="refs">
+    <li>Extensão para VS Code: https://code.claude.com/docs/en/vs-code</li>
+    <li>Uso da extensão (modos, revisão, sessões): https://code.claude.com/docs/en/vs-code-guide</li>
+    <li>CLAUDE.md e memória: https://code.claude.com/docs/en/memory</li>
+    <li>Permissões: https://code.claude.com/docs/en/permissions</li>
+    <li>Configurações: https://code.claude.com/docs/en/settings</li>
+    <li>Claude Code na web: https://code.claude.com/docs/en/claude-code-on-the-web</li>
+    <li>Boas práticas: https://code.claude.com/docs/en/best-practices</li>
+  </ol>
+
+  <h3>Créditos das imagens</h3>
+  <p class="pequeno">Telas da documentação do Visual Studio Code: © Microsoft, licença Creative Commons Attribution 3.0 United States (repositório microsoft/vscode-docs). Telas do GitHub Docs: © GitHub, licença Creative Commons Attribution 4.0 International (repositório github/docs). As imagens são reproduzidas inteiras, sem cortes. As marcações numeradas em vermelho foram acrescentadas neste manual. Diagramas e esquemas: autorais. As licenças não concedem direitos sobre marcas e logotipos, que pertencem aos seus titulares. Este material não tem vínculo com Microsoft, GitHub, GitLab ou Anthropic.</p>
+
+  <h3>Validação e limites desta edição</h3>
+  <p class="pequeno">Os passos foram conferidos com o texto das páginas oficiais na data indicada, e as telas foram baixadas das próprias páginas. Não foi possível executar as instalações, a criação de conta, a autenticação nem a extensão do Claude Code em um Windows real. Por isso, os caminhos podem variar por versão, idioma, plano e configuração institucional. A edição anterior (1.1) foi usada como roteiro.</p>
+</section>
+
+</body>
+</html>

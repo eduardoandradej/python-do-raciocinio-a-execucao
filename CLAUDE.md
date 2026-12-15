@@ -24,6 +24,7 @@ Repositório educacional **Python — Do Raciocínio à Execução**: material i
 - `13-do-portugues-ao-python/erros/` contém **erros de propósito**: esses arquivos devem continuar falhando com o tipo indicado no nome. Não os "corrija".
 - Exercícios: Parte 1 em `exercicios/README.md`, Parte 2 em `exercicios/PARTE_2.md`; gabaritos executáveis em `exercicios/gabaritos/`.
 - `colab/` é o laboratório virtual (Caso Rio Morto, capítulos 00–10, uma só história ligada aos módulos). Notebooks e páginas são **gerados** por `colab/ferramentas/` (`gerar_notebooks.py`, `gerar_paginas.py`): edite os geradores, não os `.ipynb`. Valide com `validar_notebooks.py --respostas`.
+- `manual/` é o manual de apoio em PDF (VS Code, Git, GitHub, Claude Code). Edite `manual/fonte/manual.html` e os geradores; regenere com `python3 manual/fonte/diagramas.py` e `node manual/fonte/gerar_pdf.js`. Telas oficiais em `manual/fonte/img/` mantêm a atribuição de licença.
 
 ## Limites de conteúdo
 
