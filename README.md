@@ -18,13 +18,9 @@ Material **complementar, independente e não oficial** para participantes do MBA
 
 ## 📚 Conteúdo do curso
 
-<table>
-<tr>
-<th width="50%">🟦 PARTE 1 · Do raciocínio ao primeiro programa<br/><sub>módulos 00–08</sub></th>
-<th width="50%">🟩 PARTE 2 · Repetição e estruturas de dados<br/><sub>módulos 09–13</sub></th>
-</tr>
-<tr>
-<td valign="top">
+### 🟦 Parte 1 · Do raciocínio ao primeiro programa
+
+<sub>módulos 00–08</sub>
 
 | Módulo | Assuntos |
 |---|---|
@@ -40,8 +36,9 @@ Material **complementar, independente e não oficial** para participantes do MBA
 
 **▶ [Começar a Parte 1](00-boas-vindas/README.md)** · [🗺️ Mapa](#parte-1--do-raciocínio-ao-primeiro-programa) · [🏋️ Exercícios](exercicios/README.md)
 
-</td>
-<td valign="top">
+### 🟩 Parte 2 · Repetição e estruturas de dados
+
+<sub>módulos 09–13</sub>
 
 | Módulo | Assuntos |
 |---|---|
@@ -52,10 +49,6 @@ Material **complementar, independente e não oficial** para participantes do MBA
 | [**13 · Do português ao Python**](13-do-portugues-ao-python/README.md) | tradução lado a lado, `input()` é texto, maiúsculas, mensagens de erro |
 
 **▶ [Começar a Parte 2](09-repeticao/README.md)** · [🗺️ Mapa](#parte-2--repetição-e-estruturas-de-dados) · [🏋️ Exercícios](exercicios/PARTE_2.md)
-
-</td>
-</tr>
-</table>
 
 ---
 
