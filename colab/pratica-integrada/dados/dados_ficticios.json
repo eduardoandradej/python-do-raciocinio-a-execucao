@@ -1,0 +1,132 @@
+{
+  "registro_inicial": {
+    "registro": "RO-0147/2026-DFRM",
+    "municipio": "Rio Morto",
+    "natureza": "Homicídio",
+    "vitimas": 1,
+    "identificacao_confirmada": false,
+    "investigacao_concluida": false
+  },
+  "materiais_local": [
+    "Aparelho celular",
+    "Documento",
+    "Fragmento de tecido",
+    "Amostra biológica",
+    "Impressão papilar"
+  ],
+  "documentos": [
+    "Depoimento",
+    "Relatório",
+    "Depoimento",
+    "Laudo",
+    "Relatório",
+    "Depoimento",
+    "Laudo"
+  ],
+  "registros_temporais": [
+    [
+      "08:00",
+      "Ponto A"
+    ],
+    [
+      "09:30",
+      "Ponto B"
+    ],
+    [
+      "11:20",
+      "Ponto C"
+    ],
+    [
+      "14:10",
+      "Ponto D"
+    ]
+  ],
+  "apreensoes": {
+    "celulares": 8,
+    "computadores": 2,
+    "porcoes": 35,
+    "documentos": 12,
+    "dispositivos": 3
+  },
+  "flagrantes": [
+    {
+      "id": "APF-0031/2026",
+      "documentos_recebidos": 8,
+      "documentos_pendentes": 0
+    },
+    {
+      "id": "APF-0032/2026",
+      "documentos_recebidos": 6,
+      "documentos_pendentes": 2
+    },
+    {
+      "id": "APF-0033/2026",
+      "documentos_recebidos": 7,
+      "documentos_pendentes": 1
+    }
+  ],
+  "dados_digitais": [
+    {
+      "dispositivo": "CEL-001",
+      "mensagens": 320,
+      "imagens": 85,
+      "videos": 12
+    },
+    {
+      "dispositivo": "CEL-002",
+      "mensagens": 580,
+      "imagens": 140,
+      "videos": 28
+    },
+    {
+      "dispositivo": "CEL-003",
+      "mensagens": 210,
+      "imagens": 65,
+      "videos": 7
+    }
+  ],
+  "redes_sociais": [
+    {
+      "id": "RS-001",
+      "categoria": "Publicação",
+      "documentado": true
+    },
+    {
+      "id": "RS-002",
+      "categoria": "Imagem",
+      "documentado": true
+    },
+    {
+      "id": "RS-003",
+      "categoria": "Vídeo",
+      "documentado": false
+    }
+  ],
+  "procedimentos": [
+    {
+      "id": "PROC-001",
+      "tipo": "Inquérito",
+      "situacao": "Em andamento"
+    },
+    {
+      "id": "PROC-002",
+      "tipo": "Flagrante",
+      "situacao": "Formalizado"
+    },
+    {
+      "id": "PROC-003",
+      "tipo": "Flagrante",
+      "situacao": "Formalizado"
+    },
+    {
+      "id": "PROC-004",
+      "tipo": "Relatório",
+      "situacao": "Pendente"
+    },
+    {
+      "id": "PROC-005",
+      "tipo": "Exame",
+      "situacao": "Pendente"
+    }
+  ]
+}
