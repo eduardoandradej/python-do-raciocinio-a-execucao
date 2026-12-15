@@ -4,7 +4,7 @@
 # Português estruturado:          Python:
 #   contador = 1                    contador = 1
 #   enquanto contador <= 5:         while contador <= 5:
-#       escrever(contador)              print(contador)
+#       escreva(contador)               print(contador)
 #       contador = contador + 1         contador = contador + 1
 #
 # As três partes da variável de controle:

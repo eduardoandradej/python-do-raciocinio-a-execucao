@@ -21,7 +21,7 @@ Uma variável comum é **uma gaveta**. Uma lista é **uma fileira de gavetas num
 | Português estruturado | Python |
 |---|---|
 | `unidades = ["Alfa", "Bravo"]` | `unidades = ["Alfa", "Bravo"]` |
-| `escrever(unidades[0])` | `print(unidades[0])` |
+| `escreva(unidades[0])` | `print(unidades[0])` |
 | `lista.adicionar(valor)` | `lista.append(valor)` |
 | `tamanho(lista)` | `len(lista)` |
 

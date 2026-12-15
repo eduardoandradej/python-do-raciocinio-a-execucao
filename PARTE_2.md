@@ -76,9 +76,9 @@ Uma lista guarda vários valores **em ordem**, numa única variável. O índice 
 
 ## 13 · Do português estruturado ao Python
 
-![Como ler uma mensagem de erro do Python](assets/ilustracoes/anatomia-do-erro.svg)
+![A troca de palavras: do português estruturado ao Python](assets/ilustracoes/portugues-para-python.svg)
 
-`enquanto → while`, `para → for`, `adicionar → append`, `tamanho → len`. As armadilhas: `input()` devolve texto, maiúsculas importam, o bloco é o recuo. E quando der erro: **leia a última linha**.
+`escreva → print`, `leia → input`, `se/senão se/senão → if/elif/else`, `enquanto → while`, `para … em intervalo → for … in range`, `adicionar → append`, `tamanho → len`; colchetes, operadores, dois-pontos e recuo são os mesmos. As armadilhas: `input()` devolve texto, maiúsculas importam, o bloco é o recuo. E quando der erro: **leia a última linha**.
 
 **[▶ Abrir o módulo 13](13-do-portugues-ao-python/README.md)** · **[🏋️ Exercícios da Parte 2](exercicios/PARTE_2.md)**
 

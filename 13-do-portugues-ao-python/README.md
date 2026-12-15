@@ -10,33 +10,34 @@
 
 > **Objetivo:** traduzir com segurança um algoritmo escrito em **português estruturado** para **Python**, conhecer as armadilhas da tradução (tipos, `input()`, maiúsculas) e **ler mensagens de erro** sem medo.
 
-> ℹ️ A notação em português estruturado usada aqui pode variar um pouco da usada em aula (por exemplo, `←` em vez de `=`, ou `fim-se`). O que importa é a **correspondência de ideias**.
+> ℹ️ A notação em português estruturado segue a **tabela de troca de palavras** usada em aula (`escreva`, `leia`, `se`/`senão se`/`senão`, `para … em intervalo(…):`). Outras apostilas usam variações, como `←` ou `fim-se`; o que importa é a **correspondência de ideias**.
 
 ---
 
 ## 🔤 Troca de palavras
 
-O raciocínio é o mesmo; **muda o vocabulário** e a forma de marcar os blocos (dois-pontos e recuo).
+O raciocínio é o mesmo e **só muda o vocabulário**. Colchetes, parênteses, chaves, operadores, dois-pontos e recuo são **os mesmos** nas duas notações.
 
-![Tabela de correspondência entre português estruturado e Python](../assets/ilustracoes/portugues-para-python.svg)
+![A troca de palavras: do português estruturado ao Python](../assets/ilustracoes/portugues-para-python.svg)
 
 <details>
 <summary>📋 <b>Tabela completa (copiável)</b></summary>
 
-| Ideia | Português estruturado | Python | Visto em |
+| Grupo | Português estruturado | Python | Visto em |
 |---|---|---|---|
-| Mostrar | `escrever("Olá")` | `print("Olá")` | [02](../02-ambiente-de-execucao/README.md) |
-| Ler do teclado | `nota = ler()` | `nota = float(input("Nota: "))` | [03](../03-variaveis-e-tipos/README.md) |
-| Atribuir | `total ← 0` ou `total = 0` | `total = 0` | [03](../03-variaveis-e-tipos/README.md) |
-| Decisão | `se cond então ... senão ... fim-se` | `if cond:` / `else:` | [05](../05-logica-e-condicionais/README.md) |
-| Várias decisões | `senão se` | `elif` | [05](../05-logica-e-condicionais/README.md) |
-| Lógicos | `e`, `ou`, `não` | `and`, `or`, `not` | [05](../05-logica-e-condicionais/README.md) |
-| Repetir com condição | `enquanto cond faça ... fim-enquanto` | `while cond:` | [09](../09-repeticao/README.md) |
-| Repetir N vezes | `para i em intervalo(1, 6) faça` | `for i in range(1, 6):` | [09](../09-repeticao/README.md) |
-| Lista | `lista.adicionar(x)`, `tamanho(lista)` | `lista.append(x)`, `len(lista)` | [10](../10-listas/README.md) |
-| Dicionário | `ficha["unidade"]` | `ficha["unidade"]` | [12](../12-dicionarios/README.md) |
-| Verdadeiro / falso | `verdadeiro`, `falso` | `True`, `False` | [04](../04-operadores/README.md) |
-| Fim de bloco | `fim-se`, `fim-enquanto` | **o recuo termina** | todos |
+| Entrada e saída | `escreva(...)` | `print(...)` | [02](../02-ambiente-de-execucao/README.md) |
+| Entrada e saída | `leia()` | `input()` | [03](../03-variaveis-e-tipos/README.md) |
+| Tipos e valores | `inteiro(x)`, `real(x)`, `texto(x)`, `tipo(x)` | `int(x)`, `float(x)`, `str(x)`, `type(x)` | [03](../03-variaveis-e-tipos/README.md) |
+| Tipos e valores | `Verdadeiro`, `Falso` | `True`, `False` | [03](../03-variaveis-e-tipos/README.md) |
+| Lógica e decisão | `e`, `ou`, `não` | `and`, `or`, `not` | [05](../05-logica-e-condicionais/README.md) |
+| Lógica e decisão | `se`, `senão se`, `senão` | `if`, `elif`, `else` | [05](../05-logica-e-condicionais/README.md) |
+| Repetição | `enquanto` | `while` | [09](../09-repeticao/README.md) |
+| Repetição | `para i em intervalo(1, 6):` | `for i in range(1, 6):` | [09](../09-repeticao/README.md) |
+| Listas | `tamanho(notas)`, `notas.adicionar(8)` | `len(notas)`, `notas.append(8)` | [10](../10-listas/README.md) |
+| Listas | `para nota em notas:` | `for nota in notas:` | [10](../10-listas/README.md) |
+| Dicionários | `"Participante A" em notas` | `"Participante A" in notas` | [12](../12-dicionarios/README.md) |
+| Dicionários | `para nome, nota em notas.itens():` | `for nome, nota in notas.items():` | [12](../12-dicionarios/README.md) |
+| Iguais nos dois | `[ ]`, `( )`, `{ }`, operadores, dois-pontos, recuo | os mesmos | todos |
 
 </details>
 
@@ -46,16 +47,18 @@ O raciocínio é o mesmo; **muda o vocabulário** e a forma de marcar os blocos 
 
 ### Média de duas notas · [01_media_duas_notas.py](01_media_duas_notas.py)
 
+![Lado a lado: o mesmo algoritmo nas duas notações](../assets/ilustracoes/lado-a-lado-media.svg)
+
 | Português estruturado | Python |
 |---|---|
-| `nota1 = ler()` | `nota1 = float(input("Nota 1: "))` |
-| `nota2 = ler()` | `nota2 = float(input("Nota 2: "))` |
+| `nota1 = real(leia())` | `nota1 = float(input("Nota 1: "))` |
+| `nota2 = real(leia())` | `nota2 = float(input("Nota 2: "))` |
 | `media = (nota1 + nota2) / 2` | `media = (nota1 + nota2) / 2` |
-| `escrever("Média:", media)` | `print("Média:", media)` |
-| `se media >= 7 então` | `if media >= 7:` |
-| `    escrever("Aprovado")` | `    print("Aprovado")` |
-| `senão` | `else:` |
-| `    escrever("Em recuperação")` | `    print("Em recuperação")` |
+| `escreva("Média:", media)` | `print("Média:", media)` |
+| `se media >= 7:` | `if media >= 7:` |
+| `    escreva("Aprovado")` | `    print("Aprovado")` |
+| `senão:` | `else:` |
+| `    escreva("Em recuperação")` | `    print("Em recuperação")` |
 
 ```bash
 python3 13-do-portugues-ao-python/01_media_duas_notas.py
@@ -95,10 +98,9 @@ Em recuperação
 | Português estruturado | Python |
 |---|---|
 | `contador = 1` | `contador = 1` |
-| `enquanto contador <= 5 faça` | `while contador <= 5:` |
-| `    escrever(contador)` | `    print(contador)` |
+| `enquanto contador <= 5:` | `while contador <= 5:` |
+| `    escreva(contador)` | `    print(contador)` |
 | `    contador = contador + 1` | `    contador = contador + 1` |
-| `fim-enquanto` | *(o recuo termina)* |
 
 Arquivo: [`09-repeticao/02_enquanto.py`](../09-repeticao/02_enquanto.py)
 
@@ -109,9 +111,8 @@ Arquivo: [`09-repeticao/02_enquanto.py`](../09-repeticao/02_enquanto.py)
 
 | Português estruturado | Python |
 |---|---|
-| `para i em intervalo(1, 11) faça` | `for i in range(1, 11):` |
-| `    escrever(7, "x", i, "=", 7 * i)` | `    print(7, "x", i, "=", 7 * i)` |
-| `fim-para` | *(o recuo termina)* |
+| `para i em intervalo(1, 11):` | `for i in range(1, 11):` |
+| `    escreva(7, "x", i, "=", 7 * i)` | `    print(7, "x", i, "=", 7 * i)` |
 
 Arquivo: [`09-repeticao/08_tabuada.py`](../09-repeticao/08_tabuada.py)
 
@@ -123,9 +124,9 @@ Arquivo: [`09-repeticao/08_tabuada.py`](../09-repeticao/08_tabuada.py)
 | Português estruturado | Python |
 |---|---|
 | `valores = []` | `valores = []` |
-| `para i em intervalo(3) faça` | `for i in range(3):` |
-| `    valores.adicionar(ler())` | `    valores.append(int(input("Valor: ")))` |
-| `escrever(tamanho(valores))` | `print(len(valores))` |
+| `para i em intervalo(3):` | `for i in range(3):` |
+| `    valores.adicionar(inteiro(leia()))` | `    valores.append(int(input("Valor: ")))` |
+| `escreva(tamanho(valores))` | `print(len(valores))` |
 
 Arquivo: [`10-listas/06_ler_tres_numeros.py`](../10-listas/06_ler_tres_numeros.py)
 
@@ -137,10 +138,10 @@ Arquivo: [`10-listas/06_ler_tres_numeros.py`](../10-listas/06_ler_tres_numeros.p
 | Português estruturado | Python |
 |---|---|
 | `contagem = {}` | `contagem = {}` |
-| `para tipo em recebidos faça` | `for tipo in recebidos:` |
-| `    se tipo em contagem então` | `    if tipo in contagem:` |
+| `para tipo em recebidos:` | `for tipo in recebidos:` |
+| `    se tipo em contagem:` | `    if tipo in contagem:` |
 | `        contagem[tipo] = contagem[tipo] + 1` | `        contagem[tipo] = contagem[tipo] + 1` |
-| `    senão` | `    else:` |
+| `    senão:` | `    else:` |
 | `        contagem[tipo] = 1` | `        contagem[tipo] = 1` |
 
 Arquivo: [`12-dicionarios/03_contar.py`](../12-dicionarios/03_contar.py)
@@ -153,7 +154,7 @@ Arquivo: [`12-dicionarios/03_contar.py`](../12-dicionarios/03_contar.py)
 
 ### 1. `type()` e o `input()` que sempre devolve texto · [02_tipos_e_input.py](02_tipos_e_input.py)
 
-No português estruturado, `ler()` costuma "adivinhar" o tipo. Em Python, **`input()` devolve sempre `str`**; quem converte é você (`int()`, `float()`).
+Na tabela, `leia()` vira `input()` e a conversão é um passo **separado** nos dois lados: `real(leia())` vira `float(input())`, `inteiro(leia())` vira `int(input())`. Em Python, **`input()` devolve sempre `str`**; sem converter, o número digitado continua sendo texto.
 
 ```python
 print(type(10), type(2.5), type("texto"), type(True))
@@ -223,7 +224,7 @@ Unidade Alfa
 
 ### 3. O bloco é o recuo
 
-No português estruturado, `fim-se` e `fim-enquanto` fecham o bloco. Em Python, **quem fecha o bloco é o recuo**. Uma linha a menos de recuo **sai** do bloco; isso muda o resultado sem gerar erro.
+Na notação da aula, o bloco já é marcado por **dois-pontos e recuo**, como em Python (não há `fim-se`). A diferença é que, em Python, o recuo é **obrigatório e exato**: uma linha a menos de recuo **sai** do bloco, o que muda o resultado sem gerar erro; um recuo faltando gera `IndentationError`.
 
 | Recuado: **dentro** do `for` (3 vezes) | Sem recuo: **depois** do `for` (1 vez) |
 |---|---|
@@ -288,15 +289,19 @@ NameError: name 'Total' is not defined. Did you mean: 'total'?
 
 | Português estruturado | Python |
 |---|---|
-| `escrever("Total:", total)` | `print("Total:", total)` |
-| `idade = ler()` *(número inteiro)* | `idade = int(input("Idade: "))` |
-| `se pendencias = 0 então` | `if pendencias == 0:` ⚠️ comparação é `==` |
-| `enquanto resposta <> "n" faça` | `while resposta != "n":` |
-| `para i em intervalo(10) faça` | `for i in range(10):` |
+| `escreva("Total:", total)` | `print("Total:", total)` |
+| `idade = inteiro(leia())` | `idade = int(input("Idade: "))` |
+| `x = texto(10)` | `x = str(10)` |
+| `se pendencias == 0:` | `if pendencias == 0:` |
+| `senão se pendencias <= 5:` | `elif pendencias <= 5:` |
+| `enquanto resposta != "n":` | `while resposta != "n":` |
+| `para i em intervalo(10):` | `for i in range(10):` |
 | `notas.adicionar(8.5)` | `notas.append(8.5)` |
-| `escrever(tamanho(notas))` | `print(len(notas))` |
-| `se "unidade" em ficha então` | `if "unidade" in ficha:` |
-| `se nota >= 7 e frequencia >= 75 então` | `if nota >= 7 and frequencia >= 75:` |
+| `escreva(tamanho(notas))` | `print(len(notas))` |
+| `se "unidade" em ficha:` | `if "unidade" in ficha:` |
+| `se nota >= 7 e frequencia >= 75:` | `if nota >= 7 and frequencia >= 75:` |
+| `para nome, nota em notas.itens():` | `for nome, nota in notas.items():` |
+| `escreva(Verdadeiro e não Falso)` | `print(True and not False)` |
 
 </details>
 
@@ -317,7 +322,7 @@ O terminal continua sendo o laboratório desta aula: ele mostra o ciclo completo
 <summary>📌 <b>Resumo em uma tela</b></summary>
 
 - Mesmo raciocínio, outro vocabulário: `escrever→print`, `ler→input`, `se→if`, `enquanto→while`, `para→for`, `adicionar→append`, `tamanho→len`.
-- Em Python o bloco é **`:` + recuo**; não existe `fim-se`.
+- Colchetes, parênteses, chaves, operadores, dois-pontos e recuo são **os mesmos**; em Python o recuo é obrigatório.
 - `input()` devolve **texto**: converta com `int()`/`float()`; decimal com **ponto**.
 - Maiúsculas importam: `Nota ≠ nota`, `True` e `False` com inicial maiúscula.
 - Erro? Leia a **última linha**, depois o **número da linha**, corrija e execute de novo.

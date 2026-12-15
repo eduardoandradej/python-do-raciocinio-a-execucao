@@ -3,7 +3,7 @@
 #
 # Português estruturado:              Python:
 #   para numero em intervalo(1, 6):     for numero in range(1, 6):
-#       escrever(numero)                    print(numero)
+#       escreva(numero)                     print(numero)
 #
 # range(início, fim) vai do início até fim - 1: O FIM NÃO ENTRA.
 # O for cuida sozinho do início, da condição e da atualização.

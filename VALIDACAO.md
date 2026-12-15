@@ -36,8 +36,8 @@ Registro do que foi **efetivamente testado** e do que **depende de conferência*
 | Mensagens de erro citadas | a última linha de cada erro de `erros/`, do exercício P2-20 (4 erros, na ordem em que aparecem) e das tabelas de erros comuns | idênticas em 3.11, 3.12 e 3.13 |
 | Alterações ao vivo sugeridas | aplicadas numa cópia e executadas: `< 5` e `<= 10`; sem atualização (repete `1`); `soma = 0` dentro do laço (dá 5); média com `0` direto; tabuada com `input()`; múltiplos de 3 (dá 6); `unidades[10]`; `append` em tupla; `Participante E` 9.8; desempacotar 2 de 3; `KeyError` sem `get` e sem `if`; `("Gestão", 2)` (dá 14 h); `7,5` com vírgula; correção do `NameError`; lista `tempos` | todas conforme o texto |
 | Desafios "Qual é a saída?" e "Quantas voltas?" | executados | respostas conferem |
-| Ilustrações novas | 12 SVGs gerados por script, renderizados em PNG sobre fundo escuro e inspecionados; os textos de código e o traceback desenhados conferem com os scripts | legíveis; 1 SVG inválido (`<` sem escape) e 3 desalinhamentos corrigidos |
-| Links, imagens e âncoras | mesmo verificador da Parte 1, em todos os `.md` | 439 verificados, 0 quebrados; 53 SVGs válidos, 0 órfãos |
+| Ilustrações novas | 13 SVGs gerados por script, renderizados em PNG sobre fundo escuro e inspecionados; os textos de código e o traceback desenhados conferem com os scripts | legíveis; 1 SVG inválido (`<` sem escape) e 3 desalinhamentos corrigidos |
+| Links, imagens e âncoras | mesmo verificador da Parte 1, em todos os `.md` | 424 verificados, 0 quebrados; 54 SVGs válidos, 0 órfãos |
 | Mermaid | 18 blocos no total (6 novos) analisados e renderizados com Mermaid 11 | 0 erros |
 | Dados sensíveis e codificação | mesma busca da Parte 1 nos arquivos novos | nenhum dado real; UTF-8, LF |
 

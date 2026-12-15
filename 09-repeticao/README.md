@@ -58,7 +58,7 @@ python3 09-repeticao/01_sem_repeticao.py
 |---|---|
 | `contador = 1` | `contador = 1` |
 | `enquanto contador <= 5:` | `while contador <= 5:` |
-| `    escrever(contador)` | `    print(contador)` |
+| `    escreva(contador)` | `    print(contador)` |
 | `    contador = contador + 1` | `    contador = contador + 1` |
 
 ```mermaid
@@ -209,11 +209,11 @@ Quando **não sabemos quantas vezes** vamos repetir, combinamos um valor que sig
 | Português estruturado | Python |
 |---|---|
 | `total = 0` | `total = 0` |
-| `quantidade = ler()` | `quantidade = int(input("..."))` |
+| `quantidade = inteiro(leia())` | `quantidade = int(input("..."))` |
 | `enquanto quantidade != 0:` | `while quantidade != 0:` |
 | `    total = total + quantidade` | `    total = total + quantidade` |
-| `    quantidade = ler()` | `    quantidade = int(input("..."))` |
-| `escrever(total)` | `print("Total...", total)` |
+| `    quantidade = inteiro(leia())` | `    quantidade = int(input("..."))` |
+| `escreva(total)` | `print("Total...", total)` |
 
 ### ▶️ Executar · [05_repetir_ate_zero.py](05_repetir_ate_zero.py)
 
@@ -304,7 +304,7 @@ Quando **sabemos quantas voltas** queremos, o `for` é mais curto: ele cuida soz
 | Português estruturado | Python |
 |---|---|
 | `para numero em intervalo(1, 6):` | `for numero in range(1, 6):` |
-| `    escrever(numero)` | `    print(numero)` |
+| `    escreva(numero)` | `    print(numero)` |
 
 | `while` (3 linhas de controle) | `for` (1 linha) |
 |---|---|

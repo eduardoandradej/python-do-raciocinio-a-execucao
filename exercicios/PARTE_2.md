@@ -134,24 +134,22 @@ Traduza para Python e teste com `4`, `8`, `6`, `10`, `0`:
 
 ```text
 horas = []
-valor = ler()
-enquanto valor <> 0 faça
+total = 0
+valor = inteiro(leia())
+enquanto valor != 0:
     horas.adicionar(valor)
-    valor = ler()
-fim-enquanto
-se tamanho(horas) > 0 então
-    media = soma(horas) / tamanho(horas)
+    total = total + valor
+    valor = inteiro(leia())
+se tamanho(horas) > 0:
+    media = total / tamanho(horas)
     acima = 0
-    para h em horas faça
-        se h > media então
+    para h em horas:
+        se h > media:
             acima = acima + 1
-        fim-se
-    fim-para
-    escrever("Média:", media)
-    escrever("Acima da média:", acima)
-senão
-    escrever("Nada informado.")
-fim-se
+    escreva("Média:", media)
+    escreva("Acima da média:", acima)
+senão:
+    escreva("Nada informado.")
 ```
 
 ### P2-20 · Corrigir quatro erros 🔴
