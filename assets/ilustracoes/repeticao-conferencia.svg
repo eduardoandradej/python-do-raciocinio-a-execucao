@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 470" width="1160" height="470" role="img" aria-labelledby="t d">
+<title id="t">Repetição como conferência de uma pilha de documentos</title>
+<desc id="d">À esquerda, uma pilha de documentos. No centro, a estação de conferência com a regra: enquanto houver documento na pilha, pegar o próximo, conferir os campos, carimbar e separar; uma seta indica a volta ao início. À direita, a pilha de documentos conferidos. Abaixo: repetição é executar o mesmo bloco enquanto uma condição for verdadeira.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+
+<rect x="1" y="1" width="1158" height="468" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Você já repete procedimentos: a conferência de uma pilha</text>
+<rect x="70" y="300" width="150" height="16" rx="2" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/><rect x="73" y="282" width="150" height="16" rx="2" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/><rect x="76" y="264" width="150" height="16" rx="2" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/><rect x="79" y="246" width="150" height="16" rx="2" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/><rect x="82" y="228" width="150" height="16" rx="2" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/><rect x="85" y="210" width="150" height="16" rx="2" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/><text x="150" y="340" class="c" style="font-size:13px;font-weight:700;fill:#475569">pilha a conferir</text><path d="M240 250 H320" stroke="#2F5D8A" stroke-width="3" fill="none" marker-end="url(#seta)"/><rect x="330" y="130" width="330" height="230" rx="12" fill="#E8EEF6" stroke="#2F5D8A" stroke-width="2"/><text x="495" y="162" class="c" style="font-size:15px;font-weight:700;fill:#0F2A4A">ENQUANTO houver documento na pilha:</text><circle cx="370" cy="200" r="14" fill="#2F5D8A"/><text x="370" y="205" class="c" style="font-size:13px;font-weight:800;fill:#FFFFFF">1</text><text x="396" y="205" class="b" style="font-size:15px">pegar o próximo</text><circle cx="370" cy="246" r="14" fill="#2F5D8A"/><text x="370" y="251" class="c" style="font-size:13px;font-weight:800;fill:#FFFFFF">2</text><text x="396" y="251" class="b" style="font-size:15px">conferir os campos</text><circle cx="370" cy="292" r="14" fill="#2F5D8A"/><text x="370" y="297" class="c" style="font-size:13px;font-weight:800;fill:#FFFFFF">3</text><text x="396" y="297" class="b" style="font-size:15px">carimbar e separar</text><path d="M640 300 C 700 300 700 140 640 140" stroke="#C99400" stroke-width="3" fill="none" marker-end="url(#setaA)"/><text x="708" y="226" class="b" style="font-size:13px;font-weight:700;fill:#A16207">volta</text><path d="M660 330 H760" stroke="#1F7A4C" stroke-width="3" fill="none" marker-end="url(#setaV)"/><rect x="780" y="320" width="150" height="16" rx="2" fill="#E8F5EE" stroke="#1F7A4C" stroke-width="1.5"/><path d="M850 328 l5 5 l10 -10" stroke="#1F7A4C" stroke-width="2" fill="none"/><rect x="783" y="302" width="150" height="16" rx="2" fill="#E8F5EE" stroke="#1F7A4C" stroke-width="1.5"/><path d="M853 310 l5 5 l10 -10" stroke="#1F7A4C" stroke-width="2" fill="none"/><rect x="786" y="284" width="150" height="16" rx="2" fill="#E8F5EE" stroke="#1F7A4C" stroke-width="1.5"/><path d="M856 292 l5 5 l10 -10" stroke="#1F7A4C" stroke-width="2" fill="none"/><rect x="789" y="266" width="150" height="16" rx="2" fill="#E8F5EE" stroke="#1F7A4C" stroke-width="1.5"/><path d="M859 274 l5 5 l10 -10" stroke="#1F7A4C" stroke-width="2" fill="none"/><text x="860" y="360" class="c" style="font-size:13px;font-weight:700;fill:#1F7A4C">conferidos</text><rect x="40" y="390" width="1080" height="54" rx="10" fill="#FFF8E1"/><text x="580" y="423" class="c" style="font-size:14px;fill:#0F172A">Repetição = executar o mesmo bloco várias vezes, enquanto uma condição for verdadeira. A pilha vazia é o que faz o laço parar.</text>
+</svg>

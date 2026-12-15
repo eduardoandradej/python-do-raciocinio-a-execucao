@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 504" width="1160" height="504" role="img" aria-labelledby="t d">
+<title id="t">Lista de listas como tabela de linhas e colunas</title>
+<desc id="d">A lista notas tem três listas internas, uma por participante. Desenhada como tabela de 3 linhas por 3 colunas, a célula da linha 1 e coluna 2 está destacada: notas[1][2] vale 7.0. O primeiro índice escolhe a linha e o segundo, a coluna. Repetição aninhada percorre as 9 células.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+
+<rect x="1" y="1" width="1158" height="502" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Lista de listas: uma tabela com dois índices</text>
+<text x="60" y="116" class="mono" style="font-size:16px" xml:space="preserve">notas = [[8.0, 7.5, 9.0],   # Participante A</text><text x="60" y="140" class="mono" style="font-size:16px" xml:space="preserve">         [6.0, 5.5, 7.0],   # Participante B</text><text x="60" y="164" class="mono" style="font-size:16px" xml:space="preserve">         [9.5, 9.0, 8.5]]   # Participante C</text><text x="315.0" y="226" class="c" style="font-size:13px;font-weight:700;fill:#2F5D8A">coluna 0</text><text x="425.0" y="226" class="c" style="font-size:13px;font-weight:700;fill:#2F5D8A">coluna 1</text><text x="535.0" y="226" class="c" style="font-size:13px;font-weight:700;fill:#2F5D8A">coluna 2</text><text x="246" y="271.0" class="e" style="font-size:13px;font-weight:700;fill:#0F2A4A">linha 0 (A)</text><rect x="260" y="240" width="110" height="52" rx="6" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/><text x="315.0" y="271.76" class="c mono" style="font-size:16px;font-weight:700;fill:#0F172A">8.0</text><rect x="370" y="240" width="110" height="52" rx="6" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/><text x="425.0" y="271.76" class="c mono" style="font-size:16px;font-weight:700;fill:#0F172A">7.5</text><rect x="480" y="240" width="110" height="52" rx="6" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/><text x="535.0" y="271.76" class="c mono" style="font-size:16px;font-weight:700;fill:#0F172A">9.0</text><text x="246" y="323.0" class="e" style="font-size:13px;font-weight:700;fill:#0F2A4A">linha 1 (B)</text><rect x="260" y="292" width="110" height="52" rx="6" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/><text x="315.0" y="323.76" class="c mono" style="font-size:16px;font-weight:700;fill:#0F172A">6.0</text><rect x="370" y="292" width="110" height="52" rx="6" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/><text x="425.0" y="323.76" class="c mono" style="font-size:16px;font-weight:700;fill:#0F172A">5.5</text><rect x="480" y="292" width="110" height="52" rx="6" fill="#F2B705" stroke="#2F5D8A" stroke-width="2"/><text x="535.0" y="323.76" class="c mono" style="font-size:16px;font-weight:700;fill:#0F172A">7.0</text><text x="246" y="375.0" class="e" style="font-size:13px;font-weight:700;fill:#0F2A4A">linha 2 (C)</text><rect x="260" y="344" width="110" height="52" rx="6" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/><text x="315.0" y="375.76" class="c mono" style="font-size:16px;font-weight:700;fill:#0F172A">9.5</text><rect x="370" y="344" width="110" height="52" rx="6" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/><text x="425.0" y="375.76" class="c mono" style="font-size:16px;font-weight:700;fill:#0F172A">9.0</text><rect x="480" y="344" width="110" height="52" rx="6" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/><text x="535.0" y="375.76" class="c mono" style="font-size:16px;font-weight:700;fill:#0F172A">8.5</text><text x="620" y="323.0" class="mono" style="font-size:18px;font-weight:700;fill:#A16207">←  notas[1][2]  →  7.0</text><text x="620" y="350.0" class="s" xml:space="preserve">1º índice: a LINHA (quem)   2º índice: a COLUNA (qual avaliação)</text><rect x="40" y="420" width="1080" height="64" rx="10" fill="#E8EEF6"/><text x="580" y="446" class="c mono" style="font-size:15px;fill:#0F2A4A" xml:space="preserve">for linha in range(3):   for coluna in range(3):   print(notas[linha][coluna])</text><text x="580" y="472" class="c" style="font-size:13px;fill:#475569">repetição aninhada: para cada linha, percorre todas as colunas (3 × 3 = 9 voltas)</text>
+</svg>

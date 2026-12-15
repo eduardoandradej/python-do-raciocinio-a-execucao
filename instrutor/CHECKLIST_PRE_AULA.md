@@ -1,6 +1,6 @@
 # ✅ Checklist pré-aula
 
-[🏠 Início](../README.md) · [Roteiro](ROTEIRO_90_MINUTOS.md) · [Guia](GUIA_DE_MEDIACAO.md) · [Perguntas](PERGUNTAS_PARA_A_TURMA.md) · [Comandos](COMANDOS_AULA.md) · **Checklist**
+[🏠 Início](../README.md) · [Roteiro](ROTEIRO_90_MINUTOS.md) · [Roteiro Parte 2](ROTEIRO_PARTE_2.md) · [Guia](GUIA_DE_MEDIACAO.md) · [Perguntas](PERGUNTAS_PARA_A_TURMA.md) · [Comandos](COMANDOS_AULA.md) · **Checklist**
 
 ## Um dia antes
 

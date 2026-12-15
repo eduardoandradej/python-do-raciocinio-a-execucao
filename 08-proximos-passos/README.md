@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [← 07 Dados e IA](../07-conexao-com-dados-e-ia/README.md) · **08 Próximos passos**
+[🏠 Início](../README.md) · [← 07 Dados e IA](../07-conexao-com-dados-e-ia/README.md) · **08 Próximos passos** · [Parte 2: 09 Repetição →](../09-repeticao/README.md)
 
 `📚 após a aula — fora dos 90 minutos`
 
@@ -32,9 +32,9 @@ flowchart LR
 
 | Próximo passo | Para que serve | Como se apoia no que você já sabe |
 |---|---|---|
-| **Listas** | guardar vários valores em ordem | uma lista é uma variável que referencia **vários** valores |
-| **Dicionários** | representar um registro com campos (`"fonte": "..."`) | é o `inteligencia.py` com os campos agrupados |
-| **Repetição** (`for`, `while`) | aplicar a mesma regra a muitos registros | o `if` de hoje, executado mil vezes |
+| **Listas** → [módulo 10](../10-listas/README.md) | guardar vários valores em ordem | uma lista é uma variável que referencia **vários** valores |
+| **Dicionários** → [módulo 12](../12-dicionarios/README.md) | representar um registro com campos (`"fonte": "..."`) | é o `inteligencia.py` com os campos agrupados |
+| **Repetição** (`for`, `while`) → [módulo 09](../09-repeticao/README.md) | aplicar a mesma regra a muitos registros | o `if` de hoje, executado mil vezes |
 | **Funções** | dar nome a uma lógica e reutilizá-la | "conferir registro" vira um comando seu |
 | **Arquivos** | ler e gravar dados | o `input()` de hoje, vindo de um arquivo |
 | **CSV e JSON** | formatos de troca de dados | tudo chega como **texto** → conversões |
@@ -61,6 +61,6 @@ flowchart LR
 
 <div align="center">
 
-[← 07 Dados e IA](../07-conexao-com-dados-e-ia/README.md) · **[🏠 Voltar ao início](../README.md)** · [🏋️ Exercícios](../exercicios/README.md)
+[← 07 Dados e IA](../07-conexao-com-dados-e-ia/README.md) · [🏠 Início](../README.md) · [🏋️ Exercícios](../exercicios/README.md) · **[Parte 2: 09 Repetição →](../09-repeticao/README.md)**
 
 </div>

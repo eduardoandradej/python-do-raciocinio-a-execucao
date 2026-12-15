@@ -1,6 +1,6 @@
 # 🧑‍🏫 Roteiro de mediação — 90 minutos
 
-[🏠 Início](../README.md) · **Roteiro** · [Guia de mediação](GUIA_DE_MEDIACAO.md) · [Perguntas](PERGUNTAS_PARA_A_TURMA.md) · [Comandos](COMANDOS_AULA.md) · [Checklist](CHECKLIST_PRE_AULA.md)
+[🏠 Início](../README.md) · **Roteiro** · [Roteiro Parte 2](ROTEIRO_PARTE_2.md) · [Guia de mediação](GUIA_DE_MEDIACAO.md) · [Perguntas](PERGUNTAS_PARA_A_TURMA.md) · [Comandos](COMANDOS_AULA.md) · [Checklist](CHECKLIST_PRE_AULA.md)
 
 > **Instrumento de mediação, não de leitura.** As falas sugeridas são pontos de partida: diga com as suas palavras.
 > **Duas janelas abertas o tempo todo:** 🏫 navegador com o GitHub (projetado) e 🧪 terminal Ubuntu na **raiz** do repositório.

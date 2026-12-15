@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 470" width="1160" height="470" role="img" aria-labelledby="t d">
+<title id="t">Contador e acumulador</title>
+<desc id="d">À esquerda, o contador, ilustrado como um contador manual que soma 1 a cada evento: contador = contador + 1. À direita, o acumulador, ilustrado como um recipiente que recebe valores (+3, +5, +7) e mostra o total 15: soma = soma + valor. Abaixo: juntos dão a média, acumulador dividido pelo contador, desde que o contador seja maior que zero.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+
+<rect x="1" y="1" width="1158" height="468" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Contador (+1) e acumulador (+valor)</text>
+<rect x="40" y="90" width="520" height="300" rx="12" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/><text x="300" y="126" class="c" style="font-size:20px;font-weight:800;fill:#2F5D8A">CONTADOR</text><text x="300" y="150" class="c" style="font-size:14px">conta QUANTAS vezes algo aconteceu</text><rect x="100" y="176" width="130" height="110" rx="20" fill="#2F5D8A"/><rect x="118" y="192" width="94" height="44" rx="6" fill="#DCE8F5"/><text x="165" y="224" class="c mono" style="font-size:22px;font-weight:700">0004</text><circle cx="165" cy="264" r="12" fill="#F2B705"/><text x="165" y="269" class="c" style="font-size:11px;font-weight:800">+1</text><text x="400" y="214" class="c mono" style="font-size:15px">contador = contador + 1</text><text x="400" y="244" class="c" style="font-size:13px;fill:#475569">começa em 0</text><text x="400" y="266" class="c" style="font-size:13px;fill:#475569">soma sempre 1</text><text x="300" y="340" class="c" style="font-size:13px;font-style:italic;fill:#2F5D8A">ex.: quantos atendimentos? quantas notas ≥ 7?</text><rect x="600" y="90" width="520" height="300" rx="12" fill="#FFFFFF" stroke="#1F7A4C" stroke-width="2"/><text x="860" y="126" class="c" style="font-size:20px;font-weight:800;fill:#1F7A4C">ACUMULADOR</text><text x="860" y="150" class="c" style="font-size:14px">vai SOMANDO os valores</text><path d="M660 280 h140 v-80 q0 -10 -10 -10 h-120 q-10 0 -10 10z" fill="#E8F5EE" stroke="#1F7A4C" stroke-width="3"/><rect x="668" y="232" width="124" height="40" rx="4" fill="#1F7A4C"/><text x="730" y="259" class="c mono" style="font-size:20px;font-weight:700;fill:#FFFFFF">15</text><rect x="676" y="196" width="36" height="22" rx="11.0" fill="#C99400"/><text x="694.0" y="210.96" class="c" style="font-size:11px;font-weight:700;fill:#FFFFFF">+3</text><rect x="716" y="188" width="36" height="22" rx="11.0" fill="#C99400"/><text x="734.0" y="202.96" class="c" style="font-size:11px;font-weight:700;fill:#FFFFFF">+5</text><rect x="756" y="180" width="36" height="22" rx="11.0" fill="#C99400"/><text x="774.0" y="194.96" class="c" style="font-size:11px;font-weight:700;fill:#FFFFFF">+7</text><text x="980" y="214" class="c mono" style="font-size:15px">soma = soma + valor</text><text x="980" y="244" class="c" style="font-size:13px;fill:#475569">começa em 0</text><text x="980" y="266" class="c" style="font-size:13px;fill:#475569">soma o valor da vez</text><text x="860" y="340" class="c" style="font-size:13px;font-style:italic;fill:#1F7A4C">ex.: total de itens? soma dos minutos?</text><rect x="40" y="404" width="1080" height="46" rx="10" fill="#FFF8E1"/><text x="580" y="433" class="c" style="font-size:15px;font-weight:600">Juntos dão a MÉDIA:  media = acumulador / contador   (só se o contador for maior que zero)</text>
+</svg>

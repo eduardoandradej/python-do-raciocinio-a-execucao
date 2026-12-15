@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 494" width="1160" height="494" role="img" aria-labelledby="t d">
+<title id="t">Contar ocorrências com um dicionário, volta a volta</title>
+<desc id="d">Seis tipos de documento são lidos: ofício, memorando, ofício, requisição, ofício, memorando. A cada volta o dicionário contagem muda; quando a chave é nova começa em 1, quando já existe soma 1. Resultado final: ofício 3, memorando 2, requisição 1.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+
+<rect x="1" y="1" width="1158" height="492" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Contar com dicionário: cada tipo vira uma chave</text>
+<text x="40" y="112" class="b" style="font-size:14px;font-weight:700;fill:#475569">tipos lidos, um por volta:</text><rect x="40" y="124" width="138" height="30" rx="15.0" fill="#2F5D8A"/><text x="109.0" y="143.68" class="c" style="font-size:13px;font-weight:700;fill:#FFFFFF">ofício</text><rect x="190" y="124" width="138" height="30" rx="15.0" fill="#2F5D8A"/><text x="259.0" y="143.68" class="c" style="font-size:13px;font-weight:700;fill:#FFFFFF">memorando</text><rect x="340" y="124" width="138" height="30" rx="15.0" fill="#2F5D8A"/><text x="409.0" y="143.68" class="c" style="font-size:13px;font-weight:700;fill:#FFFFFF">ofício</text><rect x="490" y="124" width="138" height="30" rx="15.0" fill="#2F5D8A"/><text x="559.0" y="143.68" class="c" style="font-size:13px;font-weight:700;fill:#FFFFFF">requisição</text><rect x="640" y="124" width="138" height="30" rx="15.0" fill="#2F5D8A"/><text x="709.0" y="143.68" class="c" style="font-size:13px;font-weight:700;fill:#FFFFFF">ofício</text><rect x="790" y="124" width="138" height="30" rx="15.0" fill="#2F5D8A"/><text x="859.0" y="143.68" class="c" style="font-size:13px;font-weight:700;fill:#FFFFFF">memorando</text><text x="40" y="192" class="b" style="font-size:14px">volta 1: leu "ofício"</text><text x="270" y="192" class="mono" style="font-size:14px;fill:#0F2A4A">{'ofício': 1}</text><text x="780" y="192" class="b" style="font-size:13px;font-weight:700;fill:#1F7A4C">chave nova → começa em 1</text><text x="40" y="226" class="b" style="font-size:14px">volta 2: leu "memorando"</text><text x="270" y="226" class="mono" style="font-size:14px;fill:#0F2A4A">{'ofício': 1, 'memorando': 1}</text><text x="780" y="226" class="b" style="font-size:13px;font-weight:700;fill:#1F7A4C">chave nova → começa em 1</text><text x="40" y="260" class="b" style="font-size:14px">volta 3: leu "ofício"</text><text x="270" y="260" class="mono" style="font-size:14px;fill:#0F2A4A">{'ofício': 2, 'memorando': 1}</text><text x="780" y="260" class="b" style="font-size:13px;font-weight:700;fill:#C99400">já existe → soma 1</text><text x="40" y="294" class="b" style="font-size:14px">volta 4: leu "requisição"</text><text x="270" y="294" class="mono" style="font-size:14px;fill:#0F2A4A">{'ofício': 2, 'memorando': 1, 'requisição': 1}</text><text x="780" y="294" class="b" style="font-size:13px;font-weight:700;fill:#1F7A4C">chave nova → começa em 1</text><text x="40" y="328" class="b" style="font-size:14px">volta 5: leu "ofício"</text><text x="270" y="328" class="mono" style="font-size:14px;fill:#0F2A4A">{'ofício': 3, 'memorando': 1, 'requisição': 1}</text><text x="780" y="328" class="b" style="font-size:13px;font-weight:700;fill:#C99400">já existe → soma 1</text><text x="40" y="362" class="b" style="font-size:14px">volta 6: leu "memorando"</text><text x="270" y="362" class="mono" style="font-size:14px;fill:#0F2A4A">{'ofício': 3, 'memorando': 2, 'requisição': 1}</text><text x="780" y="362" class="b" style="font-size:13px;font-weight:700;fill:#C99400">já existe → soma 1</text><rect x="40" y="400" width="1080" height="74" rx="10" fill="#0F172A"/><text x="64" y="430" class="mono" style="font-size:15px;fill:#E2E8F0" xml:space="preserve">if tipo in contagem:  contagem[tipo] = contagem[tipo] + 1</text><text x="64" y="456" class="mono" style="font-size:15px;fill:#E2E8F0" xml:space="preserve">else:                 contagem[tipo] = 1</text>
+</svg>

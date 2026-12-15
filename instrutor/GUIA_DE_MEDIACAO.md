@@ -1,6 +1,6 @@
 # 🧭 Guia de mediação
 
-[🏠 Início](../README.md) · [Roteiro](ROTEIRO_90_MINUTOS.md) · **Guia de mediação** · [Perguntas](PERGUNTAS_PARA_A_TURMA.md) · [Comandos](COMANDOS_AULA.md) · [Checklist](CHECKLIST_PRE_AULA.md)
+[🏠 Início](../README.md) · [Roteiro](ROTEIRO_90_MINUTOS.md) · [Roteiro Parte 2](ROTEIRO_PARTE_2.md) · **Guia de mediação** · [Perguntas](PERGUNTAS_PARA_A_TURMA.md) · [Comandos](COMANDOS_AULA.md) · [Checklist](CHECKLIST_PRE_AULA.md)
 
 ## Princípios
 

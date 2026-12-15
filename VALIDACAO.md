@@ -2,9 +2,11 @@
 
 [🏠 Início](README.md)
 
-Registro do que foi **efetivamente testado** e do que **depende de conferência**. Última validação: dezembro de 2026, em Linux (contêiner Ubuntu) com Python 3.13 e Git 2.43.
+Registro do que foi **efetivamente testado** e do que **depende de conferência**. Última validação: dezembro de 2026 (Partes 1 e 2), em Linux (contêiner Ubuntu) com Python 3.13 e Git 2.43; as saídas da Parte 2 também foram conferidas com Python 3.11 e 3.12.
 
 ## ✅ Executado e conferido
+
+### Parte 1 (módulos 00–08)
 
 | Verificação | Como | Resultado |
 |---|---|---|
@@ -24,11 +26,29 @@ Registro do que foi **efetivamente testado** e do que **depende de conferência*
 | Codificação | todos os arquivos versionados | UTF-8, finais de linha LF |
 | Tempo | soma dos módulos 00–07: 3 + 9 + 8 + 15 + 10 + 20 + 15 + 10 | 90 min (estimativa) |
 
+
+### Parte 2 (módulos 09–13)
+
+| Verificação | Como | Resultado |
+|---|---|---|
+| Execução de todos os scripts | `bash ambiente/testar_exemplos.sh`: 26 scripts dos módulos 09–13 e 20 gabaritos `p2_*`, com 12 execuções alimentadas com as entradas documentadas | todos sem erro |
+| Erros de propósito | os 8 arquivos de `13-do-portugues-ao-python/erros/` **precisam falhar**; o script confere que a última linha começa com o tipo anunciado no nome do arquivo | 8/8 falham com o erro esperado |
+| Saídas documentadas = saídas reais | comparação automática dos blocos "Resultado esperado" com a execução real; nos programas com `input()`, as entradas são ecoadas como aparecem no terminal | 26/26 idênticas em Python **3.11, 3.12 e 3.13** |
+| Mensagens de erro citadas | a última linha de cada erro de `erros/`, do exercício P2-20 (4 erros, na ordem em que aparecem) e das tabelas de erros comuns | idênticas em 3.11, 3.12 e 3.13 |
+| Alterações ao vivo sugeridas | aplicadas numa cópia e executadas: `< 5` e `<= 10`; sem atualização (repete `1`); `soma = 0` dentro do laço (dá 5); média com `0` direto; tabuada com `input()`; múltiplos de 3 (dá 6); `unidades[10]`; `append` em tupla; `Participante E` 9.8; desempacotar 2 de 3; `KeyError` sem `get` e sem `if`; `("Gestão", 2)` (dá 14 h); `7,5` com vírgula; correção do `NameError`; lista `tempos` | todas conforme o texto |
+| Desafios "Qual é a saída?" e "Quantas voltas?" | executados | respostas conferem |
+| Ilustrações novas | 12 SVGs gerados por script, renderizados em PNG sobre fundo escuro e inspecionados; os textos de código e o traceback desenhados conferem com os scripts | legíveis; 1 SVG inválido (`<` sem escape) e 3 desalinhamentos corrigidos |
+| Links, imagens e âncoras | mesmo verificador da Parte 1, em todos os `.md` | 439 verificados, 0 quebrados; 53 SVGs válidos, 0 órfãos |
+| Mermaid | 18 blocos no total (6 novos) analisados e renderizados com Mermaid 11 | 0 erros |
+| Dados sensíveis e codificação | mesma busca da Parte 1 nos arquivos novos | nenhum dado real; UTF-8, LF |
+
 ## 👀 Depende de conferência visual ou de uso real
 
 - **Aparência estilizada no GitHub e Mermaid renderizado pelo próprio GitHub.** O ambiente de validação não acessava os arquivos de estilo do GitHub. A sintaxe foi validada com a biblioteca oficial, mas confira as páginas no navegador antes da aula.
 - **Windows + WSL 2 real.** Os scripts usam apenas a biblioteca padrão e comandos comuns do Ubuntu (`bash`, `git`, `python3`, `nano`). Não foram executados numa máquina Windows com WSL.
 - **Mensagens do Git em português.** Os resultados esperados mostram as mensagens em inglês; com o Ubuntu configurado em português, o texto muda.
+- **Formato dos tracebacks.** O desenho dos `^`/`~` e o caminho do arquivo variam com a versão do Python e a pasta do clone; por isso o módulo 13 mostra a saída completa como **exemplo** e só compara a **última linha**. Python 3.10 não estava disponível no ambiente de validação.
+- **Duração da Parte 2** (dois encontros de 90 minutos ou rota reduzida): estimativa, ainda não cronometrada.
 - **Duração real de 90 minutos.** É uma estimativa; recomenda-se um ensaio cronometrado (veja a [rota reduzida](instrutor/ROTEIRO_90_MINUTOS.md#-rota-reduzida-atraso-de-15-minutos-ou-mais)).
 - **Projeção em sala.** O tamanho das ilustrações foi pensado para projeção (largura de 960 a 1200 px), mas convém testar no projetor ou no compartilhamento de tela que será usado.
 

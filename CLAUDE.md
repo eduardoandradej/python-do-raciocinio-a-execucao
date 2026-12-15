@@ -1,6 +1,6 @@
 # Diretrizes para manutenção (agentes e colaboradores)
 
-Repositório educacional **Python — Do Raciocínio à Execução**: aula introdutória mediada de **90 minutos** para profissionais da Segurança Pública (MBA FGV/SEPOL). Material **complementar, independente e não oficial**. Idioma: **português do Brasil**.
+Repositório educacional **Python — Do Raciocínio à Execução**: aula introdutória mediada de **90 minutos** (Parte 1, módulos 00–08) e continuação sobre repetição e estruturas de dados (Parte 2, módulos 09–13) para profissionais da Segurança Pública (MBA FGV/SEPOL). Material **complementar, independente e não oficial**. Idioma: **português do Brasil**.
 
 **Diretriz central:** o GitHub é a sala de aula; o terminal é o laboratório.
 
@@ -19,6 +19,9 @@ Repositório educacional **Python — Do Raciocínio à Execução**: aula intro
 - Ilustrações em `assets/` como **SVG local**, com `<title>`/`<desc>` e fundo próprio (legível nos temas claro e escuro). Links e imagens **relativos**. Mermaid compatível com GitHub.
 - `assets/diagramas/NN-*.svg` são os cartões-síntese originais do material base: preserve-os e use-os como "Resumo em uma tela".
 - Cada módulo tem navegação 🏠 início · ← anterior · próximo →.
+- Parte 2: cada estrutura aparece **lado a lado** em português estruturado e Python (avise que a notação pode diferir da usada em aula). Programas com `input()` mostram no README as entradas digitadas, e `ambiente/testar_exemplos.sh` os executa com essas entradas.
+- `13-do-portugues-ao-python/erros/` contém **erros de propósito**: esses arquivos devem continuar falhando com o tipo indicado no nome. Não os "corrija".
+- Exercícios: Parte 1 em `exercicios/README.md`, Parte 2 em `exercicios/PARTE_2.md`; gabaritos executáveis em `exercicios/gabaritos/`.
 
 ## Limites de conteúdo
 

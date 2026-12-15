@@ -1,6 +1,6 @@
 # 🏋️ Exercícios de fixação
 
-[🏠 Início](../README.md) · [08 Próximos passos](../08-proximos-passos/README.md) · **Exercícios** · [Gabaritos](gabaritos/README.md)
+[🏠 Início](../README.md) · [08 Próximos passos](../08-proximos-passos/README.md) · **Exercícios da Parte 1** · [Gabaritos](gabaritos/README.md) · [🏋️ Exercícios da Parte 2 →](PARTE_2.md)
 
 > Para depois da aula, ou para quem terminar antes. **Preveja o resultado antes de executar.**
 > Crie seus arquivos numa pasta própria, por exemplo `mkdir -p ~/meus-exercicios`, e edite com `nano`. Todos os dados devem ser fictícios.

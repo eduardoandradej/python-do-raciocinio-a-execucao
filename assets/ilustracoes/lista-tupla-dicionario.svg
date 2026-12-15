@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 500" width="1160" height="500" role="img" aria-labelledby="t d">
+<title id="t">Comparação entre lista, tupla e dicionário</title>
+<desc id="d">Três cartões. Lista, com colchetes: tem ordem, pode mudar, usa append; serve para coleções que crescem. Tupla, com parênteses: tem ordem, não pode mudar; serve para registros fixos e desempacotamento. Dicionário, com chaves: acesso pela chave, pode mudar; serve para fichas com campos e contagens.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h1{font-size:28px;font-weight:700;fill:#0F2A4A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.xs{font-size:12px;fill:#475569}
+.w{fill:#FFFFFF}
+.y{fill:#F2B705}
+.g{fill:#1F7A4C}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+.e{text-anchor:end}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+<marker id="setaA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C99400"/></marker>
+</defs>
+
+<rect x="1" y="1" width="1158" height="498" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">Lista, tupla ou dicionário?</text>
+<rect x="40" y="96" width="342" height="330" rx="12" fill="#E8EEF6" stroke="#2F5D8A" stroke-width="2"/><text x="211" y="134" class="c" style="font-size:20px;font-weight:800;fill:#2F5D8A">LISTA</text><text x="211" y="176" class="c mono" style="font-size:30px;font-weight:800;fill:#2F5D8A">[ ]</text><rect x="56" y="196" width="310" height="36" rx="6" fill="#FFFFFF"/><text x="211" y="220" class="c mono" style="font-size:14px">["Alfa", "Bravo"]</text><text x="68" y="266" class="b" style="font-size:15px">• ordem: sim (índice 0, 1, ...)</text><text x="68" y="298" class="b" style="font-size:15px">• pode mudar: SIM</text><text x="68" y="330" class="b" style="font-size:15px">• append, remove, alterar</text><text x="68" y="362" class="b" style="font-size:15px">• uso: coleção que cresce</text><text x="68" y="394" class="b" style="font-size:15px">• ex.: notas lidas no laço</text><rect x="406" y="96" width="342" height="330" rx="12" fill="#FFF8E1" stroke="#C99400" stroke-width="2"/><text x="577" y="134" class="c" style="font-size:20px;font-weight:800;fill:#C99400">TUPLA</text><text x="577" y="176" class="c mono" style="font-size:30px;font-weight:800;fill:#C99400">( )</text><rect x="422" y="196" width="310" height="36" rx="6" fill="#FFFFFF"/><text x="577" y="220" class="c mono" style="font-size:14px">("PR-0042", "2026-12-01")</text><text x="434" y="266" class="b" style="font-size:15px">• ordem: sim (índice 0, 1, ...)</text><text x="434" y="298" class="b" style="font-size:15px">• pode mudar: NÃO</text><text x="434" y="330" class="b" style="font-size:15px">• só leitura e desempacotar</text><text x="434" y="362" class="b" style="font-size:15px">• uso: registro fixo</text><text x="434" y="394" class="b" style="font-size:15px">• ex.: protocolo e data</text><rect x="772" y="96" width="342" height="330" rx="12" fill="#E8F5EE" stroke="#1F7A4C" stroke-width="2"/><text x="943" y="134" class="c" style="font-size:20px;font-weight:800;fill:#1F7A4C">DICIONÁRIO</text><text x="943" y="176" class="c mono" style="font-size:30px;font-weight:800;fill:#1F7A4C">{ }</text><rect x="788" y="196" width="310" height="36" rx="6" fill="#FFFFFF"/><text x="943" y="220" class="c mono" style="font-size:14px">{"unidade": "Alfa"}</text><text x="800" y="266" class="b" style="font-size:15px">• acesso pela CHAVE</text><text x="800" y="298" class="b" style="font-size:15px">• pode mudar: SIM</text><text x="800" y="330" class="b" style="font-size:15px">• incluir, alterar, in, get</text><text x="800" y="362" class="b" style="font-size:15px">• uso: ficha com campos</text><text x="800" y="394" class="b" style="font-size:15px">• ex.: contagem por tipo</text><rect x="40" y="440" width="1080" height="40" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/><text x="580" y="466" class="c" style="font-size:14px;font-weight:600">Pergunta-guia: preciso de ordem e de mudar? → lista. Ordem fixa? → tupla. Buscar por nome de campo? → dicionário.</text>
+</svg>
