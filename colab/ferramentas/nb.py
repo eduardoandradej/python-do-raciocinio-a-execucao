@@ -58,6 +58,9 @@ class NB:
         if pagina and getattr(self, "aprenda_de", None):
             titulo, texto = self.aprenda_de(len(self.pagina) - 1)
             self.md(f"<details><summary><b>📘 Aprenda sobre: {titulo}</b> (o que cada parte do código representa)</summary>\n\n{texto}\n\n</details>")
+            from comentar import comentar
+            from guia import bloco_comentado
+            self.md(bloco_comentado(comentar(self.pagina[-1][1])))
 
     # ---- atalhos pedagógicos ----
     def secao(self, titulo, texto=""):

@@ -6,6 +6,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from trilha import CAPS, NOTEBOOKS, NOMES_MOD, DESAFIOS, COLAB
 from gabaritos import G
 from aprenda import A as APRENDA
+from guia import COMO_USAR, O_QUE_E, bloco_relembre, bloco_comentado
+from comentar import comentar
 
 BADGE = "https://colab.research.google.com/assets/colab-badge.svg"
 URL = lambda nome: f"{COLAB}colab/{nome}.ipynb"
@@ -58,15 +60,21 @@ A cada capítulo a história avança **e** um novo conceito de Python aparece, e
 
 ![GitHub para compreender o conceito, Colab para observar o comportamento, Ubuntu para escrever; três níveis de autonomia](assets/tres-ambientes.svg)
 
-**Como usar:**
+## 🧭 Como usar esta trilha
+
+{COMO_USAR}
+**Na prática, no Colab:**
 
 1. Estude o módulo no GitHub (coluna "Módulo" acima). No fim de cada módulo há o link para o capítulo correspondente.
 2. Abra o capítulo no Colab (botão **Open in Colab**) e faça **Arquivo → Salvar uma cópia no Drive**: você trabalha na sua cópia.
 3. Execute primeiro a célula **🔧 Infraestrutura didática** (ela só desenha cartões, tabelas e gráficos e não é conteúdo da aula). Depois siga as células **em ordem**.
 4. Em cada código: **Prever → Executar → Observar → Explicar → Modificar**. Escreva a previsão no formulário 🔮 e confira.
 5. Sem Colab? Esta página mostra o código **e** o resultado de cada capítulo, e qualquer trecho roda no seu Ubuntu com `python3`.
-6. Abaixo de cada código há dois blocos recolhidos: **▶️ Resultado** (abra só depois de prever) e **📘 Aprenda sobre**, que revisa o que cada parte do código representa e o conceito por trás dela.
+6. Abaixo de cada código há três blocos recolhidos: **▶️ Resultado** (abra só depois de prever), **📘 Aprenda sobre** (o que cada parte representa) e **💬 Código comentado** (o mesmo código com um comentário por linha).
 
+## 🧭 O que é o quê
+
+{O_QUE_E}
 | 👀 Acompanhar | 🧪 Experimentar | 🛠️ Construir |
 |---|---|---|
 | ler, **prever** e executar o código pronto | mudar valores nos **formulários** e observar | completar uma célula e **verificar** automaticamente |
@@ -86,6 +94,7 @@ for i, (nome, f) in enumerate(list(NOTEBOOKS.items())[:len(CAPS)]):
     s = f"\n---\n\n## Capítulo {i:02d} · {c[1]}\n\n"
     s += f"`👥 {c[4]}` · `🐍 {c[2]}` · 📚 {mods_links(c[3])} · [![Open in Colab]({BADGE})]({URL(nome)})\n\n"
     s += n.meta["historia"] + f"\n\n**❓ Problema:** {n.meta['problema']}\n\n"
+    s += bloco_relembre(i) + "\n\n"
     ns = {}
     for j, (tipo, codigo) in enumerate(n.pagina):
         saida = executar(codigo, ns)
@@ -94,6 +103,7 @@ for i, (nome, f) in enumerate(list(NOTEBOOKS.items())[:len(CAPS)]):
             s += f"<details><summary><b>▶️ Resultado</b> (preveja antes de abrir)</summary>\n\n```text\n{saida}\n```\n\n</details>\n\n"
         titulo, texto = APRENDA[(i, j)]
         s += f"<details><summary><b>📘 Aprenda sobre: {titulo}</b> (o que cada parte do código representa)</summary>\n\n{texto}\n\n</details>\n\n"
+        s += bloco_comentado(comentar(codigo)) + "\n\n"
     s += (f"| 🧾 Registros documentados | Hipóteses | Lacunas |\n|---|---|---|\n| {n.meta['fatos']} | {n.meta['hipoteses']} | {n.meta['lacunas']} |\n\n"
           f"**🔗 Ponte com os dados:** {n.meta['ponte']}\n")
     if i == 6:

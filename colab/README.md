@@ -42,14 +42,51 @@ A cada capítulo a história avança **e** um novo conceito de Python aparece, e
 
 ![GitHub para compreender o conceito, Colab para observar o comportamento, Ubuntu para escrever; três níveis de autonomia](assets/tres-ambientes.svg)
 
-**Como usar:**
+## 🧭 Como usar esta trilha
+
+**A ideia:** ler com calma, **relembrando cada ponto visto em aula** e pensando na **sua realidade de trabalho**. O caso é fictício, mas os problemas (registros, prazos, pendências, conferências) são os do dia a dia. Ligar o código ao que você já faz é o que torna o conceito fácil de entender.
+
+Roteiro sugerido para cada capítulo:
+
+1. **🔁 Relembre da aula.** Leia os pontos-chave do módulo (e, se quiser, o módulo no GitHub). Tente lembrar o exemplo visto em aula antes de seguir.
+2. **📖 Leia a história** pensando: *"onde isso aparece no meu trabalho?"* Os quadros **🏢 Na sua realidade** ajudam nessa ponte.
+3. **🔮 Preveja** o resultado antes de executar. Errar a previsão faz parte: é onde se aprende.
+4. **▶️ Execute** a célula (no Colab) ou abra o bloco **▶️ Resultado** (nesta página) e compare com a sua previsão.
+5. **📘 Aprenda sobre** explica o que cada parte do código representa.
+6. **💬 Código comentado** mostra o mesmo código com um comentário em português em cada linha. O código principal fica limpo, como se escreve de verdade; o comentado fica recolhido para consulta.
+7. **🧪 Experimente** nos formulários: mude um valor, execute de novo e explique a diferença.
+8. **🛠️ Construa** a célula pedida e confira com a célula ✅.
+9. **🧾 Separe** o que é registro documentado, o que é hipótese e o que é lacuna. O programa organiza; quem conclui é a avaliação profissional.
+
+**Na prática, no Colab:**
 
 1. Estude o módulo no GitHub (coluna "Módulo" acima). No fim de cada módulo há o link para o capítulo correspondente.
 2. Abra o capítulo no Colab (botão **Open in Colab**) e faça **Arquivo → Salvar uma cópia no Drive**: você trabalha na sua cópia.
 3. Execute primeiro a célula **🔧 Infraestrutura didática** (ela só desenha cartões, tabelas e gráficos e não é conteúdo da aula). Depois siga as células **em ordem**.
 4. Em cada código: **Prever → Executar → Observar → Explicar → Modificar**. Escreva a previsão no formulário 🔮 e confira.
 5. Sem Colab? Esta página mostra o código **e** o resultado de cada capítulo, e qualquer trecho roda no seu Ubuntu com `python3`.
-6. Abaixo de cada código há dois blocos recolhidos: **▶️ Resultado** (abra só depois de prever) e **📘 Aprenda sobre**, que revisa o que cada parte do código representa e o conceito por trás dela.
+6. Abaixo de cada código há três blocos recolhidos: **▶️ Resultado** (abra só depois de prever), **📘 Aprenda sobre** (o que cada parte representa) e **💬 Código comentado** (o mesmo código com um comentário por linha).
+
+## 🧭 O que é o quê
+
+| Elemento | O que é | O que fazer |
+|---|---|---|
+| 📖 **Até aqui** | resumo do que aconteceu nos capítulos anteriores | situar-se na história |
+| 🔁 **Relembre da aula** | pontos-chave do módulo do GitHub usado no capítulo | lembrar o exemplo visto em aula |
+| 🏢 **Na sua realidade** | perguntas para ligar o conceito ao seu trabalho | pensar num caso seu (sem dados reais) |
+| 🎬 **História** e ❓ **Problema** | o acontecimento fictício e a necessidade da equipe | entender **por que** o código é necessário |
+| 🔮 **Previsão** | formulário para registrar o que você espera | responder **antes** de executar |
+| ▶️ **Resultado** | a saída real do código (nesta página, recolhida) | abrir **depois** de prever |
+| 📘 **Aprenda sobre** | tabela "trecho → o que representa" e o conceito | revisar o significado de cada parte |
+| 💬 **Código comentado** | o mesmo código com um comentário por linha | consultar quando uma linha não ficar clara |
+| 🔧 **Infraestrutura didática** | células que só desenham tabelas, cartões e gráficos | executar e **não** se preocupar com elas: não são conteúdo da aula |
+| 🧪 **Formulário** (`#@param`) | campos e controles deslizantes do Colab | mudar valores e observar o efeito |
+| 🛠️ **Construir** | célula para você completar | escrever o código pedido |
+| ✅ **Verificação** | célula que confere sua resposta ou construção | executar depois de responder |
+| 💥 **Erro de propósito** | célula que falha de propósito | ler a mensagem de erro e entender a causa |
+| 🧾 **Registros · hipóteses · lacunas** | o que os dados mostram e o que **não** mostram | não confundir coincidência com conclusão |
+| 🔗 **Ponte** | ligação com o mundo dos dados e com o próximo passo | ver onde o conceito leva |
+| 📚 **Módulo** · **Open in Colab** | link para a teoria no GitHub · botão para abrir o capítulo no Colab | ir e voltar entre teoria e prática |
 
 | 👀 Acompanhar | 🧪 Experimentar | 🛠️ Construir |
 |---|---|---|
@@ -74,6 +111,17 @@ Segunda-feira, 16/03/2026, 07:40. A **Delegacia Fictícia de Rio Morto (DFRM)** 
 Nos dias seguintes chegam documentos, depoimentos, vestígios, relatórios de inteligência e dados digitais. Uma operação gera apreensões e autos de prisão em flagrante, cuja eventual relação com a morte **permanece objeto de investigação**. Todas as equipes passam a ter a mesma necessidade: **organizar, conferir, processar e interpretar dados**. É aí que entra o Python.
 
 **❓ Problema:** Como acompanhar esta história no laboratório, sem instalar nada?
+
+> **🔁 Relembre da aula**
+>
+> - No dia a dia você já processa dados: consulta, confere, registra e decide.
+> - Python é uma **aplicação**, um interpretador, que lê as nossas instruções e pede ao sistema operacional que as execute.
+> - O ambiente da aula: Windows → WSL 2 → Ubuntu → terminal → `python3`. Aqui, o mesmo Python roda no **Colab**.
+
+> **🏢 Na sua realidade** (pense num caso seu; não use dados reais)
+>
+> - Que tarefa repetitiva do seu trabalho (conferir, contar, somar, listar) segue sempre os mesmos passos?
+> - Nessa tarefa, o que é a **entrada**, o que é o **processamento** e o que é a **saída**?
 
 ```python
 acionadas = 5
@@ -108,6 +156,25 @@ Chegaram: 3
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# guarda o número 5 na variável acionadas
+acionadas = 5
+# guarda o número 3 na variável chegaram
+chegaram = 3
+# calcula acionadas - chegaram e guarda o resultado em faltam
+faltam = acionadas - chegaram
+# mostra na tela o texto entre aspas e o valor de acionadas
+print("Acionadas:", acionadas)
+# mostra na tela o texto entre aspas e o valor de chegaram
+print("Chegaram:", chegaram)
+# mostra o valor de faltam
+print(faltam)
+```
+
+</details>
+
 | 🧾 Registros documentados | Hipóteses | Lacunas |
 |---|---|---|
 | comunicação às 07:40 de 16/03/2026; equipes acionadas | nenhuma ainda | praticamente tudo: o caso está começando |
@@ -123,6 +190,19 @@ Chegaram: 3
 O plantão abre o **RO-0147/2026-DFRM**. Há poucos dados: município, natureza inicial, quantidade de vítimas. A identificação formal ainda depende da Papiloscopia. A equipe também anota horários para calcular intervalos.
 
 **❓ Problema:** Como representar as primeiras informações em um programa, cada uma com o tipo certo?
+
+> **🔁 Relembre da aula**
+>
+> - **Variável** é um nome que guarda um valor; `=` é atribuição (guarda), não igualdade.
+> - Cada valor tem um **tipo**: `int` (inteiro), `float` (decimal), `str` (texto) e `bool` (True/False). `type()` mostra o tipo.
+> - `None` é ausência de valor; `0`, `False` e `""` são outra coisa.
+> - **Operadores** aritméticos (`+ - * / // %`) calculam; os de comparação (`== != < > <= >=`) devolvem True ou False.
+> - `"10" + "10"` junta textos; `10 + 10` soma números. Para converter: `int()`, `float()`, `str()`.
+
+> **🏢 Na sua realidade** (pense num caso seu; não use dados reais)
+>
+> - Quais campos de um registro da sua área são **texto**, quais são **número** e quais são **sim/não**?
+> - Que intervalo de tempo você calcula com frequência (horas, prazos, dias)?
 
 ```python
 registro = "RO-0147/2026-DFRM"
@@ -166,6 +246,36 @@ vítimas: 1 | identificação confirmada: False
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# guarda um texto (str) na variável registro
+registro = "RO-0147/2026-DFRM"
+# guarda um texto (str) na variável municipio
+municipio = "Rio Morto"
+# guarda um texto (str) na variável natureza
+natureza = "Homicídio"
+# guarda o número 1 na variável vitimas
+vitimas = 1
+# guarda o valor lógico False (bool) em identificacao_confirmada
+identificacao_confirmada = False
+# guarda o valor lógico False (bool) em investigacao_concluida
+investigacao_concluida = False
+
+# mostra na tela o texto entre aspas e o valor de registro, municipio, natureza
+print(registro, "|", municipio, "|", natureza)
+# mostra na tela o texto entre aspas e o valor de vitimas, identificacao_confirmada
+print("vítimas:", vitimas, "| identificação confirmada:", identificacao_confirmada)
+# mostra o tipo do valor guardado em registro
+print(type(registro))
+# mostra o tipo do valor guardado em vitimas
+print(type(vitimas))
+# mostra o tipo do valor guardado em identificacao_confirmada
+print(type(identificacao_confirmada))
+```
+
+</details>
+
 ```python
 comunicacao = 7 * 60 + 40      # 07:40 em minutos
 chegada_pericia = 9 * 60 + 10  # 09:10 em minutos
@@ -195,6 +305,24 @@ Intervalo: 90 minutos
 | `# 07:40 em minutos` | **comentário**: o Python ignora tudo depois de `#`; serve para quem lê |
 
 💡 **Conceito:** converter tudo para **uma mesma unidade** (minutos) antes de calcular evita erros; `//` e `%` desfazem a conversão no final.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# calcula 7 * 60 + 40 e guarda o resultado em comunicacao
+comunicacao = 7 * 60 + 40
+# calcula 9 * 60 + 10 e guarda o resultado em chegada_pericia
+chegada_pericia = 9 * 60 + 10
+
+# calcula chegada_pericia - comunicacao e guarda o resultado em intervalo
+intervalo = chegada_pericia - comunicacao
+# mostra na tela o texto entre aspas e o valor de intervalo
+print("Intervalo:", intervalo, "minutos")
+# mostra na tela o texto entre aspas; o resultado da conta intervalo // 60 e o resultado da conta intervalo % 60
+print("=", intervalo // 60, "hora(s) e", intervalo % 60, "minuto(s)")
+```
 
 </details>
 
@@ -234,6 +362,30 @@ Identificação pendente? True
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# guarda o número 9 na variável campos_preenchidos
+campos_preenchidos = 9
+# guarda o número 12 na variável campos_obrigatorios
+campos_obrigatorios = 12
+# guarda o valor lógico True (bool) em local_preservado
+local_preservado = True
+# guarda o valor lógico True (bool) em pericia_acionada
+pericia_acionada = True
+
+# mostra na tela o texto entre aspas e o resultado (True ou False) de campos_preenchidos == campos_obrigatorios
+print("Registro completo?", campos_preenchidos == campos_obrigatorios)
+# mostra na tela o texto entre aspas e o resultado (True ou False) de campos_preenchidos < campos_obrigatorios
+print("Falta algum campo?", campos_preenchidos < campos_obrigatorios)
+# mostra na tela o texto entre aspas e o resultado (True ou False) de local_preservado and pericia_acionada
+print("Local preservado e perícia acionada?", local_preservado and pericia_acionada)
+# mostra na tela o texto entre aspas e o resultado (True ou False) de not False
+print("Identificação pendente?", not False)
+```
+
+</details>
+
 | 🧾 Registros documentados | Hipóteses | Lacunas |
 |---|---|---|
 | RO-0147/2026-DFRM; comunicação 07:40; perícia no local às 09:10; 9 de 12 campos | — | identificação formal; 3 campos do RO |
@@ -249,6 +401,18 @@ Identificação pendente? True
 Antes de encaminhar o RO, o plantão confere campos mínimos e requisições. No mesmo dia é instaurado o **IP-0062/2026-DFRM**, e a Papiloscopia informa o andamento da identificação formal.
 
 **❓ Problema:** Que providências administrativas ainda faltam, a partir das condições registradas?
+
+> **🔁 Relembre da aula**
+>
+> - `se … então … senão` em português vira `if / elif / else` em Python.
+> - A condição é uma expressão que resulta em **True** ou **False**; `and`, `or` e `not` combinam condições.
+> - O **recuo** (indentação) define o que está dentro de cada bloco.
+> - Ordem importa: o primeiro teste verdadeiro é o que executa; os demais são ignorados.
+
+> **🏢 Na sua realidade** (pense num caso seu; não use dados reais)
+>
+> - Que regra do seu trabalho tem a forma *se … então … senão* (prazo, campo obrigatório, situação de um documento)?
+> - O que acontece quando duas condições valem ao mesmo tempo? Qual deve ser testada primeiro?
 
 ```python
 campos_preenchidos = 9 #@param {type:"slider", min:0, max:12}
@@ -283,6 +447,26 @@ Faltam 3 campo(s)
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# guarda o número 9 na variável campos_preenchidos (o valor vem do formulário do Colab)
+campos_preenchidos = 9
+# guarda o número 12 na variável campos_obrigatorios
+campos_obrigatorios = 12
+
+# testa: campos_preenchidos == campos_obrigatorios? Se for True, executa o bloco recuado abaixo
+if campos_preenchidos == campos_obrigatorios:
+    # mostra um texto fixo
+    print("Registro completo: pode ser encaminhado")
+# senão: nenhum teste anterior foi verdadeiro
+else:
+    # mostra na tela o texto entre aspas e o resultado da conta campos_obrigatorios - campos_preenchidos
+    print("Faltam", campos_obrigatorios - campos_preenchidos, "campo(s)")
+```
+
+</details>
+
 ```python
 pericia_requisitada = True #@param {type:"boolean"}
 ml_requisitada = False #@param {type:"boolean"}
@@ -311,6 +495,28 @@ Requisições pendentes
 | `ultima = ...` | guarda o resultado da decisão numa variável para usar depois |
 
 💡 **Conceito:** combinações lógicas resumem várias verificações numa só pergunta: "falta **alguma** requisição?".
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# guarda o valor lógico True (bool) em pericia_requisitada (o valor vem do formulário do Colab)
+pericia_requisitada = True
+# guarda o valor lógico False (bool) em ml_requisitada (o valor vem do formulário do Colab)
+ml_requisitada = False
+
+# testa: not pericia_requisitada or not ml_requisitada? Se for True, executa o bloco recuado abaixo
+if not pericia_requisitada or not ml_requisitada:
+    # guarda um texto (str) na variável ultima
+    ultima = "Requisições pendentes"
+# senão: nenhum teste anterior foi verdadeiro
+else:
+    # guarda um texto (str) na variável ultima
+    ultima = "Requisições enviadas"
+# mostra o valor de ultima
+print(ultima)
+```
 
 </details>
 
@@ -349,6 +555,32 @@ Etapa: aguardando confronto papiloscópico
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# guarda o valor lógico False (bool) em identificacao_confirmada (o valor vem do formulário do Colab)
+identificacao_confirmada = False
+# guarda o valor lógico True (bool) em impressoes_coletadas (o valor vem do formulário do Colab)
+impressoes_coletadas = True
+
+# testa: identificacao_confirmada? Se for True, executa o bloco recuado abaixo
+if identificacao_confirmada:
+    # guarda um texto (str) na variável etapa
+    etapa = "identificação concluída"
+# senão, testa: impressoes_coletadas?
+elif impressoes_coletadas:
+    # guarda um texto (str) na variável etapa
+    etapa = "aguardando confronto papiloscópico"
+# senão: nenhum teste anterior foi verdadeiro
+else:
+    # guarda um texto (str) na variável etapa
+    etapa = "requisitar coleta à Papiloscopia"
+# mostra na tela o texto entre aspas e o valor de etapa
+print("Etapa:", etapa)
+```
+
+</details>
+
 | 🧾 Registros documentados | Hipóteses | Lacunas |
 |---|---|---|
 | IP-0062/2026-DFRM instaurado; requisição à ML pendente; impressões coletadas | — | confronto papiloscópico; laudo da ML |
@@ -364,6 +596,18 @@ Etapa: aguardando confronto papiloscópico
 No local, as equipes chegam uma a uma. A Criminalística numera os vestígios, a Papiloscopia registra impressões e a Medicina Legal recebe a requisição. Ao final, a gestão quer saber **quantas horas de trabalho** foram empregadas.
 
 **❓ Problema:** Como repetir uma tarefa (conferir, numerar, somar) sem escrever a mesma linha várias vezes?
+
+> **🔁 Relembre da aula**
+>
+> - `enquanto` (`while`) repete **enquanto** a condição for verdadeira; `para` (`for`) repete **para cada** item.
+> - **Contador** soma 1 a cada caso; **acumulador** soma valores. Ambos começam em 0 **antes** do laço.
+> - Todo `while` tem início, condição e **atualização**: sem atualizar, a repetição não termina.
+> - `for ... in range(n)` repete n vezes, com os números de 0 a n-1.
+
+> **🏢 Na sua realidade** (pense num caso seu; não use dados reais)
+>
+> - O que você **conta** e o que você **soma** no fim de um plantão ou de uma semana?
+> - Em que tarefa você repete o mesmo passo para cada item de uma relação?
 
 ```python
 acionadas = 5 #@param {type:"slider", min:1, max:8}
@@ -402,6 +646,29 @@ Todas as 5 equipes no local.
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# guarda o número 5 na variável acionadas (o valor vem do formulário do Colab)
+acionadas = 5
+# chegaram começa em 0, antes do laço: será um contador (soma 1 a cada caso)
+chegaram = 0
+# cria a lista vazia passos
+passos = []
+# repete enquanto chegaram < acionadas for verdadeiro
+while chegaram < acionadas:
+    # contador: soma 1 a chegaram
+    chegaram = chegaram + 1
+    # mostra na tela o texto entre aspas e o valor de chegaram
+    print("Chegou a equipe", chegaram)
+    # inclui [chegaram, f"{chegaram} < {acionadas}?", chegaram < acionadas] no fim da lista passos
+    passos.append([chegaram, f"{chegaram} < {acionadas}?", chegaram < acionadas])
+# mostra na tela o texto entre aspas e o valor de acionadas
+print("Todas as", acionadas, "equipes no local.")
+```
+
+</details>
+
 ```python
 quantidade = 6 #@param {type:"slider", min:1, max:12}
 for i in range(1, quantidade + 1):
@@ -430,6 +697,19 @@ VST-06
 | `f"VST-{i:02d}"` | texto formatado: `{i:02d}` escreve `i` com 2 dígitos (01, 02…) |
 
 💡 **Conceito:** `for` serve quando **se sabe** quantas voltas dar (ou sobre o que percorrer). É o jeito natural de numerar e percorrer.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# guarda o número 6 na variável quantidade (o valor vem do formulário do Colab)
+quantidade = 6
+# repete para cada número de range(1, quantidade + 1); a cada volta, i recebe o próximo
+for i in range(1, quantidade + 1):
+    # mostra um texto formatado: o que está entre { } é trocado pelo valor
+    print(f"VST-{i:02d}")
+```
 
 </details>
 
@@ -469,6 +749,32 @@ Equipes: 5 | horas: 12
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria a lista horas_por_equipe com os valores entre colchetes
+horas_por_equipe = [3, 2, 4, 1, 2]
+
+# equipes começa em 0, antes do laço: será um contador (soma 1 a cada caso)
+equipes = 0
+# horas começa em 0, antes do laço: será um acumulador (soma valores)
+horas = 0
+# cria a lista vazia passos
+passos = []
+# repete para cada item de horas_por_equipe; a cada volta, o item atual se chama h
+for h in horas_por_equipe:
+    # contador: soma 1 a equipes
+    equipes = equipes + 1
+    # acumulador: soma h ao valor atual de horas
+    horas = horas + h
+    # inclui [equipes, h, horas] no fim da lista passos
+    passos.append([equipes, h, horas])
+# mostra na tela o texto entre aspas e o valor de equipes, horas
+print("Equipes:", equipes, "| horas:", horas)
+```
+
+</details>
+
 | 🧾 Registros documentados | Hipóteses | Lacunas |
 |---|---|---|
 | 5 equipes no local; vestígios VST-01 a VST-06; 12 horas de trabalho | a relevância de cada vestígio | resultados dos exames |
@@ -484,6 +790,17 @@ Equipes: 5 | horas: 12
 Os materiais do local são encaminhados para exame, e a Investigação começa a acompanhar os documentos produzidos. Cada novo item precisa entrar **na mesma relação**, na ordem em que foi registrado.
 
 **❓ Problema:** Como guardar vários elementos relacionados em **uma única** variável?
+
+> **🔁 Relembre da aula**
+>
+> - **Lista** guarda vários valores em ordem, entre `[ ]`, e pode ser alterada.
+> - Posições (índices) começam em **0**; `[-1]` é o último item.
+> - `append()` acrescenta no fim; `len()` conta os itens; `in` testa se um item está na lista.
+
+> **🏢 Na sua realidade** (pense num caso seu; não use dados reais)
+>
+> - Que relações você mantém em ordem (materiais, documentos, pendências)? Onde a ordem importa?
+> - Quando um item muda de situação, como você atualiza a relação hoje?
 
 ```python
 materiais = ["Aparelho celular", "Documento", "Fragmento de tecido", "Amostra biológica", "Impressão papilar"]
@@ -517,6 +834,26 @@ Impressão papilar
 | `materiais[-1]` | o **último** elemento: índices negativos contam do fim |
 
 💡 **Conceito:** a lista guarda a **ordem de registro**. A posição de cada item é o seu índice, de `0` até `len - 1`.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria a lista materiais com os valores entre colchetes
+materiais = ["Aparelho celular", "Documento", "Fragmento de tecido", "Amostra biológica", "Impressão papilar"]
+
+# mostra o valor de materiais
+print(materiais)
+# mostra na tela o texto entre aspas e quantos itens materiais tem
+print(len(materiais), "materiais")
+# mostra o item da posição 0 de materiais
+print(materiais[0])
+# mostra o item da posição 2 de materiais
+print(materiais[2])
+# mostra o item da posição -1 de materiais
+print(materiais[-1])
+```
 
 </details>
 
@@ -557,6 +894,25 @@ True
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# inclui "Dispositivo de armazenamento" no fim da lista materiais
+materiais.append("Dispositivo de armazenamento")
+# altera o item da posição 1 de materiais (listas podem mudar)
+materiais[1] = "Documento de identificação"
+# mostra na tela o resultado (True ou False) de "Amostra biológica" in materiais
+print("Amostra biológica" in materiais)
+# repete para cada item de materiais; a cada volta, o item atual se chama material
+for material in materiais:
+    # mostra na tela o texto entre aspas e o valor de material
+    print("-", material)
+# mostra na tela o texto entre aspas e quantos itens materiais tem
+print(len(materiais), "materiais")
+```
+
+</details>
+
 ```python
 situacao_requisicoes = ["concluída", "pendente", "pendente", "concluída", "pendente", "em análise"]
 pendentes = 0
@@ -586,6 +942,25 @@ Pendentes: 3 de 6
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria a lista situacao_requisicoes com os valores entre colchetes
+situacao_requisicoes = ["concluída", "pendente", "pendente", "concluída", "pendente", "em análise"]
+# pendentes começa em 0, antes do laço: será um contador (soma 1 a cada caso)
+pendentes = 0
+# repete para cada item de situacao_requisicoes; a cada volta, o item atual se chama s
+for s in situacao_requisicoes:
+    # testa: s == "pendente"? Se for True, executa o bloco recuado abaixo
+    if s == "pendente":
+        # contador: soma 1 a pendentes
+        pendentes = pendentes + 1
+# mostra na tela o texto entre aspas; o valor de pendentes e quantos itens situacao_requisicoes tem
+print("Pendentes:", pendentes, "de", len(situacao_requisicoes))
+```
+
+</details>
+
 | 🧾 Registros documentados | Hipóteses | Lacunas |
 |---|---|---|
 | 6 materiais encaminhados; 3 requisições pendentes | — | resultados dos exames |
@@ -603,6 +978,17 @@ A Inteligência organiza **registros temporais previamente documentados**: a **a
 > Fonte fictícia e pública. Nada aqui envolve monitoramento de pessoas ou localização de aparelhos.
 
 **❓ Problema:** Como organizar registros fixos (horário e local andam juntos) em ordem cronológica?
+
+> **🔁 Relembre da aula**
+>
+> - **Tupla** é como uma lista, mas **não pode ser alterada**: usa `( )`.
+> - Serve para registros fixos, como (horário, local).
+> - Desempacotar: `for hora, local in registros:` separa os campos de cada tupla.
+
+> **🏢 Na sua realidade** (pense num caso seu; não use dados reais)
+>
+> - Que informações do seu trabalho **não devem mudar** depois de registradas (data e hora de um ato, um identificador)?
+> - Como você organiza acontecimentos em ordem cronológica?
 
 ```python
 registros = [
@@ -641,6 +1027,28 @@ for horario, local in registros:
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# começa a lista registros: as tuplas (um registro fixo por tupla) vêm nas linhas abaixo, até o ]
+registros = [
+    ("08:00", "Ponto A"),
+    ("09:30", "Ponto B"),
+    ("11:20", "Ponto C"),
+    ("14:10", "Ponto D")
+]
+# contador começa em 0, antes do laço: será um contador (soma 1 a cada caso)
+contador = 0
+# repete para cada registro de registros, desempacotando os campos em horario, local
+for horario, local in registros:
+    # contador: soma 1 a contador
+    contador += 1
+    # mostra na tela o valor de contador, horario, local
+    print(contador, horario, local)
+```
+
+</details>
+
 ```python
 linha_do_tempo = registros + [("19:00", "Ponto E")]   # último compromisso público conhecido
 for horario, local in linha_do_tempo:
@@ -671,6 +1079,21 @@ print("16/03 07:40 | comunicação à DFRM")
 💡 **Conceito:** `+` entre listas **concatena**. A lista original não muda.
 
 ⚠️ A linha do tempo mostra **o que foi documentado**; o intervalo sem registros é uma **lacuna**, não uma informação.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# junta registros com mais registros, formando a nova lista linha_do_tempo
+linha_do_tempo = registros + [("19:00", "Ponto E")]
+# repete para cada registro de linha_do_tempo, desempacotando os campos em horario, local
+for horario, local in linha_do_tempo:
+    # mostra na tela o texto entre aspas e o valor de horario, local
+    print(horario, "| agenda pública |", local)
+# mostra um texto fixo
+print("16/03 07:40 | comunicação à DFRM")
+```
 
 </details>
 
@@ -713,6 +1136,32 @@ Termos em 17/03: 2
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# começa a lista depoimentos: as tuplas (um registro fixo por tupla) vêm nas linhas abaixo, até o ]
+depoimentos = [
+    ("DEP-01", "16/03/2026", "T-01 testemunha"),
+    ("DEP-02", "17/03/2026", "T-02 testemunha"),
+    ("DEP-03", "17/03/2026", "T-03 familiar"),
+    ("DEP-04", "18/03/2026", "T-04 assessor"),
+]
+# em_17 começa em 0, antes do laço: será um contador (soma 1 a cada caso)
+em_17 = 0
+# repete para cada registro de depoimentos, desempacotando os campos em ident, data, condicao
+for ident, data, condicao in depoimentos:
+    # mostra na tela o texto entre aspas e o valor de ident, data, condicao
+    print(ident, "|", data, "|", condicao)
+    # testa: data == "17/03/2026"? Se for True, executa o bloco recuado abaixo
+    if data == "17/03/2026":
+        # contador: soma 1 a em_17
+        em_17 += 1
+# mostra na tela o texto entre aspas e o valor de em_17
+print("Termos em 17/03:", em_17)
+```
+
+</details>
+
 | 🧾 Registros documentados | Hipóteses | Lacunas |
 |---|---|---|
 | agenda pública de 15/03 (08:00 a 19:00); 4 termos de declaração | a sequência do restante do dia | das 19:00 de 15/03 às 07:40 de 16/03 |
@@ -728,6 +1177,18 @@ Termos em 17/03: 2
 Com mandados expedidos pela Justiça, a **Operação Serra Velha** resulta em apreensões. A delegacia consolida os quantitativos e confere o **auto de apreensão** com o **recebimento no depósito**. A Investigação, por sua vez, conta os documentos que já integram o inquérito.
 
 **❓ Problema:** Como guardar quantidades **com o nome** de cada categoria, somar, contar e comparar?
+
+> **🔁 Relembre da aula**
+>
+> - **Dicionário** guarda pares **chave: valor**, entre `{ }`.
+> - Acesso pela chave: `d["chave"]`; `get(chave, padrão)` evita erro quando a chave não existe.
+> - `keys()`, `values()` e `items()` percorrem chaves, valores ou pares.
+> - Contar por categoria: `d[c] = d.get(c, 0) + 1`.
+
+> **🏢 Na sua realidade** (pense num caso seu; não use dados reais)
+>
+> - Que informação você consulta **pelo nome ou pelo código** (número do procedimento, tipo de material)?
+> - Que contagem por categoria você faz (por tipo, por situação, por unidade)?
 
 ```python
 apreensoes = {
@@ -772,6 +1233,31 @@ dispositivos 3 int
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# começa o dicionário apreensoes: um par chave: valor por linha, até o }
+apreensoes = {
+    "celulares": 8,
+    "computadores": 2,
+    "porcoes": 35,
+    "documentos": 12,
+    "dispositivos": 3,
+}
+# mostra o valor da chave "celulares" em apreensoes
+print(apreensoes["celulares"])
+# mostra só as chaves de apreensoes
+print(apreensoes.keys())
+# mostra só os valores de apreensoes
+print(apreensoes.values())
+# percorre os pares (chave, valor) de apreensoes; cada par é desempacotado em material, quantidade
+for material, quantidade in apreensoes.items():
+    # mostra na tela o valor de material, quantidade e o nome do tipo de quantidade
+    print(material, quantidade, type(quantidade).__name__)
+```
+
+</details>
+
 ```python
 total = 0
 for quantidade in apreensoes.values():
@@ -798,6 +1284,21 @@ print(total)
 💡 **Conceito:** é o mesmo acumulador do capítulo 03, agora sobre os valores de um dicionário.
 
 📏 O total soma **unidades** de categorias diferentes: não é massa, valor nem gravidade.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# total começa em 0, antes do laço: será um acumulador (soma valores)
+total = 0
+# percorre só os valores de apreensoes; cada um vai para quantidade
+for quantidade in apreensoes.values():
+    # acumulador: soma quantidade a total
+    total += quantidade
+# mostra o valor de total
+print(total)
+```
 
 </details>
 
@@ -836,6 +1337,29 @@ leu Laudo -> {'Depoimento': 3, 'Relatório': 2, 'Laudo': 2}
 | `contagem[documento] = 1` | não: cria a categoria com 1 |
 
 💡 **Conceito:** um dicionário de contagem é **um contador por categoria**. É o *group by* de SQL e das ferramentas de BI.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria a lista documentos com os valores entre colchetes
+documentos = ["Depoimento", "Relatório", "Depoimento", "Laudo", "Relatório", "Depoimento", "Laudo"]
+# cria o dicionário vazio contagem
+contagem = {}
+# repete para cada item de documentos; a cada volta, o item atual se chama documento
+for documento in documentos:
+    # testa: documento in contagem? Se for True, executa o bloco recuado abaixo
+    if documento in contagem:
+        # contador: soma 1 a contagem[documento]
+        contagem[documento] += 1
+    # senão: nenhum teste anterior foi verdadeiro
+    else:
+        # primeira ocorrência: cria a chave com o valor 1
+        contagem[documento] = 1
+    # mostra na tela o texto entre aspas e o valor de documento, contagem
+    print("leu", documento, "->", contagem)
+```
 
 </details>
 
@@ -887,6 +1411,51 @@ Só no depósito: ['LC-1006']
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria o dicionário auto: cada chave aponta para um valor
+auto = {"LC-1001": 8, "LC-1002": 2, "LC-1003": 35, "LC-1004": 12, "LC-1005": 3}
+# cria o dicionário deposito: cada chave aponta para um valor
+deposito = {"LC-1001": 8, "LC-1002": 2, "LC-1003": 35, "LC-1004": 11, "LC-1006": 1}
+
+# cria de uma vez as listas vazias conferem, divergentes, so_no_auto, so_no_deposito
+conferem, divergentes, so_no_auto, so_no_deposito = [], [], [], []
+# repete para cada item de auto; a cada volta, o item atual se chama lacre
+for lacre in auto:
+    # testa: lacre in deposito? Se for True, executa o bloco recuado abaixo
+    if lacre in deposito:
+        # testa: auto[lacre] == deposito[lacre]? Se for True, executa o bloco recuado abaixo
+        if auto[lacre] == deposito[lacre]:
+            # inclui lacre no fim da lista conferem
+            conferem.append(lacre)
+        # senão: nenhum teste anterior foi verdadeiro
+        else:
+            # inclui lacre no fim da lista divergentes
+            divergentes.append(lacre)
+    # senão: nenhum teste anterior foi verdadeiro
+    else:
+        # inclui lacre no fim da lista so_no_auto
+        so_no_auto.append(lacre)
+# repete para cada item de deposito; a cada volta, o item atual se chama lacre
+for lacre in deposito:
+    # testa: lacre not in auto? Se for True, executa o bloco recuado abaixo
+    if lacre not in auto:
+        # inclui lacre no fim da lista so_no_deposito
+        so_no_deposito.append(lacre)
+
+# mostra na tela o texto entre aspas e o valor de conferem
+print("Conferem:", conferem)
+# mostra na tela o texto entre aspas e o valor de divergentes
+print("Quantidade divergente:", divergentes)
+# mostra na tela o texto entre aspas e o valor de so_no_auto
+print("Só no auto:", so_no_auto)
+# mostra na tela o texto entre aspas e o valor de so_no_deposito
+print("Só no depósito:", so_no_deposito)
+```
+
+</details>
+
 | 🧾 Registros documentados | Hipóteses | Lacunas |
 |---|---|---|
 | 60 unidades em 5 categorias; 7 documentos; 3 lacres conferem | a relação das apreensões com a morte | LC-1004 e LC-1005 no depósito; origem do LC-1006 |
@@ -904,6 +1473,17 @@ Só no depósito: ['LC-1006']
 A operação levou a três **autos de prisão em flagrante**, cuja relação com a morte ainda é investigada. O plantão acompanha a documentação de cada auto. Em paralelo, aparelhos apreendidos passam por **exames autorizados judicialmente**, e os relatórios técnicos chegam com quantitativos e uma tabela de eventos. Aqui, tudo é **sintético**: não há extração, consulta a perfis ou acesso a aparelhos.
 
 **❓ Problema:** Como representar conjuntos de registros com vários campos, filtrar e consolidar?
+
+> **🔁 Relembre da aula**
+>
+> - Estruturas se combinam: **lista de dicionários** é a forma mais comum de uma tabela de registros.
+> - Cada dicionário é uma linha (um registro); cada chave é uma coluna (um campo).
+> - Percorra com `for registro in lista:` e acesse os campos com `registro["campo"]`.
+
+> **🏢 Na sua realidade** (pense num caso seu; não use dados reais)
+>
+> - Pense numa planilha da sua área: quais seriam as **linhas** (registros) e as **colunas** (campos)?
+> - Onde aparecem campos repetidos ou faltantes que um programa poderia conferir?
 
 ```python
 flagrantes = [
@@ -944,6 +1524,31 @@ Total de pendências: 3
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# começa a lista flagrantes: os dicionários (um registro com campos em cada um) vêm nas linhas abaixo, até o ]
+flagrantes = [
+    {"id": "APF-0031/2026", "documentos_recebidos": 8, "documentos_pendentes": 0},
+    {"id": "APF-0032/2026", "documentos_recebidos": 6, "documentos_pendentes": 2},
+    {"id": "APF-0033/2026", "documentos_recebidos": 7, "documentos_pendentes": 1},
+]
+# total_pendencias começa em 0, antes do laço: será um acumulador (soma valores)
+total_pendencias = 0
+# repete para cada item de flagrantes; a cada volta, o item atual se chama flagrante
+for flagrante in flagrantes:
+    # testa: flagrante["documentos_pendentes"] > 0? Se for True, executa o bloco recuado abaixo
+    if flagrante["documentos_pendentes"] > 0:
+        # mostra na tela o texto entre aspas; o campo "id" de flagrante e o campo "documentos_pendentes" de flagrante
+        print(flagrante["id"], "->", flagrante["documentos_pendentes"], "pendente(s)")
+    # acumulador: soma flagrante["documentos_pendentes"] a total_pendencias
+    total_pendencias += flagrante["documentos_pendentes"]
+# mostra na tela o texto entre aspas e o valor de total_pendencias
+print("Total de pendências:", total_pendencias)
+```
+
+</details>
+
 ```python
 como_listas = [["APF-0031/2026", 8, 0], ["APF-0032/2026", 6, 2], ["APF-0033/2026", 7, 1]]
 como_tuplas = [("APF-0031/2026", 8, 0), ("APF-0032/2026", 6, 2), ("APF-0033/2026", 7, 1)]
@@ -978,6 +1583,30 @@ Pendentes do 2º auto:
 | `como_colunas["pendentes"][1]` | organização **por coluna**: prática para somar uma coluna inteira |
 
 💡 **Conceito:** a escolha da estrutura muda **como se acessa** o dado, não o dado. Escolha pela pergunta que você vai fazer.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria como_listas: uma lista de listas (cada lista interna é uma linha)
+como_listas = [["APF-0031/2026", 8, 0], ["APF-0032/2026", 6, 2], ["APF-0033/2026", 7, 1]]
+# cria como_tuplas: uma lista de tuplas (um registro fixo em cada tupla)
+como_tuplas = [("APF-0031/2026", 8, 0), ("APF-0032/2026", 6, 2), ("APF-0033/2026", 7, 1)]
+# cria como_colunas: um dicionário de listas (cada chave guarda uma coluna)
+como_colunas = {"id": ["APF-0031/2026", "APF-0032/2026", "APF-0033/2026"], "pendentes": [0, 2, 1]}
+
+# mostra um texto fixo
+print("Pendentes do 2º auto:")
+# mostra na tela o texto entre aspas e o item como_listas[1][2] (primeiro escolhe o registro, depois a posição ou o campo)
+print("  lista de listas:      ", como_listas[1][2])
+# mostra na tela o texto entre aspas e o item como_tuplas[1][2] (primeiro escolhe o registro, depois a posição ou o campo)
+print("  lista de tuplas:      ", como_tuplas[1][2])
+# mostra na tela o texto entre aspas e o item flagrantes[1]["documentos_pendentes"] (primeiro escolhe o registro, depois a posição ou o campo)
+print("  lista de dicionários: ", flagrantes[1]["documentos_pendentes"])
+# mostra na tela o texto entre aspas e o item como_colunas["pendentes"][1] (primeiro escolhe o registro, depois a posição ou o campo)
+print("  dicionário de listas: ", como_colunas["pendentes"][1])
+```
 
 </details>
 
@@ -1023,6 +1652,39 @@ Vídeos: 47
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# começa a lista dados_digitais: os dicionários (um registro com campos em cada um) vêm nas linhas abaixo, até o ]
+dados_digitais = [
+    {"dispositivo": "CEL-001", "mensagens": 320, "imagens": 85, "videos": 12},
+    {"dispositivo": "CEL-002", "mensagens": 580, "imagens": 140, "videos": 28},
+    {"dispositivo": "CEL-003", "mensagens": 210, "imagens": 65, "videos": 7},
+]
+# total_mensagens começa em 0, antes do laço: será um acumulador (soma valores)
+total_mensagens = 0
+# total_imagens começa em 0, antes do laço: será um acumulador (soma valores)
+total_imagens = 0
+# total_videos começa em 0, antes do laço: será um acumulador (soma valores)
+total_videos = 0
+# repete para cada item de dados_digitais; a cada volta, o item atual se chama dispositivo
+for dispositivo in dados_digitais:
+    # acumulador: soma dispositivo["mensagens"] a total_mensagens
+    total_mensagens += dispositivo["mensagens"]
+    # acumulador: soma dispositivo["imagens"] a total_imagens
+    total_imagens += dispositivo["imagens"]
+    # acumulador: soma dispositivo["videos"] a total_videos
+    total_videos += dispositivo["videos"]
+# mostra na tela o texto entre aspas e o valor de total_mensagens
+print("Mensagens:", total_mensagens)
+# mostra na tela o texto entre aspas e o valor de total_imagens
+print("Imagens:", total_imagens)
+# mostra na tela o texto entre aspas e o valor de total_videos
+print("Vídeos:", total_videos)
+```
+
+</details>
+
 ```python
 redes_sociais = [
     {"id": "RS-001", "categoria": "Publicação", "documentado": True},
@@ -1051,6 +1713,25 @@ RS-002 Imagem
 | `if registro["documentado"]:` | não precisa de `== True`: o próprio valor já é a resposta |
 
 💡 **Conceito:** campos `bool` funcionam como **marcadores** prontos para filtrar.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# começa a lista redes_sociais: os dicionários (um registro com campos em cada um) vêm nas linhas abaixo, até o ]
+redes_sociais = [
+    {"id": "RS-001", "categoria": "Publicação", "documentado": True},
+    {"id": "RS-002", "categoria": "Imagem", "documentado": True},
+    {"id": "RS-003", "categoria": "Vídeo", "documentado": False},
+]
+# repete para cada item de redes_sociais; a cada volta, o item atual se chama registro
+for registro in redes_sociais:
+    # testa: registro["documentado"]? Se for True, executa o bloco recuado abaixo
+    if registro["documentado"]:
+        # mostra na tela o campo "id" de registro e o campo "categoria" de registro
+        print(registro["id"], registro["categoria"])
+```
 
 </details>
 
@@ -1103,6 +1784,41 @@ Mesmo horário na agenda e no relatório: 19:00 -> marcar para revisão humana
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# começa a lista eventos: as tuplas (um registro fixo por tupla) vêm nas linhas abaixo, até o ]
+eventos = [
+    ("21:05", "mensagem enviada", "C-07"), ("18:40", "chamada recebida", "C-02"),
+    ("22:10", "chamada recebida", "C-07"), ("19:00", "mensagem recebida", "C-11"),
+    ("22:31", "chamada efetuada", "C-02"), ("20:20", "mensagem recebida", "C-07"),
+]
+# cria o dicionário vazio por_contato
+por_contato = {}
+# repete para cada registro de eventos, desempacotando os campos em hora, tipo_evento, contato
+for hora, tipo_evento, contato in eventos:
+    # conta mais um em por_contato[contato]: get devolve o valor atual (ou 0) e soma 1
+    por_contato[contato] = por_contato.get(contato, 0) + 1
+# mostra na tela o texto entre aspas e o valor de por_contato
+print("Eventos por contato:", por_contato)
+
+# repete para cada registro de sorted(eventos), desempacotando os campos em hora, tipo_evento, contato
+for hora, tipo_evento, contato in sorted(eventos):
+    # mostra na tela o texto entre aspas e o valor de hora, tipo_evento, contato
+    print(hora, "|", tipo_evento, "|", contato)
+
+# cria a lista agenda com os valores entre colchetes
+agenda = ["08:00", "09:30", "11:20", "14:10", "19:00"]
+# repete para cada registro de eventos, desempacotando os campos em hora, tipo_evento, contato
+for hora, tipo_evento, contato in eventos:
+    # testa: hora in agenda? Se for True, executa o bloco recuado abaixo
+    if hora in agenda:
+        # mostra na tela o texto entre aspas e o valor de hora
+        print("Mesmo horário na agenda e no relatório:", hora, "-> marcar para revisão humana")
+```
+
+</details>
+
 | 🧾 Registros documentados | Hipóteses | Lacunas |
 |---|---|---|
 | 3 autos (3 pendências documentais); 1110 mensagens, 290 imagens, 47 vídeos em relatórios | o contexto dos contatos e eventos | identificação dos contatos; conteúdo das comunicações |
@@ -1118,6 +1834,17 @@ Mesmo horário na agenda e no relatório: 19:00 -> marcar para revisão humana
 Antes da reunião de integração, a equipe **revisa** os procedimentos: algoritmos escritos em português estruturado precisam virar Python, e alguns registros digitados geram **mensagens de erro**.
 
 **❓ Problema:** Como traduzir um algoritmo para Python e ler um erro para corrigi-lo?
+
+> **🔁 Relembre da aula**
+>
+> - Primeiro o **algoritmo em português**, depois a tradução linha a linha para Python.
+> - A mensagem de erro diz o **tipo** (`NameError`, `TypeError`, `ValueError`, `IndexError`, `KeyError`…) e a **linha**.
+> - Ler o erro é parte do trabalho: ele aponta o que corrigir.
+
+> **🏢 Na sua realidade** (pense num caso seu; não use dados reais)
+>
+> - Que procedimento seu você conseguiria escrever **passo a passo em português** antes de pensar em Python?
+> - Quando um sistema mostra um erro, que informação dele ajuda você a corrigir?
 
 ```python
 flagrantes = [
@@ -1156,6 +1883,31 @@ Total: 3
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# começa a lista flagrantes: os dicionários (um registro com campos em cada um) vêm nas linhas abaixo, até o ]
+flagrantes = [
+    {"id": "APF-0031/2026", "documentos_pendentes": 0},
+    {"id": "APF-0032/2026", "documentos_pendentes": 2},
+    {"id": "APF-0033/2026", "documentos_pendentes": 1},
+]
+# total começa em 0, antes do laço: será um acumulador (soma valores)
+total = 0
+# repete para cada item de flagrantes; a cada volta, o item atual se chama flagrante
+for flagrante in flagrantes:
+    # testa: flagrante["documentos_pendentes"] > 0? Se for True, executa o bloco recuado abaixo
+    if flagrante["documentos_pendentes"] > 0:
+        # mostra o valor da chave "id" em flagrante
+        print(flagrante["id"])
+    # acumulador: soma flagrante["documentos_pendentes"] ao valor atual de total
+    total = total + flagrante["documentos_pendentes"]
+# mostra na tela o texto entre aspas e o valor de total
+print("Total:", total)
+```
+
+</details>
+
 | 🧾 Registros documentados | Hipóteses | Lacunas |
 |---|---|---|
 | algoritmos traduzidos; 4 tipos de erro reconhecidos | — | — |
@@ -1171,6 +1923,17 @@ Total: 3
 Sexta-feira, 20/03/2026. Enquanto o IP-0062/2026-DFRM avança, a **rotina** da delegacia não para: plantão, cartório, investigação, operações, perícia e gestão produzem registros nas **24 horas**. Na mesma noite, o laudo papiloscópico **LAU-PAP-02** confirma formalmente a identificação do Vereador X. Cada grupo organiza a parte da sua área.
 
 **❓ Problema:** Como cada área transforma os próprios registros em informação útil?
+
+> **🔁 Relembre da aula**
+>
+> - Os mesmos padrões resolvem problemas de áreas diferentes: **percorrer, testar, contar, acumular, agrupar**.
+> - Contador, acumulador, maior valor e contagem por categoria aparecem em qualquer rotina administrativa.
+> - Um programa pequeno e claro vale mais que um grande e confuso.
+
+> **🏢 Na sua realidade** (pense num caso seu; não use dados reais)
+>
+> - Qual destes padrões mais se parece com a rotina do seu setor: contar, somar, achar o maior, agrupar?
+> - Que resumo de fim de turno ou de semana poderia ser montado automaticamente a partir dos registros?
 
 ```python
 registros = [
@@ -1211,6 +1974,32 @@ Registros nas 24 horas: 14
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# começa a lista registros: os dicionários (um registro com campos em cada um) vêm nas linhas abaixo, até o ]
+registros = [
+    {"hora": "00:40", "setor": "Plantão",  "tipo": "RO",        "natureza": "furto",                "pendente": False},
+    {"hora": "02:15", "setor": "Plantão",  "tipo": "RO",        "natureza": "perda de documento",   "pendente": False},
+    {"hora": "03:50", "setor": "Cartório", "tipo": "APF",       "natureza": "furto",                "pendente": True},
+    {"hora": "06:10", "setor": "Plantão",  "tipo": "RO",        "natureza": "estelionato",          "pendente": False},
+    {"hora": "08:30", "setor": "SI",       "tipo": "requisição","natureza": "exame de local",       "pendente": True},
+    {"hora": "09:05", "setor": "Plantão",  "tipo": "RO",        "natureza": "furto",                "pendente": False},
+    {"hora": "10:20", "setor": "Cartório", "tipo": "documento", "natureza": "juntada ao IP-0062",   "pendente": False},
+    {"hora": "11:45", "setor": "OP",       "tipo": "operação",  "natureza": "cumprimento de mandados", "pendente": False},
+    {"hora": "13:00", "setor": "CRIM",     "tipo": "laudo",     "natureza": "LAU-CRIM-08 em andamento", "pendente": True},
+    {"hora": "14:35", "setor": "Plantão",  "tipo": "RO",        "natureza": "dano",                 "pendente": False},
+    {"hora": "16:40", "setor": "GES",      "tipo": "documento", "natureza": "relatório de situação","pendente": False},
+    {"hora": "18:05", "setor": "Plantão",  "tipo": "RO",        "natureza": "furto",                "pendente": True},
+    {"hora": "21:15", "setor": "PAP",      "tipo": "laudo",     "natureza": "LAU-PAP-02 concluído", "pendente": False},
+    {"hora": "23:20", "setor": "Plantão",  "tipo": "RO",        "natureza": "estelionato",          "pendente": False},
+]
+# mostra na tela o texto entre aspas e quantos itens registros tem
+print("Registros nas 24 horas:", len(registros))
+```
+
+</details>
+
 ```python
 total_ro = 0
 por_natureza = {}
@@ -1238,6 +2027,27 @@ ROs: 7 | {'furto': 3, 'perda de documento': 1, 'estelionato': 2, 'dano': 1}
 | `por_natureza[...] = por_natureza.get(..., 0) + 1` | contador **por natureza**, dentro do mesmo filtro |
 
 💡 **Conceito:** um mesmo laço pode produzir vários resultados; aqui, o total e a distribuição.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# total_ro começa em 0, antes do laço: será um contador (soma 1 a cada caso)
+total_ro = 0
+# cria o dicionário vazio por_natureza
+por_natureza = {}
+# repete para cada item de registros; a cada volta, o item atual se chama r
+for r in registros:
+    # testa: r["tipo"] == "RO"? Se for True, executa o bloco recuado abaixo
+    if r["tipo"] == "RO":
+        # contador: soma 1 a total_ro
+        total_ro = total_ro + 1
+        # conta mais um em por_natureza[r["natureza"]]: get devolve o valor atual (ou 0) e soma 1
+        por_natureza[r["natureza"]] = por_natureza.get(r["natureza"], 0) + 1
+# mostra na tela o texto entre aspas e o valor de total_ro, por_natureza
+print("ROs:", total_ro, "|", por_natureza)
+```
 
 </details>
 
@@ -1269,6 +2079,25 @@ Pendências: 4 de 14 (28.6 %)
 💡 **Conceito:** percentual = parte ÷ todo × 100. Indicadores são quase sempre contagens divididas por um total.
 
 ⚠️ Se o total for 0, a divisão gera `ZeroDivisionError` (capítulo 08).
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# pendentes começa em 0, antes do laço: será um contador (soma 1 a cada caso)
+pendentes = 0
+# repete para cada item de registros; a cada volta, o item atual se chama r
+for r in registros:
+    # testa: r["pendente"]? Se for True, executa o bloco recuado abaixo
+    if r["pendente"]:
+        # contador: soma 1 a pendentes
+        pendentes = pendentes + 1
+# calcula e arredonda; o resultado vai para percentual
+percentual = round(pendentes / len(registros) * 100, 1)
+# mostra na tela o texto entre aspas; o valor de pendentes; quantos itens registros tem e um texto formatado
+print("Pendências:", pendentes, "de", len(registros), f"({percentual} %)")
+```
 
 </details>
 
@@ -1309,6 +2138,33 @@ LAU-CRIM-10 | 6 dias | no prazo
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria laudos_crim: uma lista de tuplas (um registro fixo em cada tupla)
+laudos_crim = [("LAU-CRIM-07", 3), ("LAU-CRIM-08", 9), ("LAU-CRIM-09", 11), ("LAU-CRIM-10", 6)]
+# guarda o número 10 na variável prazo (o valor vem do formulário do Colab)
+prazo = 10
+# repete para cada registro de laudos_crim, desempacotando os campos em laudo, dias
+for laudo, dias in laudos_crim:
+    # testa: dias > prazo? Se for True, executa o bloco recuado abaixo
+    if dias > prazo:
+        # guarda um texto (str) na variável situacao
+        situacao = "prazo excedido"
+    # senão, testa: dias >= prazo - 2?
+    elif dias >= prazo - 2:
+        # guarda um texto (str) na variável situacao
+        situacao = "próximo do prazo"
+    # senão: nenhum teste anterior foi verdadeiro
+    else:
+        # guarda um texto (str) na variável situacao
+        situacao = "no prazo"
+    # mostra na tela o texto entre aspas e o valor de laudo, dias, situacao
+    print(laudo, "|", dias, "dias |", situacao)
+```
+
+</details>
+
 ```python
 recebidas = {"seg": 14, "ter": 11, "qua": 16, "qui": 12, "sex": 15}
 concluidas = {"seg": 12, "ter": 11, "qua": 13, "qui": 12, "sex": 10}
@@ -1336,6 +2192,27 @@ Taxa de conclusão na semana: 85.3 %
 | `total_c / total_r * 100` | taxa de conclusão na semana |
 
 💡 **Conceito:** dicionários com chaves iguais funcionam como **colunas** de uma mesma tabela.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria o dicionário recebidas: cada chave aponta para um valor
+recebidas = {"seg": 14, "ter": 11, "qua": 16, "qui": 12, "sex": 15}
+# cria o dicionário concluidas: cada chave aponta para um valor
+concluidas = {"seg": 12, "ter": 11, "qua": 13, "qui": 12, "sex": 10}
+# os acumuladores total_r, total_c começam em 0, antes do laço
+total_r, total_c = 0, 0
+# repete para cada item de recebidas; a cada volta, o item atual se chama dia
+for dia in recebidas:
+    # acumulador: soma recebidas[dia] a total_r
+    total_r += recebidas[dia]
+    # acumulador: soma concluidas[dia] a total_c
+    total_c += concluidas[dia]
+# mostra na tela o texto entre aspas e o resultado da conta round(total_c / total_r * 100, 1)
+print("Taxa de conclusão na semana:", round(total_c / total_r * 100, 1), "%")
+```
 
 </details>
 
@@ -1368,6 +2245,25 @@ Maior volume na semana: Posto 3 com 143
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria postos: uma lista de tuplas (um registro fixo em cada tupla)
+postos = [("Posto 1", 120), ("Posto 2", 95), ("Posto 3", 143)]
+# desempacota o primeiro registro em maior_posto, maior: começa supondo que ele é o maior
+maior_posto, maior = postos[0]
+# repete para cada registro de postos, desempacotando os campos em posto, qtd
+for posto, qtd in postos:
+    # testa: qtd > maior? Se for True, executa o bloco recuado abaixo
+    if qtd > maior:
+        # atualiza ao mesmo tempo maior_posto, maior
+        maior_posto, maior = posto, qtd
+# mostra na tela o texto entre aspas e o valor de maior_posto, maior
+print("Maior volume na semana:", maior_posto, "com", maior)
+```
+
+</details>
+
 ```python
 viaturas = [("VTR-01", 9800), ("VTR-02", 15200), ("VTR-03", 10050), ("VTR-12", 4300)]
 limite_km = 10000 #@param {type:"slider", min:1000, max:20000, step:500}
@@ -1393,6 +2289,23 @@ VTR-03 -> agendar revisão ( 10050 km )
 | `if km >= limite_km:` | seleciona as viaturas que atingiram o limite |
 
 💡 **Conceito:** separar o **critério** (parâmetro) da **regra** (código) é o que permite reaproveitar o programa.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria viaturas: uma lista de tuplas (um registro fixo em cada tupla)
+viaturas = [("VTR-01", 9800), ("VTR-02", 15200), ("VTR-03", 10050), ("VTR-12", 4300)]
+# guarda o número 10000 na variável limite_km (o valor vem do formulário do Colab)
+limite_km = 10000
+# repete para cada registro de viaturas, desempacotando os campos em prefixo, km
+for prefixo, km in viaturas:
+    # testa: km >= limite_km? Se for True, executa o bloco recuado abaixo
+    if km >= limite_km:
+        # mostra na tela o texto entre aspas e o valor de prefixo, km
+        print(prefixo, "-> agendar revisão (", km, "km )")
+```
 
 </details>
 
@@ -1423,6 +2336,27 @@ Horas extras: 7 | média diária: 9.4
 | `sum(horas) / len(horas)` | média com funções prontas: soma ÷ quantidade |
 
 💡 **Conceito:** o valor acumulado pode ser um **cálculo** a partir do item, não só o item.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria a lista horas com os valores entre colchetes
+horas = [8, 10, 12, 8, 9]
+# guarda o número 8 na variável jornada
+jornada = 8
+# extras começa em 0, antes do laço: será um acumulador (soma valores)
+extras = 0
+# repete para cada item de horas; a cada volta, o item atual se chama h
+for h in horas:
+    # testa: h > jornada? Se for True, executa o bloco recuado abaixo
+    if h > jornada:
+        # acumulador: soma (h - jornada) ao valor atual de extras
+        extras = extras + (h - jornada)
+# mostra na tela o texto entre aspas; o valor de extras e o resultado da conta sum(horas) / len(horas)
+print("Horas extras:", extras, "| média diária:", sum(horas) / len(horas))
+```
 
 </details>
 
@@ -1457,6 +2391,25 @@ Registro 3 -> campo vazio: lacre
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria bens: uma lista de dicionários (um registro com campos em cada dicionário)
+bens = [{"lacre": "LC-1001", "descricao": "aparelhos celulares", "setor": "Depósito 1"},
+        {"lacre": "LC-1004", "descricao": "", "setor": "Depósito 1"},
+        {"lacre": "", "descricao": "dispositivo de armazenamento", "setor": "Depósito 2"}]
+# repete para cada número de range(len(bens)); a cada volta, i recebe o próximo
+for i in range(len(bens)):
+    # percorre os pares (chave, valor) de bens[i]; cada par é desempacotado em campo, valor
+    for campo, valor in bens[i].items():
+        # testa: valor == ""? Se for True, executa o bloco recuado abaixo
+        if valor == "":
+            # mostra na tela o texto entre aspas; o valor de campo e o resultado da conta i + 1
+            print("Registro", i + 1, "-> campo vazio:", campo)
+```
+
+</details>
+
 ```python
 mandados = [("DFRM", "cumprido"), ("DP Vale Seco", "recebido"), ("DFRM", "recebido"), ("DFRM", "cumprido")]
 resumo = {}
@@ -1487,6 +2440,27 @@ print(resumo)
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria mandados: uma lista de tuplas (um registro fixo em cada tupla)
+mandados = [("DFRM", "cumprido"), ("DP Vale Seco", "recebido"), ("DFRM", "recebido"), ("DFRM", "cumprido")]
+# cria o dicionário vazio resumo
+resumo = {}
+# repete para cada registro de mandados, desempacotando os campos em unidade, situacao
+for unidade, situacao in mandados:
+    # testa: unidade not in resumo? Se for True, executa o bloco recuado abaixo
+    if unidade not in resumo:
+        # cria um dicionário vazio dentro de resumo
+        resumo[unidade] = {}
+    # conta mais um em resumo[unidade][situacao]: get devolve o valor atual (ou 0) e soma 1
+    resumo[unidade][situacao] = resumo[unidade].get(situacao, 0) + 1
+# mostra o valor de resumo
+print(resumo)
+```
+
+</details>
+
 | 🧾 Registros documentados | Hipóteses | Lacunas |
 |---|---|---|
 | 14 registros em 24 h; identificação formal confirmada (LAU-PAP-02) | — | LAU-CRIM-08 em andamento; requisição de exame de local |
@@ -1502,6 +2476,17 @@ print(resumo)
 A autoridade policial reúne as equipes. Delegacia, Investigação, Inteligência, Operações, Polícia Técnico-Científica e Dados Digitais apresentam o que produziram desde o capítulo 01. É preciso **integrar**, gerar indicadores e um relatório de situação. Depois, novas informações chegam, e tudo precisa ser **atualizado**.
 
 **❓ Problema:** Como consolidar tudo em uma estrutura, calcular os indicadores a partir dos registros e atualizar quando a investigação avança?
+
+> **🔁 Relembre da aula**
+>
+> - Dado → informação → conhecimento: o programa **organiza e resume**; a interpretação é humana.
+> - Integrar registros de várias áreas exige **identificadores consistentes**.
+> - `if` não é Inteligência Artificial: é uma regra escrita por alguém. Ferramentas de dados apoiam, mas não substituem a avaliação profissional.
+
+> **🏢 Na sua realidade** (pense num caso seu; não use dados reais)
+>
+> - Que decisão do seu setor depende de dados de **outras** áreas? Que identificador liga esses dados?
+> - Onde termina o que o programa pode organizar e começa o que só a avaliação profissional pode concluir?
 
 ```python
 documentos = ["Depoimento", "Relatório", "Depoimento", "Laudo", "Relatório", "Depoimento", "Laudo"]
@@ -1545,6 +2530,49 @@ laudos = [
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria a lista documentos com os valores entre colchetes
+documentos = ["Depoimento", "Relatório", "Depoimento", "Laudo", "Relatório", "Depoimento", "Laudo"]
+# cria a lista materiais com os valores entre colchetes
+materiais = ["Aparelho celular", "Documento", "Fragmento de tecido", "Amostra biológica", "Impressão papilar", "Dispositivo de armazenamento"]
+# cria registros: uma lista de tuplas (um registro fixo em cada tupla)
+registros = [("08:00", "Ponto A"), ("09:30", "Ponto B"), ("11:20", "Ponto C"), ("14:10", "Ponto D")]
+# cria o dicionário apreensoes: cada chave aponta para um valor
+apreensoes = {"celulares": 8, "computadores": 2, "porcoes": 35, "documentos": 12, "dispositivos": 3}
+# começa a lista flagrantes: os dicionários (um registro com campos em cada um) vêm nas linhas abaixo, até o ]
+flagrantes = [
+    {"id": "APF-0031/2026", "documentos_recebidos": 8, "documentos_pendentes": 0},
+    {"id": "APF-0032/2026", "documentos_recebidos": 6, "documentos_pendentes": 2},
+    {"id": "APF-0033/2026", "documentos_recebidos": 7, "documentos_pendentes": 1},
+]
+# começa a lista dados_digitais: os dicionários (um registro com campos em cada um) vêm nas linhas abaixo, até o ]
+dados_digitais = [
+    {"dispositivo": "CEL-001", "mensagens": 320, "imagens": 85, "videos": 12},
+    {"dispositivo": "CEL-002", "mensagens": 580, "imagens": 140, "videos": 28},
+    {"dispositivo": "CEL-003", "mensagens": 210, "imagens": 65, "videos": 7},
+]
+# começa a lista procedimentos: os dicionários (um registro com campos em cada um) vêm nas linhas abaixo, até o ]
+procedimentos = [
+    {"id": "PROC-001", "tipo": "Inquérito", "situacao": "Em andamento"},
+    {"id": "PROC-002", "tipo": "Flagrante", "situacao": "Formalizado"},
+    {"id": "PROC-003", "tipo": "Flagrante", "situacao": "Formalizado"},
+    {"id": "PROC-004", "tipo": "Flagrante", "situacao": "Formalizado"},
+    {"id": "PROC-005", "tipo": "Relatório", "situacao": "Pendente"},
+    {"id": "PROC-006", "tipo": "Exame", "situacao": "Pendente"},
+]
+# começa a lista laudos: os dicionários (um registro com campos em cada um) vêm nas linhas abaixo, até o ]
+laudos = [
+    {"id": "LAU-CRIM-07/2026", "setor": "CRIM", "situacao": "concluído"},
+    {"id": "LAU-CRIM-08/2026", "setor": "CRIM", "situacao": "em andamento"},
+    {"id": "LAU-ML-03/2026",   "setor": "ML",   "situacao": "concluído"},
+    {"id": "LAU-PAP-02/2026",  "setor": "PAP",  "situacao": "concluído"},
+]
+```
+
+</details>
+
 ```python
 situacoes = {}
 for procedimento in procedimentos:
@@ -1578,6 +2606,35 @@ Pendente: PROC-006 Exame
 | segundo `for` com `if` | lista só os pendentes (filtro) |
 
 💡 **Conceito:** a mesma lista de registros responde a perguntas diferentes: "quantos em cada situação?" e "quais estão pendentes?".
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria o dicionário vazio situacoes
+situacoes = {}
+# repete para cada item de procedimentos; a cada volta, o item atual se chama procedimento
+for procedimento in procedimentos:
+    # lê o campo "situacao" do registro procedimento e guarda em situacao
+    situacao = procedimento["situacao"]
+    # testa: situacao in situacoes? Se for True, executa o bloco recuado abaixo
+    if situacao in situacoes:
+        # contador: soma 1 a situacoes[situacao]
+        situacoes[situacao] += 1
+    # senão: nenhum teste anterior foi verdadeiro
+    else:
+        # primeira ocorrência: cria a chave com o valor 1
+        situacoes[situacao] = 1
+# mostra o valor de situacoes
+print(situacoes)
+# repete para cada item de procedimentos; a cada volta, o item atual se chama procedimento
+for procedimento in procedimentos:
+    # testa: procedimento["situacao"] == "Pendente"? Se for True, executa o bloco recuado abaixo
+    if procedimento["situacao"] == "Pendente":
+        # mostra na tela o texto entre aspas; o campo "id" de procedimento e o campo "tipo" de procedimento
+        print("Pendente:", procedimento["id"], procedimento["tipo"])
+```
 
 </details>
 
@@ -1652,6 +2709,64 @@ SETOR: dados_digitais
 
 </details>
 
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria o dicionário vazio contagem
+contagem = {}
+# repete para cada item de documentos; a cada volta, o item atual se chama documento
+for documento in documentos:
+    # conta mais um em contagem[documento]: get devolve o valor atual (ou 0) e soma 1
+    contagem[documento] = contagem.get(documento, 0) + 1
+
+# total_unidades começa em 0, antes do laço: será um acumulador (soma valores)
+total_unidades = 0
+# percorre só os valores de apreensoes; cada um vai para quantidade
+for quantidade in apreensoes.values():
+    # acumulador: soma quantidade a total_unidades
+    total_unidades += quantidade
+
+# os acumuladores total_mensagens, total_imagens, total_videos começam em 0, antes do laço
+total_mensagens, total_imagens, total_videos = 0, 0, 0
+# repete para cada item de dados_digitais; a cada volta, o item atual se chama d
+for d in dados_digitais:
+    # acumulador: soma d["mensagens"] a total_mensagens
+    total_mensagens += d["mensagens"]
+    # acumulador: soma d["imagens"] a total_imagens
+    total_imagens += d["imagens"]
+    # acumulador: soma d["videos"] a total_videos
+    total_videos += d["videos"]
+
+# laudos_concluidos começa em 0, antes do laço: será um contador (soma 1 a cada caso)
+laudos_concluidos = 0
+# repete para cada item de laudos; a cada volta, o item atual se chama l
+for l in laudos:
+    # testa: l["situacao"] == "concluído"? Se for True, executa o bloco recuado abaixo
+    if l["situacao"] == "concluído":
+        # contador: soma 1 a laudos_concluidos
+        laudos_concluidos += 1
+
+# começa o dicionário resumo: um par chave: valor por linha, até o }
+resumo = {
+    "delegacia": {"procedimentos": len(procedimentos), "flagrantes": len(flagrantes)},
+    "investigacao": {"depoimentos": contagem["Depoimento"], "relatorios": contagem["Relatório"]},
+    "inteligencia": {"registros_temporais": len(registros)},
+    "operacoes": {"unidades_apreendidas": total_unidades},
+    "policia_tecnico_cientifica": {"materiais_examinados": len(materiais), "laudos_concluidos": laudos_concluidos},
+    "dados_digitais": {"mensagens": total_mensagens, "imagens": total_imagens, "videos": total_videos},
+}
+# percorre os pares (chave, valor) de resumo; cada par é desempacotado em setor, informacoes
+for setor, informacoes in resumo.items():
+    # mostra na tela o texto entre aspas e o valor de setor
+    print("SETOR:", setor)
+    # percorre os pares (chave, valor) de informacoes; cada par é desempacotado em categoria, quantidade
+    for categoria, quantidade in informacoes.items():
+        # mostra na tela o texto entre aspas e o valor de categoria, quantidade
+        print("  ", categoria, quantidade)
+```
+
+</details>
+
 ```python
 percentual_laudos = round(laudos_concluidos / len(laudos) * 100, 1)
 pendencias = 0
@@ -1695,6 +2810,40 @@ Situação: investigação em andamento. Conclusões cabem às autoridades compe
 | última linha | deixa explícito que a conclusão é das autoridades competentes |
 
 💡 **Conceito:** o relatório transforma **dados** em **informação** para a gestão. Decidir continua sendo humano.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# calcula e arredonda; o resultado vai para percentual_laudos
+percentual_laudos = round(laudos_concluidos / len(laudos) * 100, 1)
+# pendencias começa em 0, antes do laço: será um acumulador (soma valores)
+pendencias = 0
+# repete para cada item de flagrantes; a cada volta, o item atual se chama f
+for f in flagrantes:
+    # acumulador: soma f["documentos_pendentes"] a pendencias
+    pendencias += f["documentos_pendentes"]
+
+# mostra um texto fixo
+print("RELATÓRIO DE SITUAÇÃO · IP-0062/2026-DFRM (fictício)")
+# mostra uma linha separadora (o texto repetido várias vezes)
+print("-" * 52)
+# mostra na tela o texto entre aspas; o valor de contagem e quantos itens documentos tem
+print("Documentos:", len(documentos), contagem)
+# mostra na tela o texto entre aspas; o valor de laudos_concluidos; quantos itens laudos tem e um texto formatado
+print("Laudos concluídos:", laudos_concluidos, "de", len(laudos), f"({percentual_laudos} %)")
+# mostra na tela o texto entre aspas e o valor de total_unidades
+print("Unidades apreendidas (soma de categorias):", total_unidades)
+# mostra na tela o texto entre aspas e o valor de pendencias
+print("Pendências documentais em flagrantes:", pendencias)
+# mostra na tela o texto entre aspas e o valor de situacoes
+print("Procedimentos por situação:", situacoes)
+# mostra uma linha separadora (o texto repetido várias vezes)
+print("-" * 52)
+# mostra um texto fixo
+print("Situação: investigação em andamento. Conclusões cabem às autoridades competentes.")
+```
 
 </details>
 

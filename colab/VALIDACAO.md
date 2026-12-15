@@ -18,6 +18,9 @@ Este documento separa o que **foi testado** do que **não foi**. Vale para os 11
 | Coerência dos dados | mesmos identificadores em todos os capítulos; no capítulo 10, os indicadores são **calculados** dos registros (7 documentos, 60 unidades, 3 pendências, 1110 mensagens, 3 de 4 laudos) | ✅ |
 | Página do GitHub × notebooks | os blocos "Resultado" de [README.md](README.md) são produzidos executando as mesmas células dos notebooks (`gerar_paginas.py`) | ✅ idênticos |
 | Blocos "📘 Aprenda sobre" | 40 blocos, um por código exibido; os mesmos textos na página e nos notebooks; tabelas conferidas (2 colunas) | ✅ |
+| Blocos "💬 Código comentado" | 40 blocos, gerados por `comentar.py` a partir do próprio código; a árvore sintática (`ast`) de cada versão comentada é **idêntica** à do código original (40/40), ou seja, só mudam os comentários; nenhuma linha de instrução ficou sem comentário | ✅ |
+| "🔁 Relembre da aula" e "🏢 Na sua realidade" | 11 blocos (um por capítulo), na página e nos notebooks; pontos conferidos com o conteúdo dos módulos correspondentes | ✅ |
+| "🧭 Como usar esta trilha" e "🧭 O que é o quê" | na página e no capítulo 00; texto sem menção a tempo ou a instrutor | ✅ |
 | Links e âncoras | verificador de links do repositório, incluindo os links dos módulos para os capítulos | ✅ |
 | Mermaid | renderização em navegador sem interface | ✅ 0 erros |
 | SVGs (3) | XML válido, `<title>`/`<desc>`, fundo próprio; conferidos visualmente | ✅ |
@@ -26,9 +29,10 @@ Este documento separa o que **foi testado** do que **não foi**. Vale para os 11
 
 ## O que NÃO foi testado
 
-- **Execução no Google Colab real**: não houve acesso a uma conta Colab. Formulários (`#@param`), `display-mode: "form"`, sumário lateral, `<details>` das pistas e dos blocos "Aprenda sobre" e o aspecto no tema escuro do Colab **não foram vistos no Colab**. A infraestrutura usa só `matplotlib` e `IPython`, que o Colab já traz.
+- **Execução no Google Colab real**: não houve acesso a uma conta Colab. Formulários (`#@param`), `display-mode: "form"`, sumário lateral, `<details>` das pistas e dos blocos "Aprenda sobre" e "Código comentado" e o aspecto no tema escuro do Colab **não foram vistos no Colab**. A infraestrutura usa só `matplotlib` e `IPython`, que o Colab já traz.
 - **Salvar uma cópia no Drive** não foi testado.
 - Acessibilidade dos gráficos com leitores de tela não foi avaliada.
+- Os comentários linha a linha são gerados por regras: foram lidos, mas a clareza para iniciantes não foi testada com participantes.
 
 ## Como repetir
 

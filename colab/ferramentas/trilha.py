@@ -3,6 +3,7 @@
 import textwrap
 from nb import NB, REPO, COLAB
 from aprenda import A as APRENDA
+from guia import COMO_USAR, O_QUE_E, bloco_relembre
 
 GH = REPO + "/blob/main/"
 CAPS = [
@@ -60,6 +61,10 @@ def cap(i, historia, problema):
         md += f"\n**📖 Até aqui:** {ATE_AQUI[i]}\n"
     md += f"\n## 🎬 Capítulo {i:02d} · {titulo}\n\n`👥 {grupo}` · `🐍 {conceito}`\n\n{n.meta['historia']}\n\n**❓ Problema:** {problema}"
     n.md(md)
+    n.md(bloco_relembre(i))
+    if i == 0:
+        n.md("## 🧭 Como usar esta trilha\n\n" + COMO_USAR)
+        n.md("## 🧭 O que é o quê\n\nCada elemento dos capítulos tem um papel. Volte a esta tabela sempre que encontrar um símbolo novo.\n\n" + O_QUE_E)
     return n
 
 def fim(n, fatos, hipoteses, lacunas, ponte):
