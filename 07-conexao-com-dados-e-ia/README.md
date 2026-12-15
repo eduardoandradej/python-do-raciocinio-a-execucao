@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · [← 06 Aplicações práticas](../06-aplicacoes-praticas/README.md) · **07 Dados e IA** · [08 Próximos passos →](../08-proximos-passos/README.md)
 
-`⏱️ 10 min` · `🟨🟨🟨🟨🟨🟨🟨🟨 módulo 07 de 08`
+`🟨🟨🟨🟨🟨🟨🟨🟨 módulo 07 de 08`
 
 </div>
 

@@ -4,7 +4,7 @@
 
 ### Uma introdução ao pensamento computacional aplicada à Segurança Pública, Dados e Inteligência Artificial
 
-`⏱️ Parte 1 · 90 min`  `🔁 Parte 2 · repetição e estruturas de dados` · `🐍 Python 3` · `🐧 Ubuntu no WSL 2` · `📦 sem dependências externas` · `🔒 dados 100% fictícios`
+`🟦 Parte 1 · do raciocínio ao primeiro programa` · `🟩 Parte 2 · repetição e estruturas de dados` · `🐍 Python 3` · `🐧 Ubuntu no WSL 2` · `📦 sem dependências externas` · `🔒 dados 100% fictícios`
 
 </div>
 
@@ -20,8 +20,8 @@ Material **complementar, independente e não oficial** para participantes do MBA
 
 <table>
 <tr>
-<th width="50%">🟦 PARTE 1 · Do raciocínio ao primeiro programa<br/><sub>⏱️ aula mediada de 90 min · módulos 00–08</sub></th>
-<th width="50%">🟩 PARTE 2 · Repetição e estruturas de dados<br/><sub>⏱️ 2 encontros de 90 min · módulos 09–13</sub></th>
+<th width="50%">🟦 PARTE 1 · Do raciocínio ao primeiro programa<br/><sub>módulos 00–08</sub></th>
+<th width="50%">🟩 PARTE 2 · Repetição e estruturas de dados<br/><sub>módulos 09–13</sub></th>
 </tr>
 <tr>
 <td valign="top">
@@ -79,7 +79,7 @@ Em cada código, seguimos o mesmo ciclo: **ninguém executa antes de prever.**
 
 # Parte 1 · Do raciocínio ao primeiro programa
 
-`🟦 PARTE 1` · `⏱️ 90 min` · `módulos 00–08`
+`🟦 PARTE 1` · `módulos 00–08`
 
 ## 🗺️ O mapa da Parte 1
 
@@ -95,17 +95,17 @@ flowchart LR
     M7 -.-> M8["08<br/>Próximos<br/>passos"]
 ```
 
-| ⏱️ Tempo | Módulo | Pergunta que ele responde |
-|---|---|---|
-| 00–03 | [**00 · Boas-vindas**](00-boas-vindas/README.md) | Eu já penso computacionalmente? |
-| 03–12 | [**01 · Universo computacional**](01-universo-computacional/README.md) | Onde vivem sistemas, servidores e a nuvem? |
-| 12–20 | [**02 · Ambiente de execução**](02-ambiente-de-execucao/README.md) | Como um programa é executado? |
-| 20–35 | [**03 · Variáveis e tipos**](03-variaveis-e-tipos/README.md) | Como o computador representa informações? |
-| 35–45 | [**04 · Operadores**](04-operadores/README.md) | Como calcular e comparar? |
-| 45–65 | [**05 · Lógica e condicionais**](05-logica-e-condicionais/README.md) ⭐ | Como descrever uma decisão? |
-| 65–80 | [**06 · Aplicações práticas**](06-aplicacoes-praticas/README.md) | Como isso aparece no meu trabalho? |
-| 80–90 | [**07 · Dados e IA**](07-conexao-com-dados-e-ia/README.md) | Onde isso me leva no MBA? |
-| depois | [**08 · Próximos passos**](08-proximos-passos/README.md) | O que estudar em seguida? |
+| Módulo | Pergunta que ele responde |
+|---|---|
+| [**00 · Boas-vindas**](00-boas-vindas/README.md) | Eu já penso computacionalmente? |
+| [**01 · Universo computacional**](01-universo-computacional/README.md) | Onde vivem sistemas, servidores e a nuvem? |
+| [**02 · Ambiente de execução**](02-ambiente-de-execucao/README.md) | Como um programa é executado? |
+| [**03 · Variáveis e tipos**](03-variaveis-e-tipos/README.md) | Como o computador representa informações? |
+| [**04 · Operadores**](04-operadores/README.md) | Como calcular e comparar? |
+| [**05 · Lógica e condicionais**](05-logica-e-condicionais/README.md) ⭐ | Como descrever uma decisão? |
+| [**06 · Aplicações práticas**](06-aplicacoes-praticas/README.md) | Como isso aparece no meu trabalho? |
+| [**07 · Dados e IA**](07-conexao-com-dados-e-ia/README.md) | Onde isso me leva no MBA? |
+| [**08 · Próximos passos**](08-proximos-passos/README.md) | O que estudar em seguida? |
 
 ---
 
@@ -230,7 +230,7 @@ Listas → dicionários → repetição → funções → arquivos → CSV/JSON 
 
 # Parte 2 · Repetição e estruturas de dados
 
-`🟩 PARTE 2` · `⏱️ 2 × 90 min` · `módulos 09–13`
+`🟩 PARTE 2` · `módulos 09–13`
 
 Na Parte 1, o programa andava em linha reta e fazia bifurcações (`if`). Na Parte 2 ele ganha **voltas** (repetição) e **memória para vários valores** (listas, tuplas e dicionários). No fim, você traduz o **português estruturado** para Python e aprende a **ler mensagens de erro**.
 
@@ -244,14 +244,14 @@ flowchart LR
     M13 -.-> EX["🏋️ Exercícios<br/>da Parte 2"]
 ```
 
-| ⏱️ Tempo | Módulo | Pergunta que ele responde |
-|---|---|---|
-| 45 min | [**09 · Repetição**](09-repeticao/README.md) ⭐ | Como repetir sem copiar código, e quando parar? |
-| 40 min | [**10 · Listas**](10-listas/README.md) | Como guardar e percorrer vários valores? |
-| 20 min | [**11 · Tuplas**](11-tuplas/README.md) | Como manter juntos valores que formam um registro? |
-| 35 min | [**12 · Dicionários**](12-dicionarios/README.md) | Como buscar pelo nome do campo, contar e somar por categoria? |
-| 30 min | [**13 · Do português ao Python**](13-do-portugues-ao-python/README.md) | Como traduzir o algoritmo e entender os erros? |
-| depois | [**🏋️ Exercícios da Parte 2**](exercicios/PARTE_2.md) | Consigo resolver sozinho? |
+| Módulo | Pergunta que ele responde |
+|---|---|
+| [**09 · Repetição**](09-repeticao/README.md) ⭐ | Como repetir sem copiar código, e quando parar? |
+| [**10 · Listas**](10-listas/README.md) | Como guardar e percorrer vários valores? |
+| [**11 · Tuplas**](11-tuplas/README.md) | Como manter juntos valores que formam um registro? |
+| [**12 · Dicionários**](12-dicionarios/README.md) | Como buscar pelo nome do campo, contar e somar por categoria? |
+| [**13 · Do português ao Python**](13-do-portugues-ao-python/README.md) | Como traduzir o algoritmo e entender os erros? |
+| [**🏋️ Exercícios da Parte 2**](exercicios/PARTE_2.md) | Consigo resolver sozinho? |
 
 ## 09 · Repetição ⭐
 
@@ -333,7 +333,7 @@ Não há dependências externas. Depois de clonados, os scripts funcionam **sem 
 | Para quem | Material |
 |---|---|
 | 🎓 Participantes | [Exercícios da Parte 1](exercicios/README.md) · [Exercícios da Parte 2](exercicios/PARTE_2.md) · [Gabaritos](exercicios/gabaritos/README.md) · [Preparar o ambiente](ambiente/README.md) |
-| 🧑‍🏫 Instrutor | [Roteiro de 90 minutos](instrutor/ROTEIRO_90_MINUTOS.md) · [Roteiro da Parte 2](instrutor/ROTEIRO_PARTE_2.md) · [Guia de mediação](instrutor/GUIA_DE_MEDIACAO.md) · [Perguntas para a turma](instrutor/PERGUNTAS_PARA_A_TURMA.md) · [Comandos da aula](instrutor/COMANDOS_AULA.md) · [Checklist pré-aula](instrutor/CHECKLIST_PRE_AULA.md) |
+| 🧑‍🏫 Instrutor | [Roteiro da Parte 1](instrutor/ROTEIRO_90_MINUTOS.md) · [Roteiro da Parte 2](instrutor/ROTEIRO_PARTE_2.md) · [Guia de mediação](instrutor/GUIA_DE_MEDIACAO.md) · [Perguntas para a turma](instrutor/PERGUNTAS_PARA_A_TURMA.md) · [Comandos da aula](instrutor/COMANDOS_AULA.md) · [Checklist pré-aula](instrutor/CHECKLIST_PRE_AULA.md) |
 | 🔍 Manutenção | [Validação](VALIDACAO.md) · [CLAUDE.md](CLAUDE.md) · [AGENTS.md](AGENTS.md) · [Aviso](DISCLAIMER.md) |
 
 > ℹ️ A pasta `instrutor/` e os gabaritos ficam visíveis para quem tem acesso ao repositório. **Ela não é um controle de acesso.** Se quiser mantê-los reservados, guarde-os em um repositório privado separado.

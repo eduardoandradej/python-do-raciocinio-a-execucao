@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · [02 Ambiente de execução](../02-ambiente-de-execucao/README.md) · **Preparação do ambiente**
 
-> **Complementar, fora dos 90 minutos.** Faça antes da aula. Não instale nada durante o encontro.
+> **Complementar.** Faça antes da aula. Não instale nada durante o encontro.
 
 ![Windows, WSL 2, Ubuntu, terminal, Git e Python](../assets/diagramas/ambiente-da-aula.svg)
 

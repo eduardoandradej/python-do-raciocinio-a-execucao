@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · [← 00 Boas-vindas](../00-boas-vindas/README.md) · **01 Universo computacional** · [02 Ambiente de execução →](../02-ambiente-de-execucao/README.md)
 
-`⏱️ 9 min` · `🟨🟨⬜⬜⬜⬜⬜⬜ módulo 01 de 08`
+`🟨🟨⬜⬜⬜⬜⬜⬜ módulo 01 de 08`
 
 </div>
 

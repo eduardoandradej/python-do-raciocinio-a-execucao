@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · [← 03 Variáveis e tipos](../03-variaveis-e-tipos/README.md) · **04 Operadores** · [05 Lógica e condicionais →](../05-logica-e-condicionais/README.md)
 
-`⏱️ 10 min` · `🟨🟨🟨🟨🟨⬜⬜⬜ módulo 04 de 08`
+`🟨🟨🟨🟨🟨⬜⬜⬜ módulo 04 de 08`
 
 </div>
 

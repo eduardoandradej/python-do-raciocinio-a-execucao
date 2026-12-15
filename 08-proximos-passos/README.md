@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · [← 07 Dados e IA](../07-conexao-com-dados-e-ia/README.md) · **08 Próximos passos** · [Parte 2: 09 Repetição →](../09-repeticao/README.md)
 
-`📚 após a aula — fora dos 90 minutos`
+`📚 para continuar estudando`
 
 </div>
 

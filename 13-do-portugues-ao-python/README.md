@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · [← 12 Dicionários](../12-dicionarios/README.md) · **13 Do português ao Python** · [🏋️ Exercícios da Parte 2 →](../exercicios/PARTE_2.md)
 
-`⏱️ 30 min` · `🟩🟩🟩🟩🟩 Parte 2 · módulo 13 de 13`
+`🟩🟩🟩🟩🟩 Parte 2 · módulo 13 de 13`
 
 </div>
 

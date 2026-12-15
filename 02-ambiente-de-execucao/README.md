@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · [← 01 Universo computacional](../01-universo-computacional/README.md) · **02 Ambiente de execução** · [03 Variáveis e tipos →](../03-variaveis-e-tipos/README.md)
 
-`⏱️ 8 min` · `🟨🟨🟨⬜⬜⬜⬜⬜ módulo 02 de 08`
+`🟨🟨🟨⬜⬜⬜⬜⬜ módulo 02 de 08`
 
 </div>
 
@@ -180,7 +180,7 @@ git status
 > 💡 Esse é o ciclo que vamos repetir na aula inteira: **executar → alterar → executar → comparar**.
 
 <details>
-<summary>🛠️ <b>Complementar (fora dos 90 min):</b> instalar WSL 2, Ubuntu, Git e Python</summary>
+<summary>🛠️ <b>Complementar:</b> instalar WSL 2, Ubuntu, Git e Python</summary>
 
 O passo a passo completo está em [ambiente/README.md](../ambiente/README.md). Em resumo, no **PowerShell do Windows**:
 

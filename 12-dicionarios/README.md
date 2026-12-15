@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · [← 11 Tuplas](../11-tuplas/README.md) · **12 Dicionários** · [13 Do português ao Python →](../13-do-portugues-ao-python/README.md)
 
-`⏱️ 35 min` · `🟩🟩🟩🟩⬜ Parte 2 · módulo 12 de 13`
+`🟩🟩🟩🟩⬜ Parte 2 · módulo 12 de 13`
 
 </div>
 

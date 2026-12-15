@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · [← 02 Ambiente](../02-ambiente-de-execucao/README.md) · **03 Variáveis e tipos** · [04 Operadores →](../04-operadores/README.md)
 
-`⏱️ 15 min` · `🟨🟨🟨🟨⬜⬜⬜⬜ módulo 03 de 08`
+`🟨🟨🟨🟨⬜⬜⬜⬜ módulo 03 de 08`
 
 </div>
 

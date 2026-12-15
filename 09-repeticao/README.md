@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · [← 08 Próximos passos](../08-proximos-passos/README.md) · **09 Repetição** · [10 Listas →](../10-listas/README.md)
 
-`⏱️ 45 min` · `🟩⬜⬜⬜⬜ Parte 2 · módulo 09 de 13` · ⭐ **núcleo da Parte 2**
+`🟩⬜⬜⬜⬜ Parte 2 · módulo 09 de 13` · ⭐ **núcleo da Parte 2**
 
 </div>
 

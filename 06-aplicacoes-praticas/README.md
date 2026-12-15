@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · [← 05 Lógica e condicionais](../05-logica-e-condicionais/README.md) · **06 Aplicações práticas** · [07 Dados e IA →](../07-conexao-com-dados-e-ia/README.md)
 
-`⏱️ 15 min` · `🟨🟨🟨🟨🟨🟨🟨⬜ módulo 06 de 08`
+`🟨🟨🟨🟨🟨🟨🟨⬜ módulo 06 de 08`
 
 </div>
 

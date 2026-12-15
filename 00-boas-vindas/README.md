@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · **00 Boas-vindas** · [01 Universo computacional →](../01-universo-computacional/README.md)
 
-`⏱️ 3 min` · `🟨⬜⬜⬜⬜⬜⬜⬜ módulo 00 de 08`
+`🟨⬜⬜⬜⬜⬜⬜⬜ módulo 00 de 08`
 
 </div>
 

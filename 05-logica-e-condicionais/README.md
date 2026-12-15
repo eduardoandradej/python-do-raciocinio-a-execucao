@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · [← 04 Operadores](../04-operadores/README.md) · **05 Lógica e condicionais** · [06 Aplicações práticas →](../06-aplicacoes-praticas/README.md)
 
-`⏱️ 20 min` · `🟨🟨🟨🟨🟨🟨⬜⬜ módulo 05 de 08` · ⭐ **núcleo da aula**
+`🟨🟨🟨🟨🟨🟨⬜⬜ módulo 05 de 08` · ⭐ **núcleo da aula**
 
 </div>
 
