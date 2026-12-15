@@ -24,7 +24,6 @@ Registro do que foi **efetivamente testado** e do que **depende de conferência*
 | Imagens no GitHub real | páginas raiz, 03 e 05 abertas nos temas claro e escuro | todas as imagens carregaram (0 quebradas) |
 | Dados sensíveis | busca por senhas, tokens, chaves, CPF, telefone, e-mail; IPs | nenhum; os IPs são `10.20.x.x`, fictícios e identificados como tal |
 | Codificação | todos os arquivos versionados | UTF-8, finais de linha LF |
-| Tempo | soma dos módulos 00–07: 3 + 9 + 8 + 15 + 10 + 20 + 15 + 10 | 90 min (estimativa) |
 
 
 ### Parte 2 (módulos 09–13)
@@ -48,8 +47,6 @@ Registro do que foi **efetivamente testado** e do que **depende de conferência*
 - **Windows + WSL 2 real.** Os scripts usam apenas a biblioteca padrão e comandos comuns do Ubuntu (`bash`, `git`, `python3`, `nano`). Não foram executados numa máquina Windows com WSL.
 - **Mensagens do Git em português.** Os resultados esperados mostram as mensagens em inglês; com o Ubuntu configurado em português, o texto muda.
 - **Formato dos tracebacks.** O desenho dos `^`/`~` e o caminho do arquivo variam com a versão do Python e a pasta do clone; por isso o módulo 13 mostra a saída completa como **exemplo** e só compara a **última linha**. Python 3.10 não estava disponível no ambiente de validação.
-- **Duração da Parte 2** (dois encontros de 90 minutos ou rota reduzida): estimativa, ainda não cronometrada.
-- **Duração real de 90 minutos.** É uma estimativa; recomenda-se um ensaio cronometrado (veja a [rota reduzida](instrutor/ROTEIRO_90_MINUTOS.md#-rota-reduzida-atraso-de-15-minutos-ou-mais)).
 - **Projeção em sala.** O tamanho das ilustrações foi pensado para projeção (largura de 960 a 1200 px), mas convém testar no projetor ou no compartilhamento de tela que será usado.
 
 ## Como repetir

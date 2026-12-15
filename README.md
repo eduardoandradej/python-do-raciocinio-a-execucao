@@ -38,7 +38,7 @@ Material **complementar, independente e não oficial** para participantes do MBA
 | [**07 · Dados e IA**](07-conexao-com-dados-e-ia/README.md) | dados → informação → apoio à decisão; regra × IA |
 | [**08 · Próximos passos**](08-proximos-passos/README.md) | trilha de estudos |
 
-**▶ [Começar a Parte 1](00-boas-vindas/README.md)** · [🗺️ Mapa](#parte-1--do-raciocínio-ao-primeiro-programa) · [🏋️ Exercícios](exercicios/README.md) · [🧑‍🏫 Roteiro](instrutor/ROTEIRO_90_MINUTOS.md)
+**▶ [Começar a Parte 1](00-boas-vindas/README.md)** · [🗺️ Mapa](#parte-1--do-raciocínio-ao-primeiro-programa) · [🏋️ Exercícios](exercicios/README.md)
 
 </td>
 <td valign="top">
@@ -51,7 +51,7 @@ Material **complementar, independente e não oficial** para participantes do MBA
 | [**12 · Dicionários**](12-dicionarios/README.md) | chave e valor, `in`, `get`, percorrer, contar, somar por categoria |
 | [**13 · Do português ao Python**](13-do-portugues-ao-python/README.md) | tradução lado a lado, `input()` é texto, maiúsculas, mensagens de erro |
 
-**▶ [Começar a Parte 2](09-repeticao/README.md)** · [🗺️ Mapa](#parte-2--repetição-e-estruturas-de-dados) · [🏋️ Exercícios](exercicios/PARTE_2.md) · [🧑‍🏫 Roteiro](instrutor/ROTEIRO_PARTE_2.md)
+**▶ [Começar a Parte 2](09-repeticao/README.md)** · [🗺️ Mapa](#parte-2--repetição-e-estruturas-de-dados) · [🏋️ Exercícios](exercicios/PARTE_2.md)
 
 </td>
 </tr>
@@ -333,10 +333,9 @@ Não há dependências externas. Depois de clonados, os scripts funcionam **sem 
 | Para quem | Material |
 |---|---|
 | 🎓 Participantes | [Exercícios da Parte 1](exercicios/README.md) · [Exercícios da Parte 2](exercicios/PARTE_2.md) · [Gabaritos](exercicios/gabaritos/README.md) · [Preparar o ambiente](ambiente/README.md) |
-| 🧑‍🏫 Instrutor | [Roteiro da Parte 1](instrutor/ROTEIRO_90_MINUTOS.md) · [Roteiro da Parte 2](instrutor/ROTEIRO_PARTE_2.md) · [Guia de mediação](instrutor/GUIA_DE_MEDIACAO.md) · [Perguntas para a turma](instrutor/PERGUNTAS_PARA_A_TURMA.md) · [Comandos da aula](instrutor/COMANDOS_AULA.md) · [Checklist pré-aula](instrutor/CHECKLIST_PRE_AULA.md) |
 | 🔍 Manutenção | [Validação](VALIDACAO.md) · [CLAUDE.md](CLAUDE.md) · [AGENTS.md](AGENTS.md) · [Aviso](DISCLAIMER.md) |
 
-> ℹ️ A pasta `instrutor/` e os gabaritos ficam visíveis para quem tem acesso ao repositório. **Ela não é um controle de acesso.** Se quiser mantê-los reservados, guarde-os em um repositório privado separado.
+> ℹ️ Os gabaritos ficam visíveis para quem tem acesso ao repositório. Tente resolver os exercícios antes de consultá-los.
 
 <div align="center">
 

@@ -1,6 +1,6 @@
 # ✅ Checklist pré-aula
 
-[🏠 Início](../README.md) · [Roteiro](ROTEIRO_90_MINUTOS.md) · [Roteiro Parte 2](ROTEIRO_PARTE_2.md) · [Guia](GUIA_DE_MEDIACAO.md) · [Perguntas](PERGUNTAS_PARA_A_TURMA.md) · [Comandos](COMANDOS_AULA.md) · **Checklist**
+[🏠 Início](../README.md) · [Roteiro](ROTEIRO_PARTE_1.md) · [Roteiro Parte 2](ROTEIRO_PARTE_2.md) · [Guia](GUIA_DE_MEDIACAO.md) · [Perguntas](PERGUNTAS_PARA_A_TURMA.md) · [Comandos](COMANDOS_AULA.md) · **Checklist**
 
 ## Um dia antes
 
@@ -9,9 +9,9 @@
 - [ ] Repositório clonado em `~/python-do-raciocinio-a-execucao`
 - [ ] Todos os exemplos executam: `bash ambiente/testar_exemplos.sh`
 - [ ] Páginas do GitHub abertas e conferidas: imagens, diagramas Mermaid e links
-- [ ] Ensaio cronometrado ao menos uma vez, incluindo a [rota reduzida](ROTEIRO_90_MINUTOS.md#-rota-reduzida-atraso-de-15-minutos-ou-mais)
+- [ ] Ensaio completo ao menos uma vez, incluindo a [rota reduzida](ROTEIRO_PARTE_1.md#-rota-reduzida-se-o-encontro-precisar-ser-encurtado)
 
-## 15 minutos antes
+## Pouco antes de começar
 
 - [ ] `git pull` para ter a versão mais recente (se houver internet)
 - [ ] `git status` mostra `working tree clean` (se não, `git restore .`)

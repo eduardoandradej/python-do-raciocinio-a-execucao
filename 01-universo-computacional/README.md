@@ -50,7 +50,7 @@ Ao abrir um sistema no trabalho, você vê uma tela. Por trás dela há camadas,
 - **Android e iOS** foram desenhados para toque, bateria e sensores. O Android usa o kernel Linux.
 - **Windows Server** e distribuições **Linux para servidores** (Ubuntu Server, Debian, Red Hat...) priorizam estabilidade e serviços em rede.
 
-> ⚠️ **Servidor é um papel, não um tipo de caixa.** Um servidor pode ser físico ou virtual, e o Linux não existe só em servidores: nesta aula ele roda dentro do notebook do instrutor.
+> ⚠️ **Servidor é um papel, não um tipo de caixa.** Um servidor pode ser físico ou virtual, e o Linux não existe só em servidores: nesta aula ele roda dentro do notebook usado na demonstração.
 
 <details>
 <summary>📌 <b>Resumo em uma tela</b></summary>
@@ -165,7 +165,7 @@ Ele pode rodar num notebook, numa VM, num servidor, num contêiner ou na nuvem. 
 
 ### ➡️ E agora?
 
-Já sabemos **onde** o Python mora. Agora vamos conhecer **o nosso** ambiente: o computador do instrutor, com Windows, WSL 2, Ubuntu, Git e Python, e executar o primeiro programa.
+Já sabemos **onde** o Python mora. Agora vamos conhecer **o nosso** ambiente: o computador usado na aula, com Windows, WSL 2, Ubuntu, Git e Python, e executar o primeiro programa.
 
 <div align="center">
 

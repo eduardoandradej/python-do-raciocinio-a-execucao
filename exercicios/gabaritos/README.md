@@ -37,7 +37,7 @@
 
 ## Perguntas orais
 
-Respostas de referência para as [perguntas para a turma](../../instrutor/PERGUNTAS_PARA_A_TURMA.md):
+Respostas de referência para as perguntas feitas ao longo dos módulos:
 
 1. Exemplos: conferir campos, documentos, prazos e materiais.
 2. Em um servidor (físico, virtual ou em contêiner, eventualmente na nuvem); o navegador é o cliente.

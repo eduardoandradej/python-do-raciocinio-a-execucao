@@ -87,7 +87,7 @@ Não é necessário para acompanhar a aula. Se quiser manter uma cópia própria
 3. Na pasta local: `git remote set-url origin URL_DO_SEU_REPOSITORIO`, onde `URL_DO_SEU_REPOSITORIO` é o endereço do repositório que você criou.
 4. `git push -u origin main`, sem `--force`.
 
-Lembre-se: `instrutor/` e `exercicios/gabaritos/` ficam visíveis para quem tiver acesso ao repositório.
+Lembre-se: `exercicios/gabaritos/` fica visível para quem tiver acesso ao repositório.
 
 ---
 

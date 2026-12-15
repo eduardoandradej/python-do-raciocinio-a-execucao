@@ -1,29 +1,29 @@
 # 🧑‍🏫 Roteiro de mediação: Parte 2 (repetição e estruturas de dados)
 
-[🏠 Início](../README.md) · [Roteiro da Parte 1](ROTEIRO_90_MINUTOS.md) · **Roteiro da Parte 2** · [Guia](GUIA_DE_MEDIACAO.md) · [Perguntas](PERGUNTAS_PARA_A_TURMA.md) · [Comandos](COMANDOS_AULA.md) · [Checklist](CHECKLIST_PRE_AULA.md)
+[🏠 Início](../README.md) · [Roteiro da Parte 1](ROTEIRO_PARTE_1.md) · **Roteiro da Parte 2** · [Guia](GUIA_DE_MEDIACAO.md) · [Perguntas](PERGUNTAS_PARA_A_TURMA.md) · [Comandos](COMANDOS_AULA.md) · [Checklist](CHECKLIST_PRE_AULA.md)
 
-> A Parte 2 cabe em **dois encontros de 90 minutos** (A e B), ou num encontro único usando a [rota reduzida](#-rota-reduzida-um-encontro-de-90-min).
+> A Parte 2 pode ser dividida em **dois encontros** (A e B) ou feita num encontro único usando a [rota reduzida](#-rota-reduzida-um-encontro-único).
 > Mesmas regras da Parte 1: **duas janelas** (GitHub projetado e terminal na raiz), ciclo **Prever → Executar → Observar → Explicar → Modificar**, e cada alteração ao vivo é desfeita com `git restore <arquivo>`.
 > **Novidade da Parte 2:** o **teste de mesa**. Peça que a turma tenha papel e caneta e trabalhe em duplas: uma pessoa lê o código, a outra anota as variáveis.
 
-## ⏱️ Visão geral
+## 🧭 Visão geral
 
-| Encontro | Intervalo | Atividade | Página | Essencial? |
-|---|---|---|---|---|
-| A | 00–05 | Retomada: sequência e decisão | [05](../05-logica-e-condicionais/README.md) (fluxograma) | ✅ |
-| A | 05–50 | Repetição: `while`, contador, acumulador, sentinela, `for` | [09](../09-repeticao/README.md) | ✅ núcleo |
-| A | 50–88 | Listas: índice, `append`, percorrer, média/contagem/maior, lista de listas | [10](../10-listas/README.md) | ✅ (lista de listas pode encurtar) |
-| A | 88–90 | Fechamento e exercícios P2-01 a P2-13 | [exercícios](../exercicios/PARTE_2.md) | ➖ |
-| B | 00–20 | Tuplas: imutável, desempacotar, lista de tuplas | [11](../11-tuplas/README.md) | ✅ |
-| B | 20–55 | Dicionários: chave/valor, `in`, `get`, percorrer, contar, somar por categoria | [12](../12-dicionarios/README.md) | ✅ |
-| B | 55–85 | Do português estruturado ao Python; laboratório de erros | [13](../13-do-portugues-ao-python/README.md) | ✅ |
-| B | 85–90 | Fechamento e exercícios P2-14 a P2-20 | [exercícios](../exercicios/PARTE_2.md) | ➖ |
+| Encontro | Atividade | Página | Essencial? |
+|---|---|---|---|
+| A | Retomada: sequência e decisão | [05](../05-logica-e-condicionais/README.md) (fluxograma) | ✅ |
+| A | Repetição: `while`, contador, acumulador, sentinela, `for` | [09](../09-repeticao/README.md) | ✅ núcleo |
+| A | Listas: índice, `append`, percorrer, média/contagem/maior, lista de listas | [10](../10-listas/README.md) | ✅ (lista de listas pode encurtar) |
+| A | Fechamento e exercícios P2-01 a P2-13 | [exercícios](../exercicios/PARTE_2.md) | ➖ |
+| B | Tuplas: imutável, desempacotar, lista de tuplas | [11](../11-tuplas/README.md) | ✅ |
+| B | Dicionários: chave/valor, `in`, `get`, percorrer, contar, somar por categoria | [12](../12-dicionarios/README.md) | ✅ |
+| B | Do português estruturado ao Python; laboratório de erros | [13](../13-do-portugues-ao-python/README.md) | ✅ |
+| B | Fechamento e exercícios P2-14 a P2-20 | [exercícios](../exercicios/PARTE_2.md) | ➖ |
 
 ---
 
 ## Encontro A
 
-### 05–50 · Repetição
+### Repetição
 
 | | |
 |---|---|
@@ -41,7 +41,7 @@
 
 ⏩ **Se atrasar:** pule `03_contagem_regressiva.py` e `10_nenhuma_vez.py` (cite-os oralmente) e mostre a tabuada só pela página.
 
-### 50–88 · Listas
+### Listas
 
 | | |
 |---|---|
@@ -60,7 +60,7 @@
 
 ## Encontro B
 
-### 00–20 · Tuplas
+### Tuplas
 
 | | |
 |---|---|
@@ -71,7 +71,7 @@
 | **Alteração ao vivo** | Incluir `("Participante E", 9.8)` em `03_lista_de_tuplas.py` e prever o novo resultado |
 | **Transição** | "Para saber que a posição 1 é a data, é preciso decorar. E se cada valor tivesse um nome?" |
 
-### 20–55 · Dicionários
+### Dicionários
 
 | | |
 |---|---|
@@ -85,7 +85,7 @@
 
 💬 *"Este 'agrupar e somar' é o que planilhas e ferramentas de dados fazem com um clique. Hoje vimos o que acontece por dentro."*
 
-### 55–85 · Do português estruturado ao Python
+### Do português estruturado ao Python
 
 | | |
 |---|---|
@@ -101,15 +101,15 @@
 
 ---
 
-## ⏩ Rota reduzida (um encontro de 90 min)
+## ⏩ Rota reduzida (um encontro único)
 
-| Intervalo | Página | Mostrar | Pular |
-|---|---|---|---|
-| 00–35 | [09](../09-repeticao/README.md) | `02_enquanto`, `04_acumulador` com teste de mesa, `05_repetir_ate_zero`, `07_para_intervalo` | regressiva, tabuada, nenhuma vez |
-| 35–55 | [10](../10-listas/README.md) | `01_criar_e_indice`, `04_media_contar_maior` | `append` em laço, lista de listas |
-| 55–60 | [11](../11-tuplas/README.md) | `03_lista_de_tuplas` | imutabilidade (só oral) |
-| 60–75 | [12](../12-dicionarios/README.md) | `01_chave_e_valor`, `03_contar` | somar por categoria |
-| 75–90 | [13](../13-do-portugues-ao-python/README.md) | tabela de tradução, `erros/01` e `erros/07` | maiúsculas, Colab |
+| Página | Mostrar | Pular |
+|---|---|---|
+| [09](../09-repeticao/README.md) | `02_enquanto`, `04_acumulador` com teste de mesa, `05_repetir_ate_zero`, `07_para_intervalo` | regressiva, tabuada, nenhuma vez |
+| [10](../10-listas/README.md) | `01_criar_e_indice`, `04_media_contar_maior` | `append` em laço, lista de listas |
+| [11](../11-tuplas/README.md) | `03_lista_de_tuplas` | imutabilidade (só oral) |
+| [12](../12-dicionarios/README.md) | `01_chave_e_valor`, `03_contar` | somar por categoria |
+| [13](../13-do-portugues-ao-python/README.md) | tabela de tradução, `erros/01` e `erros/07` | maiúsculas, Colab |
 
 ## 🚨 Imprevistos típicos da Parte 2
 

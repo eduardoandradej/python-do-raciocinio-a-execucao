@@ -1,6 +1,6 @@
 # ⌨️ Comandos da aula
 
-[🏠 Início](../README.md) · [Roteiro](ROTEIRO_90_MINUTOS.md) · [Roteiro Parte 2](ROTEIRO_PARTE_2.md) · [Guia](GUIA_DE_MEDIACAO.md) · [Perguntas](PERGUNTAS_PARA_A_TURMA.md) · **Comandos** · [Checklist](CHECKLIST_PRE_AULA.md)
+[🏠 Início](../README.md) · [Roteiro](ROTEIRO_PARTE_1.md) · [Roteiro Parte 2](ROTEIRO_PARTE_2.md) · [Guia](GUIA_DE_MEDIACAO.md) · [Perguntas](PERGUNTAS_PARA_A_TURMA.md) · **Comandos** · [Checklist](CHECKLIST_PRE_AULA.md)
 
 > Todos os comandos partem da **raiz** do repositório (`~/python-do-raciocinio-a-execucao`). Confira com `pwd`.
 > 🟢 = percurso principal · ⚪ = complementar
@@ -15,7 +15,7 @@ bash ambiente/verificar_ambiente.sh
 bash ambiente/testar_exemplos.sh
 ```
 
-## 12–20 · Módulo 02 — ambiente 🟢
+## Módulo 02 — ambiente 🟢
 
 ```bash
 pwd
@@ -32,7 +32,7 @@ git status
 git restore 02-ambiente-de-execucao/primeiro_programa.py
 ```
 
-## 20–35 · Módulo 03 — variáveis e tipos
+## Módulo 03 — variáveis e tipos
 
 ```bash
 python3 03-variaveis-e-tipos/01_variaveis.py          # 🟢
@@ -40,7 +40,7 @@ python3 03-variaveis-e-tipos/02_tipos.py              # 🟢
 python3 03-variaveis-e-tipos/03_conversoes.py         # ⚪
 ```
 
-## 35–45 · Módulo 04 — operadores
+## Módulo 04 — operadores
 
 ```bash
 python3 04-operadores/01_aritmeticos.py               # ⚪
@@ -51,7 +51,7 @@ git diff
 git restore 04-operadores/02_comparacoes.py
 ```
 
-## 45–65 · Módulo 05 — lógica e condicionais 🟢
+## Módulo 05 — lógica e condicionais 🟢
 
 ```bash
 python3 05-logica-e-condicionais/01_saindo_de_casa.py
@@ -65,7 +65,7 @@ python3 05-logica-e-condicionais/03_condicionais.py
 git restore 05-logica-e-condicionais/03_condicionais.py
 ```
 
-## 65–80 · Módulo 06 — aplicações
+## Módulo 06 — aplicações
 
 ```bash
 python3 06-aplicacoes-praticas/inteligencia.py        # 🟢 A

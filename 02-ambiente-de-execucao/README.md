@@ -13,7 +13,7 @@
 
 ![GitHub como sala de aula e terminal como laboratório](../assets/ilustracoes/sala-de-aula-e-laboratorio.svg)
 
-## 🖥️ O computador do instrutor
+## 🖥️ O computador da aula
 
 ![Windows, WSL 2, Ubuntu, terminal, Git e Python](../assets/diagramas/ambiente-da-aula.svg)
 

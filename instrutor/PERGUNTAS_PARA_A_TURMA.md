@@ -1,6 +1,6 @@
 # 🗣️ Perguntas para a turma
 
-[🏠 Início](../README.md) · [Roteiro](ROTEIRO_90_MINUTOS.md) · [Roteiro Parte 2](ROTEIRO_PARTE_2.md) · [Guia](GUIA_DE_MEDIACAO.md) · **Perguntas** · [Comandos](COMANDOS_AULA.md) · [Checklist](CHECKLIST_PRE_AULA.md)
+[🏠 Início](../README.md) · [Roteiro](ROTEIRO_PARTE_1.md) · [Roteiro Parte 2](ROTEIRO_PARTE_2.md) · [Guia](GUIA_DE_MEDIACAO.md) · **Perguntas** · [Comandos](COMANDOS_AULA.md) · [Checklist](CHECKLIST_PRE_AULA.md)
 
 > Faça a pergunta, **espere** as respostas e só depois revele. As respostas de referência estão em [gabaritos](../exercicios/gabaritos/README.md#perguntas-orais).
 
