@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [← 00 Boas-vindas](../00-boas-vindas/README.md) · **01 Universo computacional** · [02 Ambiente de execução →](../02-ambiente-de-execucao/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 00 Boas-vindas](../00-boas-vindas/README.md) · **01 Universo computacional** · [02 Ambiente de execução →](../02-ambiente-de-execucao/README.md)
 
 `🟨🟨⬜⬜⬜⬜⬜⬜ módulo 01 de 08`
 
@@ -169,6 +169,6 @@ Já sabemos **onde** o Python mora. Agora vamos conhecer **o nosso** ambiente: o
 
 <div align="center">
 
-[← 00 Boas-vindas](../00-boas-vindas/README.md) · [🏠 Início](../README.md) · **[02 Ambiente de execução →](../02-ambiente-de-execucao/README.md)**
+[← 00 Boas-vindas](../00-boas-vindas/README.md) · [🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · **[02 Ambiente de execução →](../02-ambiente-de-execucao/README.md)**
 
 </div>

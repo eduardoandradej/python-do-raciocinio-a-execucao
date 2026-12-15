@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [← 06 Aplicações práticas](../06-aplicacoes-praticas/README.md) · **07 Dados e IA** · [08 Próximos passos →](../08-proximos-passos/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 06 Aplicações práticas](../06-aplicacoes-praticas/README.md) · **07 Dados e IA** · [08 Próximos passos →](../08-proximos-passos/README.md)
 
 `🟨🟨🟨🟨🟨🟨🟨🟨 módulo 07 de 08`
 
@@ -100,6 +100,6 @@ Tudo o que vem a seguir no MBA (planilhas, bancos de dados, APIs, pandas, modelo
 
 <div align="center">
 
-[← 06 Aplicações práticas](../06-aplicacoes-praticas/README.md) · [🏠 Início](../README.md) · **[08 Próximos passos →](../08-proximos-passos/README.md)**
+[← 06 Aplicações práticas](../06-aplicacoes-praticas/README.md) · [🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · **[08 Próximos passos →](../08-proximos-passos/README.md)**
 
 </div>

@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [← 10 Listas](../10-listas/README.md) · **11 Tuplas** · [12 Dicionários →](../12-dicionarios/README.md)
+[🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 10 Listas](../10-listas/README.md) · **11 Tuplas** · [12 Dicionários →](../12-dicionarios/README.md)
 
 `🟩🟩🟩⬜⬜ Parte 2 · módulo 11 de 13`
 
@@ -184,6 +184,6 @@ Em `("PR-0042", "2026-12-01", "Unidade Alfa")` é preciso **lembrar** que a posi
 
 <div align="center">
 
-[← 10 Listas](../10-listas/README.md) · [🏠 Início](../README.md) · **[12 Dicionários →](../12-dicionarios/README.md)**
+[← 10 Listas](../10-listas/README.md) · [🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · **[12 Dicionários →](../12-dicionarios/README.md)**
 
 </div>

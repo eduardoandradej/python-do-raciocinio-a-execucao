@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [← 04 Operadores](../04-operadores/README.md) · **05 Lógica e condicionais** · [06 Aplicações práticas →](../06-aplicacoes-praticas/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 04 Operadores](../04-operadores/README.md) · **05 Lógica e condicionais** · [06 Aplicações práticas →](../06-aplicacoes-praticas/README.md)
 
 `🟨🟨🟨🟨🟨🟨⬜⬜ módulo 05 de 08` · ⭐ **núcleo da aula**
 
@@ -244,6 +244,6 @@ Você já tem as peças: **dados** (módulo 03), **cálculos e comparações** (
 
 <div align="center">
 
-[← 04 Operadores](../04-operadores/README.md) · [🏠 Início](../README.md) · **[06 Aplicações práticas →](../06-aplicacoes-praticas/README.md)**
+[← 04 Operadores](../04-operadores/README.md) · [🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · **[06 Aplicações práticas →](../06-aplicacoes-praticas/README.md)**
 
 </div>

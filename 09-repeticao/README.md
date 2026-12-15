@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [← 08 Próximos passos](../08-proximos-passos/README.md) · **09 Repetição** · [10 Listas →](../10-listas/README.md)
+[🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 08 Próximos passos](../08-proximos-passos/README.md) · **09 Repetição** · [10 Listas →](../10-listas/README.md)
 
 `🟩⬜⬜⬜⬜ Parte 2 · módulo 09 de 13` · ⭐ **núcleo da Parte 2**
 
@@ -513,6 +513,6 @@ Somamos e contamos valores, mas **cada valor sumiu** depois de usado: ao final d
 
 <div align="center">
 
-[← 08 Próximos passos](../08-proximos-passos/README.md) · [🏠 Início](../README.md) · **[10 Listas →](../10-listas/README.md)**
+[← 08 Próximos passos](../08-proximos-passos/README.md) · [🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · **[10 Listas →](../10-listas/README.md)**
 
 </div>

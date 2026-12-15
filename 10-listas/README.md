@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [← 09 Repetição](../09-repeticao/README.md) · **10 Listas** · [11 Tuplas →](../11-tuplas/README.md)
+[🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 09 Repetição](../09-repeticao/README.md) · **10 Listas** · [11 Tuplas →](../11-tuplas/README.md)
 
 `🟩🟩⬜⬜⬜ Parte 2 · módulo 10 de 13`
 
@@ -402,6 +402,6 @@ Na lista de notas, o **nome** do participante e a **nota** ficaram em listas sep
 
 <div align="center">
 
-[← 09 Repetição](../09-repeticao/README.md) · [🏠 Início](../README.md) · **[11 Tuplas →](../11-tuplas/README.md)**
+[← 09 Repetição](../09-repeticao/README.md) · [🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · **[11 Tuplas →](../11-tuplas/README.md)**
 
 </div>

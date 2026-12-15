@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [← 07 Dados e IA](../07-conexao-com-dados-e-ia/README.md) · **08 Próximos passos** · [Parte 2: 09 Repetição →](../09-repeticao/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 07 Dados e IA](../07-conexao-com-dados-e-ia/README.md) · **08 Próximos passos** · [Parte 2: 09 Repetição →](../09-repeticao/README.md)
 
 `📚 para continuar estudando`
 
@@ -61,6 +61,6 @@ flowchart LR
 
 <div align="center">
 
-[← 07 Dados e IA](../07-conexao-com-dados-e-ia/README.md) · [🏠 Início](../README.md) · [🏋️ Exercícios](../exercicios/README.md) · **[Parte 2: 09 Repetição →](../09-repeticao/README.md)**
+[← 07 Dados e IA](../07-conexao-com-dados-e-ia/README.md) · [🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [🏋️ Exercícios](../exercicios/README.md) · **[Parte 2: 09 Repetição →](../09-repeticao/README.md)**
 
 </div>

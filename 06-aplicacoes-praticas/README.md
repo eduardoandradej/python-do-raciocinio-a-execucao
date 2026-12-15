@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [← 05 Lógica e condicionais](../05-logica-e-condicionais/README.md) · **06 Aplicações práticas** · [07 Dados e IA →](../07-conexao-com-dados-e-ia/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 05 Lógica e condicionais](../05-logica-e-condicionais/README.md) · **06 Aplicações práticas** · [07 Dados e IA →](../07-conexao-com-dados-e-ia/README.md)
 
 `🟨🟨🟨🟨🟨🟨🟨⬜ módulo 06 de 08`
 
@@ -373,6 +373,6 @@ Esses programas conferem **um** registro por vez, com regras escritas por nós. 
 
 <div align="center">
 
-[← 05 Lógica e condicionais](../05-logica-e-condicionais/README.md) · [🏠 Início](../README.md) · **[07 Dados e IA →](../07-conexao-com-dados-e-ia/README.md)**
+[← 05 Lógica e condicionais](../05-logica-e-condicionais/README.md) · [🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · **[07 Dados e IA →](../07-conexao-com-dados-e-ia/README.md)**
 
 </div>

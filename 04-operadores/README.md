@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [← 03 Variáveis e tipos](../03-variaveis-e-tipos/README.md) · **04 Operadores** · [05 Lógica e condicionais →](../05-logica-e-condicionais/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 03 Variáveis e tipos](../03-variaveis-e-tipos/README.md) · **04 Operadores** · [05 Lógica e condicionais →](../05-logica-e-condicionais/README.md)
 
 `🟨🟨🟨🟨🟨⬜⬜⬜ módulo 04 de 08`
 
@@ -127,6 +127,6 @@ Dentro do prazo? True
 
 <div align="center">
 
-[← 03 Variáveis e tipos](../03-variaveis-e-tipos/README.md) · [🏠 Início](../README.md) · **[05 Lógica e condicionais →](../05-logica-e-condicionais/README.md)**
+[← 03 Variáveis e tipos](../03-variaveis-e-tipos/README.md) · [🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · **[05 Lógica e condicionais →](../05-logica-e-condicionais/README.md)**
 
 </div>

@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [← 01 Universo computacional](../01-universo-computacional/README.md) · **02 Ambiente de execução** · [03 Variáveis e tipos →](../03-variaveis-e-tipos/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 01 Universo computacional](../01-universo-computacional/README.md) · **02 Ambiente de execução** · [03 Variáveis e tipos →](../03-variaveis-e-tipos/README.md)
 
 `🟨🟨🟨⬜⬜⬜⬜⬜ módulo 02 de 08`
 
@@ -207,6 +207,6 @@ O computador executou duas linhas e mostrou dois **textos**. Mas um programa de 
 
 <div align="center">
 
-[← 01 Universo computacional](../01-universo-computacional/README.md) · [🏠 Início](../README.md) · **[03 Variáveis e tipos →](../03-variaveis-e-tipos/README.md)**
+[← 01 Universo computacional](../01-universo-computacional/README.md) · [🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · **[03 Variáveis e tipos →](../03-variaveis-e-tipos/README.md)**
 
 </div>

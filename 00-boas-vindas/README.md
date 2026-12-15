@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · **00 Boas-vindas** · [01 Universo computacional →](../01-universo-computacional/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · **00 Boas-vindas** · [01 Universo computacional →](../01-universo-computacional/README.md)
 
 `🟨⬜⬜⬜⬜⬜⬜⬜ módulo 00 de 08`
 
@@ -56,6 +56,6 @@ Se o raciocínio já é seu, falta entender **onde** ele vai rodar. Que máquina
 
 <div align="center">
 
-[🏠 Início](../README.md) · **[01 Universo computacional →](../01-universo-computacional/README.md)**
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · **[01 Universo computacional →](../01-universo-computacional/README.md)**
 
 </div>

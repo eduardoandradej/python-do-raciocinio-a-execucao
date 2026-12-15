@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [← 12 Dicionários](../12-dicionarios/README.md) · **13 Do português ao Python** · [🏋️ Exercícios da Parte 2 →](../exercicios/PARTE_2.md)
+[🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 12 Dicionários](../12-dicionarios/README.md) · **13 Do português ao Python** · [🏋️ Exercícios da Parte 2 →](../exercicios/PARTE_2.md)
 
 `🟩🟩🟩🟩🟩 Parte 2 · módulo 13 de 13`
 
@@ -330,6 +330,6 @@ Hora de praticar sozinho: os [🏋️ exercícios da Parte 2](../exercicios/PART
 
 <div align="center">
 
-[← 12 Dicionários](../12-dicionarios/README.md) · [🏠 Início](../README.md) · **[🏋️ Exercícios da Parte 2 →](../exercicios/PARTE_2.md)**
+[← 12 Dicionários](../12-dicionarios/README.md) · [🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · **[🏋️ Exercícios da Parte 2 →](../exercicios/PARTE_2.md)**
 
 </div>

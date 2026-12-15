@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [← 02 Ambiente](../02-ambiente-de-execucao/README.md) · **03 Variáveis e tipos** · [04 Operadores →](../04-operadores/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 02 Ambiente](../02-ambiente-de-execucao/README.md) · **03 Variáveis e tipos** · [04 Operadores →](../04-operadores/README.md)
 
 `🟨🟨🟨🟨⬜⬜⬜⬜ módulo 03 de 08`
 
@@ -186,6 +186,6 @@ Temos dados com tipos. O próximo passo é **fazer algo com eles**: somar, subtr
 
 <div align="center">
 
-[← 02 Ambiente](../02-ambiente-de-execucao/README.md) · [🏠 Início](../README.md) · **[04 Operadores →](../04-operadores/README.md)**
+[← 02 Ambiente](../02-ambiente-de-execucao/README.md) · [🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · **[04 Operadores →](../04-operadores/README.md)**
 
 </div>
