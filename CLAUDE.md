@@ -19,7 +19,7 @@ Repositório educacional **Python — Do Raciocínio à Execução**: material i
 - Ilustrações em `assets/` como **SVG local**, com `<title>`/`<desc>` e fundo próprio (legível nos temas claro e escuro). Links e imagens **relativos**. Mermaid compatível com GitHub.
 - `assets/diagramas/NN-*.svg` são os cartões-síntese originais do material base: preserve-os e use-os como "Resumo em uma tela".
 - Cada módulo tem navegação 🏠 início · ← anterior · próximo →.
-- As páginas dos participantes **não mostram tempo** nem mencionam o instrutor; o material de mediação fica em `instrutor/`, sem links a partir das páginas da turma.
+- O repositório é voltado aos participantes: **não mostra tempo** nem menciona instrutor ou material de mediação.
 - Parte 2: cada estrutura aparece **lado a lado** em português estruturado e Python (avise que a notação pode diferir da usada em aula). Programas com `input()` mostram no README as entradas digitadas, e `ambiente/testar_exemplos.sh` os executa com essas entradas.
 - `13-do-portugues-ao-python/erros/` contém **erros de propósito**: esses arquivos devem continuar falhando com o tipo indicado no nome. Não os "corrija".
 - Exercícios: Parte 1 em `exercicios/README.md`, Parte 2 em `exercicios/PARTE_2.md`; gabaritos executáveis em `exercicios/gabaritos/`.

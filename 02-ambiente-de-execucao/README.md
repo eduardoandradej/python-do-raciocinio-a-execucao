@@ -72,10 +72,11 @@ ls
 
 ```text
 /home/SEU_USUARIO/python-do-raciocinio-a-execucao
-00-boas-vindas             04-operadores                08-proximos-passos  DISCLAIMER.md  VALIDACAO.md
-01-universo-computacional  05-logica-e-condicionais     AGENTS.md           LICENSE        ambiente
-02-ambiente-de-execucao    06-aplicacoes-praticas       CLAUDE.md           README.md      assets
-03-variaveis-e-tipos       07-conexao-com-dados-e-ia    exercicios          instrutor
+00-boas-vindas             05-logica-e-condicionais   10-listas                  CLAUDE.md      ambiente
+01-universo-computacional  06-aplicacoes-praticas     11-tuplas                  DISCLAIMER.md  assets
+02-ambiente-de-execucao    07-conexao-com-dados-e-ia  12-dicionarios             LICENSE        exercicios
+03-variaveis-e-tipos       08-proximos-passos         13-do-portugues-ao-python  README.md
+04-operadores              09-repeticao               AGENTS.md                  VALIDACAO.md
 ```
 
 `pwd` mostra **onde você está** (*print working directory*). `ls` lista **o que existe ali**. A disposição em colunas varia com a largura da janela.
