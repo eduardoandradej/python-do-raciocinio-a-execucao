@@ -29,6 +29,9 @@ flowchart LR
 | [**13 · Do português ao Python**](13-do-portugues-ao-python/README.md) | Como traduzir o algoritmo e entender os erros? |
 | [**🏋️ Exercícios da Parte 2**](exercicios/PARTE_2.md) | Consigo resolver sozinho? |
 
+
+> 🕵️ **Laboratório virtual:** pratique no Colab com uma só história, o [Caso Rio Morto](colab/README.md). Os módulos 09–13 aparecem nos capítulos 03 a 08; cada módulo indica o seu capítulo.
+
 ## 09 · Repetição ⭐
 
 ![Anatomia do while: início, condição e atualização](assets/ilustracoes/anatomia-do-while.svg)

@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 01 Universo computacional](../01-universo-computacional/README.md) · **02 Ambiente de execução** · [03 Variáveis e tipos →](../03-variaveis-e-tipos/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 01 Universo computacional](../01-universo-computacional/README.md) · **02 Ambiente de execução** · [03 Variáveis e tipos →](../03-variaveis-e-tipos/README.md) · [🕵️ Colab: cap. 00](../colab/README.md#capítulo-00--a-história-começa)
 
 `🟨🟨🟨⬜⬜⬜⬜⬜ módulo 02 de 08`
 
@@ -204,6 +204,8 @@ bash ambiente/verificar_ambiente.sh
 ### ➡️ E agora?
 
 O computador executou duas linhas e mostrou dois **textos**. Mas um programa de verdade trabalha com **informações**: quantidades, distâncias, nomes, confirmações. Como o Python guarda e diferencia cada uma delas?
+
+> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 00 · A história começa**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/00_a_historia_comeca.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-00--a-história-começa)
 
 <div align="center">
 

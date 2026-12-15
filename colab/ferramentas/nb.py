@@ -13,6 +13,7 @@ def _src(t):
 class NB:
     def __init__(self, titulo, subtitulo, selo="🧪 Laboratório virtual", refs=(), voltar=None):
         self.cells = []
+        self.pagina = []      # trechos (markdown ou código) exportados para a página do GitHub
         refs_md = " · ".join(f"[{n}]({REPO}/tree/main/{p})" for n, p in refs)
         capa = f"""
         <div align="center">
@@ -44,7 +45,9 @@ class NB:
     def md(self, t):
         self.cells.append({"cell_type": "markdown", "metadata": {}, "source": _src(t)})
 
-    def code(self, t, form=False, erro=False):
+    def code(self, t, form=False, erro=False, pagina=False):
+        if pagina:
+            self.pagina.append(("code", textwrap.dedent(t).strip()))
         meta = {}
         if form:
             meta["cellView"] = "form"

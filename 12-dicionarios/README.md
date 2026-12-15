@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 11 Tuplas](../11-tuplas/README.md) · **12 Dicionários** · [13 Do português ao Python →](../13-do-portugues-ao-python/README.md)
+[🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 11 Tuplas](../11-tuplas/README.md) · **12 Dicionários** · [13 Do português ao Python →](../13-do-portugues-ao-python/README.md) · [🕵️ Colab: cap. 06](../colab/README.md#capítulo-06--os-desdobramentos)
 
 `🟩🟩🟩🟩⬜ Parte 2 · módulo 12 de 13`
 
@@ -281,6 +281,8 @@ Inteligência -> 6 h
 ### ➡️ E agora?
 
 Você já conhece as estruturas principais. O último passo é **traduzir com segurança** o que foi pensado em português estruturado para Python, e **ler as mensagens de erro** quando a tradução escorrega.
+
+> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 06 · Os desdobramentos** (Flagrantes e dados digitais), com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/06_os_desdobramentos.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-06--os-desdobramentos)
 
 <div align="center">
 

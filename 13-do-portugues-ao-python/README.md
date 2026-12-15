@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 12 Dicionários](../12-dicionarios/README.md) · **13 Do português ao Python** · [🏋️ Exercícios da Parte 2 →](../exercicios/PARTE_2.md)
+[🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 12 Dicionários](../12-dicionarios/README.md) · **13 Do português ao Python** · [🏋️ Exercícios da Parte 2 →](../exercicios/PARTE_2.md) · [🕵️ Colab: cap. 08](../colab/README.md#capítulo-08--revisando-os-registros)
 
 `🟩🟩🟩🟩🟩 Parte 2 · módulo 13 de 13`
 
@@ -332,6 +332,8 @@ O terminal continua sendo o laboratório desta aula: ele mostra o ciclo completo
 ### ➡️ E agora?
 
 Hora de praticar sozinho: os [🏋️ exercícios da Parte 2](../exercicios/PARTE_2.md) cobrem repetição, listas, tuplas e dicionários, com gabaritos executáveis.
+
+> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 08 · Revisando os registros**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/08_revisando_os_registros.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-08--revisando-os-registros)
 
 <div align="center">
 

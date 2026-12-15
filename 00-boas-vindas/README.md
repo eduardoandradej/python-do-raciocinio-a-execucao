@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · **00 Boas-vindas** · [01 Universo computacional →](../01-universo-computacional/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · **00 Boas-vindas** · [01 Universo computacional →](../01-universo-computacional/README.md) · [🕵️ Colab: cap. 00](../colab/README.md#capítulo-00--a-história-começa)
 
 `🟨⬜⬜⬜⬜⬜⬜⬜ módulo 00 de 08`
 
@@ -53,6 +53,8 @@ Guarde a resposta: ela volta no final da aula, no [módulo 07](../07-conexao-com
 ### ➡️ E agora?
 
 Se o raciocínio já é seu, falta entender **onde** ele vai rodar. Que máquina é essa que vai seguir as nossas instruções, e onde ela está?
+
+> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 00 · A história começa**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/00_a_historia_comeca.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-00--a-história-começa)
 
 <div align="center">
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 05 Lógica e condicionais](../05-logica-e-condicionais/README.md) · **06 Aplicações práticas** · [07 Dados e IA →](../07-conexao-com-dados-e-ia/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 05 Lógica e condicionais](../05-logica-e-condicionais/README.md) · **06 Aplicações práticas** · [07 Dados e IA →](../07-conexao-com-dados-e-ia/README.md) · [🕵️ Colab: cap. 09](../colab/README.md#capítulo-09--as-24-horas-da-delegacia)
 
 `🟨🟨🟨🟨🟨🟨🟨⬜ módulo 06 de 08`
 
@@ -370,6 +370,8 @@ Exemplos para discussão, **sem código**, todos fictícios:
 ### ➡️ E agora?
 
 Esses programas conferem **um** registro por vez, com regras escritas por nós. E quando são **milhares** de registros? E quando a regra não é tão óbvia? É aí que entram **dados em escala, Machine Learning e Inteligência Artificial**, e é aí que o seu MBA começa.
+
+> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 09 · As 24 horas da delegacia**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/09_as_24_horas_da_delegacia.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-09--as-24-horas-da-delegacia)
 
 <div align="center">
 

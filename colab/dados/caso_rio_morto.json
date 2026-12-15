@@ -1,19 +1,4 @@
 {
-  "registro_inicial": {
-    "registro": "RO-0147/2026-DFRM",
-    "municipio": "Rio Morto",
-    "natureza": "Homicídio",
-    "vitimas": 1,
-    "identificacao_confirmada": false,
-    "investigacao_concluida": false
-  },
-  "materiais_local": [
-    "Aparelho celular",
-    "Documento",
-    "Fragmento de tecido",
-    "Amostra biológica",
-    "Impressão papilar"
-  ],
   "documentos": [
     "Depoimento",
     "Relatório",
@@ -23,7 +8,15 @@
     "Depoimento",
     "Laudo"
   ],
-  "registros_temporais": [
+  "materiais": [
+    "Aparelho celular",
+    "Documento",
+    "Fragmento de tecido",
+    "Amostra biológica",
+    "Impressão papilar",
+    "Dispositivo de armazenamento"
+  ],
+  "registros": [
     [
       "08:00",
       "Ponto A"
@@ -85,23 +78,6 @@
       "videos": 7
     }
   ],
-  "redes_sociais": [
-    {
-      "id": "RS-001",
-      "categoria": "Publicação",
-      "documentado": true
-    },
-    {
-      "id": "RS-002",
-      "categoria": "Imagem",
-      "documentado": true
-    },
-    {
-      "id": "RS-003",
-      "categoria": "Vídeo",
-      "documentado": false
-    }
-  ],
   "procedimentos": [
     {
       "id": "PROC-001",
@@ -120,13 +96,40 @@
     },
     {
       "id": "PROC-004",
+      "tipo": "Flagrante",
+      "situacao": "Formalizado"
+    },
+    {
+      "id": "PROC-005",
       "tipo": "Relatório",
       "situacao": "Pendente"
     },
     {
-      "id": "PROC-005",
+      "id": "PROC-006",
       "tipo": "Exame",
       "situacao": "Pendente"
+    }
+  ],
+  "laudos": [
+    {
+      "id": "LAU-CRIM-07/2026",
+      "setor": "CRIM",
+      "situacao": "concluído"
+    },
+    {
+      "id": "LAU-CRIM-08/2026",
+      "setor": "CRIM",
+      "situacao": "em andamento"
+    },
+    {
+      "id": "LAU-ML-03/2026",
+      "setor": "ML",
+      "situacao": "concluído"
+    },
+    {
+      "id": "LAU-PAP-02/2026",
+      "setor": "PAP",
+      "situacao": "concluído"
     }
   ]
 }

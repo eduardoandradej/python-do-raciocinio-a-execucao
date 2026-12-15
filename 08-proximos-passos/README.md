@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 07 Dados e IA](../07-conexao-com-dados-e-ia/README.md) · **08 Próximos passos** · [Parte 2: 09 Repetição →](../09-repeticao/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 07 Dados e IA](../07-conexao-com-dados-e-ia/README.md) · **08 Próximos passos** · [Parte 2: 09 Repetição →](../09-repeticao/README.md) · [🕵️ Colab: cap. 10](../colab/README.md#capítulo-10--do-dado-ao-conhecimento)
 
 `📚 para continuar estudando`
 
@@ -58,6 +58,8 @@ flowchart LR
 - Referência complementar: [Tutorial oficial de Python, em português](https://docs.python.org/pt-br/3/tutorial/)
 
 ---
+
+> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 10 · Do dado ao conhecimento**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/10_do_dado_ao_conhecimento.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-10--do-dado-ao-conhecimento)
 
 <div align="center">
 

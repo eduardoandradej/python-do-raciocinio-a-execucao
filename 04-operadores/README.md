@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 03 Variáveis e tipos](../03-variaveis-e-tipos/README.md) · **04 Operadores** · [05 Lógica e condicionais →](../05-logica-e-condicionais/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 03 Variáveis e tipos](../03-variaveis-e-tipos/README.md) · **04 Operadores** · [05 Lógica e condicionais →](../05-logica-e-condicionais/README.md) · [🕵️ Colab: cap. 01](../colab/README.md#capítulo-01--a-ocorrência)
 
 `🟨🟨🟨🟨🟨⬜⬜⬜ módulo 04 de 08`
 
@@ -124,6 +124,8 @@ Dentro do prazo? True
 ### ➡️ E agora?
 
 `True` e `False` são respostas, mas uma resposta sozinha não faz nada. **O que o programa deve fazer quando a resposta é `True`? E quando é `False`?** Esse é o coração da aula.
+
+> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 01 · A ocorrência**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/01_a_ocorrencia.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-01--a-ocorrência)
 
 <div align="center">
 

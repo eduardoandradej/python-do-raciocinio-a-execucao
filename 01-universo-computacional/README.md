@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 00 Boas-vindas](../00-boas-vindas/README.md) · **01 Universo computacional** · [02 Ambiente de execução →](../02-ambiente-de-execucao/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 00 Boas-vindas](../00-boas-vindas/README.md) · **01 Universo computacional** · [02 Ambiente de execução →](../02-ambiente-de-execucao/README.md) · [🕵️ Colab: cap. 00](../colab/README.md#capítulo-00--a-história-começa)
 
 `🟨🟨⬜⬜⬜⬜⬜⬜ módulo 01 de 08`
 
@@ -166,6 +166,8 @@ Ele pode rodar num notebook, numa VM, num servidor, num contêiner ou na nuvem. 
 ### ➡️ E agora?
 
 Já sabemos **onde** o Python mora. Agora vamos conhecer **o nosso** ambiente: o computador usado na aula, com Windows, WSL 2, Ubuntu, Git e Python, e executar o primeiro programa.
+
+> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 00 · A história começa**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/00_a_historia_comeca.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-00--a-história-começa)
 
 <div align="center">
 

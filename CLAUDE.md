@@ -23,6 +23,7 @@ Repositório educacional **Python — Do Raciocínio à Execução**: material i
 - Parte 2: cada estrutura aparece **lado a lado** em português estruturado e Python (avise que a notação pode diferir da usada em aula). Programas com `input()` mostram no README as entradas digitadas, e `ambiente/testar_exemplos.sh` os executa com essas entradas.
 - `13-do-portugues-ao-python/erros/` contém **erros de propósito**: esses arquivos devem continuar falhando com o tipo indicado no nome. Não os "corrija".
 - Exercícios: Parte 1 em `exercicios/README.md`, Parte 2 em `exercicios/PARTE_2.md`; gabaritos executáveis em `exercicios/gabaritos/`.
+- `colab/` é o laboratório virtual (Caso Rio Morto, capítulos 00–10, uma só história ligada aos módulos). Notebooks e páginas são **gerados** por `colab/ferramentas/` (`gerar_notebooks.py`, `gerar_paginas.py`): edite os geradores, não os `.ipynb`. Valide com `validar_notebooks.py --respostas`.
 
 ## Limites de conteúdo
 

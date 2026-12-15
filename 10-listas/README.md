@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 09 Repetição](../09-repeticao/README.md) · **10 Listas** · [11 Tuplas →](../11-tuplas/README.md)
+[🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 09 Repetição](../09-repeticao/README.md) · **10 Listas** · [11 Tuplas →](../11-tuplas/README.md) · [🕵️ Colab: cap. 04](../colab/README.md#capítulo-04--os-primeiros-registros)
 
 `🟩🟩⬜⬜⬜ Parte 2 · módulo 10 de 13`
 
@@ -399,6 +399,8 @@ Resposta: `5 3 2` (linha 2, coluna 0; 3 linhas; 2 colunas).
 ### ➡️ E agora?
 
 Na lista de notas, o **nome** do participante e a **nota** ficaram em listas separadas (`nomes` e `notas`), ligados só pela posição. E se quisermos manter **nome e nota juntos**, num pacote que não se desfaz? É o papel da **tupla**.
+
+> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 04 · Os primeiros registros**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/04_os_primeiros_registros.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-04--os-primeiros-registros)
 
 <div align="center">
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 06 Aplicações práticas](../06-aplicacoes-praticas/README.md) · **07 Dados e IA** · [08 Próximos passos →](../08-proximos-passos/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 06 Aplicações práticas](../06-aplicacoes-praticas/README.md) · **07 Dados e IA** · [08 Próximos passos →](../08-proximos-passos/README.md) · [🕵️ Colab: cap. 10](../colab/README.md#capítulo-10--do-dado-ao-conhecimento)
 
 `🟨🟨🟨🟨🟨🟨🟨🟨 módulo 07 de 08`
 
@@ -97,6 +97,8 @@ Volte à tarefa que você imaginou no [módulo 00](../00-boas-vindas/README.md).
 ### ➡️ E agora?
 
 Tudo o que vem a seguir no MBA (planilhas, bancos de dados, APIs, pandas, modelos) **se apoia** nesta base. A trilha abaixo mostra o caminho, um passo de cada vez.
+
+> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 10 · Do dado ao conhecimento**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/10_do_dado_ao_conhecimento.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-10--do-dado-ao-conhecimento)
 
 <div align="center">
 

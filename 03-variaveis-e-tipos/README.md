@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 02 Ambiente](../02-ambiente-de-execucao/README.md) · **03 Variáveis e tipos** · [04 Operadores →](../04-operadores/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 02 Ambiente](../02-ambiente-de-execucao/README.md) · **03 Variáveis e tipos** · [04 Operadores →](../04-operadores/README.md) · [🕵️ Colab: cap. 01](../colab/README.md#capítulo-01--a-ocorrência)
 
 `🟨🟨🟨🟨⬜⬜⬜⬜ módulo 03 de 08`
 
@@ -183,6 +183,8 @@ Atenção ao `True`: `bool("False")` dá `True`, porque **qualquer texto não va
 ### ➡️ E agora?
 
 Temos dados com tipos. O próximo passo é **fazer algo com eles**: somar, subtrair, calcular percentuais e, principalmente, **comparar**. É a comparação que vai permitir ao programa tomar decisões.
+
+> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 01 · A ocorrência**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/01_a_ocorrencia.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-01--a-ocorrência)
 
 <div align="center">
 

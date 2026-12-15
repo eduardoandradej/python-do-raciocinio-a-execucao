@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 04 Operadores](../04-operadores/README.md) · **05 Lógica e condicionais** · [06 Aplicações práticas →](../06-aplicacoes-praticas/README.md)
+[🏠 Início](../README.md) · [🟦 Parte 1](../PARTE_1.md) · [← 04 Operadores](../04-operadores/README.md) · **05 Lógica e condicionais** · [06 Aplicações práticas →](../06-aplicacoes-praticas/README.md) · [🕵️ Colab: cap. 02](../colab/README.md#capítulo-02--as-primeiras-providências)
 
 `🟨🟨🟨🟨🟨🟨⬜⬜ módulo 05 de 08` · ⭐ **núcleo da aula**
 
@@ -241,6 +241,8 @@ Mais de cinco pendências.
 ### ➡️ E agora?
 
 Você já tem as peças: **dados** (módulo 03), **cálculos e comparações** (04) e **decisões** (05). Vamos montá-las em pequenos programas inspirados na rotina de Inteligência, Gestão, Operacional e Perícia.
+
+> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 02 · As primeiras providências**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/02_as_primeiras_providencias.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-02--as-primeiras-providências)
 
 <div align="center">
 

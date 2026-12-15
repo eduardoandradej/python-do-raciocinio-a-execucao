@@ -8,6 +8,9 @@
 
 `módulos 00–08` · dados, operadores e decisões: do raciocínio do dia a dia ao primeiro programa em Python.
 
+
+> 🕵️ **Laboratório virtual:** pratique no Colab com uma só história, o [Caso Rio Morto](colab/README.md). Os módulos 00–08 aparecem nos capítulos 00 a 02 e 09 a 10; cada módulo indica o seu capítulo.
+
 ## 🗺️ O mapa da Parte 1
 
 ```mermaid

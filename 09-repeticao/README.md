@@ -1,6 +1,6 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 08 Próximos passos](../08-proximos-passos/README.md) · **09 Repetição** · [10 Listas →](../10-listas/README.md)
+[🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 08 Próximos passos](../08-proximos-passos/README.md) · **09 Repetição** · [10 Listas →](../10-listas/README.md) · [🕵️ Colab: cap. 03](../colab/README.md#capítulo-03--o-atendimento-ao-local)
 
 `🟩⬜⬜⬜⬜ Parte 2 · módulo 09 de 13` · ⭐ **núcleo da Parte 2**
 
@@ -510,6 +510,8 @@ Resposta: `12` (2 + 4 + 6). Faça o teste de mesa com as colunas `n` e `total`.
 ### ➡️ E agora?
 
 Somamos e contamos valores, mas **cada valor sumiu** depois de usado: ao final do `06_contador_e_acumulador.py`, não sabemos mais quais foram os tempos digitados. Para **guardar vários valores**, precisamos de uma **lista**.
+
+> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 03 · O atendimento ao local**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/03_o_atendimento_ao_local.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-03--o-atendimento-ao-local)
 
 <div align="center">
 
