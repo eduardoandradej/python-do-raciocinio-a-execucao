@@ -16,6 +16,49 @@ Material **complementar, independente e não oficial** para participantes do MBA
 
 ---
 
+## 📚 Conteúdo do curso
+
+<table>
+<tr>
+<th width="50%">🟦 PARTE 1 · Do raciocínio ao primeiro programa<br/><sub>⏱️ aula mediada de 90 min · módulos 00–08</sub></th>
+<th width="50%">🟩 PARTE 2 · Repetição e estruturas de dados<br/><sub>⏱️ 2 encontros de 90 min · módulos 09–13</sub></th>
+</tr>
+<tr>
+<td valign="top">
+
+| Módulo | Assuntos |
+|---|---|
+| [**00 · Boas-vindas**](00-boas-vindas/README.md) | pensamento computacional no dia a dia |
+| [**01 · Universo computacional**](01-universo-computacional/README.md) | hardware, sistema operacional, cliente-servidor, VM, contêiner, nuvem |
+| [**02 · Ambiente de execução**](02-ambiente-de-execucao/README.md) | GitHub, WSL, Ubuntu, terminal, `git clone`, primeiro programa, `git diff` |
+| [**03 · Variáveis e tipos**](03-variaveis-e-tipos/README.md) | `int`, `float`, `str`, `bool`, `type()`, conversões, `=` × `==` |
+| [**04 · Operadores**](04-operadores/README.md) | aritméticos (`+ - * / // %`), comparação, `True`/`False` |
+| [**05 · Lógica e condicionais**](05-logica-e-condicionais/README.md) ⭐ | fluxograma, `if`/`elif`/`else`, `and`/`or`/`not` |
+| [**06 · Aplicações práticas**](06-aplicacoes-praticas/README.md) | Inteligência, Gestão, Operacional, Perícia |
+| [**07 · Dados e IA**](07-conexao-com-dados-e-ia/README.md) | dados → informação → apoio à decisão; regra × IA |
+| [**08 · Próximos passos**](08-proximos-passos/README.md) | trilha de estudos |
+
+**▶ [Começar a Parte 1](00-boas-vindas/README.md)** · [🗺️ Mapa](#parte-1--do-raciocínio-ao-primeiro-programa) · [🏋️ Exercícios](exercicios/README.md) · [🧑‍🏫 Roteiro](instrutor/ROTEIRO_90_MINUTOS.md)
+
+</td>
+<td valign="top">
+
+| Módulo | Assuntos |
+|---|---|
+| [**09 · Repetição**](09-repeticao/README.md) ⭐ | `while`, `for`/`range()`, contador, acumulador, sentinela, teste de mesa, repetição sem fim |
+| [**10 · Listas**](10-listas/README.md) | índice, `append`, `len`, percorrer, média, contar, maior, lista de listas |
+| [**11 · Tuplas**](11-tuplas/README.md) | imutabilidade, desempacotar, lista de tuplas |
+| [**12 · Dicionários**](12-dicionarios/README.md) | chave e valor, `in`, `get`, percorrer, contar, somar por categoria |
+| [**13 · Do português ao Python**](13-do-portugues-ao-python/README.md) | tradução lado a lado, `input()` é texto, maiúsculas, mensagens de erro |
+
+**▶ [Começar a Parte 2](09-repeticao/README.md)** · [🗺️ Mapa](#parte-2--repetição-e-estruturas-de-dados) · [🏋️ Exercícios](exercicios/PARTE_2.md) · [🧑‍🏫 Roteiro](instrutor/ROTEIRO_PARTE_2.md)
+
+</td>
+</tr>
+</table>
+
+---
+
 ## 🏫 Como esta aula funciona
 
 ![O GitHub é a sala de aula; o terminal é o laboratório](assets/ilustracoes/sala-de-aula-e-laboratorio.svg)
@@ -34,7 +77,11 @@ Em cada código, seguimos o mesmo ciclo: **ninguém executa antes de prever.**
 
 ---
 
-## 🗺️ O mapa da aula
+# Parte 1 · Do raciocínio ao primeiro programa
+
+`🟦 PARTE 1` · `⏱️ 90 min` · `módulos 00–08`
+
+## 🗺️ O mapa da Parte 1
 
 ```mermaid
 flowchart LR
@@ -62,7 +109,7 @@ flowchart LR
 
 ---
 
-# 🚶 A jornada, parada por parada
+## 🚶 A jornada, parada por parada
 
 Role a página para ter a visão do todo. Clique em **Abrir o módulo** para ver cada parada em detalhe.
 
@@ -181,7 +228,9 @@ Listas → dicionários → repetição → funções → arquivos → CSV/JSON 
 
 ---
 
-# 🔁 Parte 2 · Repetição e estruturas de dados
+# Parte 2 · Repetição e estruturas de dados
+
+`🟩 PARTE 2` · `⏱️ 2 × 90 min` · `módulos 09–13`
 
 Na Parte 1, o programa andava em linha reta e fazia bifurcações (`if`). Na Parte 2 ele ganha **voltas** (repetição) e **memória para vários valores** (listas, tuplas e dicionários). No fim, você traduz o **português estruturado** para Python e aprende a **ler mensagens de erro**.
 
