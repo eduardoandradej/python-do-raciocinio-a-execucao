@@ -98,7 +98,7 @@ Volte à tarefa que você imaginou no [módulo 00](../00-boas-vindas/README.md).
 
 Tudo o que vem a seguir no MBA (planilhas, bancos de dados, APIs, pandas, modelos) **se apoia** nesta base. A trilha abaixo mostra o caminho, um passo de cada vez.
 
-> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 10 · Do dado ao conhecimento**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/10_do_dado_ao_conhecimento.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-10--do-dado-ao-conhecimento)
+> 🕵️ **No laboratório virtual (Caso Lago Feio):** este conteúdo aparece no **Capítulo 10 · Do dado ao conhecimento**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/10_do_dado_ao_conhecimento.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-10--do-dado-ao-conhecimento)
 
 <div align="center">
 

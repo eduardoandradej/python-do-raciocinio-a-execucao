@@ -13,18 +13,18 @@ A = {
 ) + "\n\n💡 **Conceito:** o `=` em Python é **atribuição** (guardar), não igualdade matemática. O programa executa de cima para baixo, uma linha por vez.\n\n⚠️ **Cuidado:** se você mudar `chegaram` depois de calcular `faltam`, `faltam` **não** se atualiza sozinho: é preciso calcular de novo."),
 
 (1, 0): ("tipos de dados", T(
-    ('`"RO-0147/2026-DFRM"`', "texto (`str`): vai entre aspas; serve para identificadores, nomes, descrições"),
+    ('`"RO-0147/2026-DFLF"`', "texto (`str`): vai entre aspas; serve para identificadores, nomes, descrições"),
     ("`1`", "número inteiro (`int`): contagens, quantidades"),
     ("`False`", "valor lógico (`bool`): só `True` ou `False`; responde perguntas sim/não"),
     ("`type(x)`", "pergunta ao Python **qual é o tipo** do valor guardado em `x`"),
 ) + "\n\n💡 **Conceito:** todo valor tem um **tipo**, e o tipo define o que se pode fazer com ele (somar números, juntar textos, testar condições).\n\n⚠️ **Cuidado:** `True`/`False` começam com maiúscula e **não** levam aspas; `\"False\"` com aspas é texto."),
 
 (1, 1): ("operadores aritméticos", T(
-    ("`7 * 60 + 40`", "converte 07:40 em minutos desde a meia-noite; `*` vem antes de `+`"),
+    ("`6 * 60 + 10`", "converte 06:10 em minutos desde a meia-noite; `*` vem antes de `+`"),
     ("`chegada_pericia - comunicacao`", "diferença entre dois instantes, em minutos"),
     ("`intervalo // 60`", "**divisão inteira**: quantas horas cheias cabem no intervalo"),
     ("`intervalo % 60`", "**resto** da divisão: os minutos que sobram"),
-    ("`# 07:40 em minutos`", "**comentário**: o Python ignora tudo depois de `#`; serve para quem lê"),
+    ("`# 06:10 em minutos`", "**comentário**: o Python ignora tudo depois de `#`; serve para quem lê"),
 ) + "\n\n💡 **Conceito:** converter tudo para **uma mesma unidade** (minutos) antes de calcular evita erros; `//` e `%` desfazem a conversão no final."),
 
 (1, 2): ("comparação e lógica", T(
@@ -106,9 +106,9 @@ A = {
 ) + "\n\n💡 **Conceito:** `+` entre listas **concatena**. A lista original não muda.\n\n⚠️ A linha do tempo mostra **o que foi documentado**; o intervalo sem registros é uma **lacuna**, não uma informação."),
 
 (5, 2): ("tuplas com três campos", T(
-    ("`(\"DEP-01\", \"16/03/2026\", \"T-01 testemunha\")`", "termo de declaração: identificador, data, condição de quem declarou"),
+    ("`(\"DEP-01\", \"14/10/2026\", \"T-01 testemunha\")`", "termo de declaração: identificador, data, condição de quem declarou"),
     ("`for ident, data, condicao in depoimentos:`", "três nomes para os três campos, na mesma ordem"),
-    ('`if data == "17/03/2026":`', "filtro por data"),
+    ('`if data == "15/10/2026":`', "filtro por data"),
 ) + "\n\n💡 **Conceito:** o número de variáveis no `for` deve ser **igual** ao número de campos da tupla; senão, `ValueError`."),
 
 (6, 0): ("dicionários", T(

@@ -54,7 +54,7 @@ Guarde a resposta: ela volta no final da aula, no [módulo 07](../07-conexao-com
 
 Se o raciocínio já é seu, falta entender **onde** ele vai rodar. Que máquina é essa que vai seguir as nossas instruções, e onde ela está?
 
-> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 00 · A história começa**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/00_a_historia_comeca.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-00--a-história-começa)
+> 🕵️ **No laboratório virtual (Caso Lago Feio):** este conteúdo aparece no **Capítulo 00 · A história começa**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/00_a_historia_comeca.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-00--a-história-começa)
 
 <div align="center">
 

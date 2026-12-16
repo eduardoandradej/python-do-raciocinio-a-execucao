@@ -282,7 +282,7 @@ Inteligência -> 6 h
 
 Você já conhece as estruturas principais. O último passo é **traduzir com segurança** o que foi pensado em português estruturado para Python, e **ler as mensagens de erro** quando a tradução escorrega.
 
-> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 06 · Os desdobramentos** (Flagrantes e dados digitais), com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/06_os_desdobramentos.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-06--os-desdobramentos)
+> 🕵️ **No laboratório virtual (Caso Lago Feio):** este conteúdo aparece no **Capítulo 06 · Os desdobramentos** (Flagrantes e dados digitais), com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/06_os_desdobramentos.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-06--os-desdobramentos)
 
 <div align="center">
 

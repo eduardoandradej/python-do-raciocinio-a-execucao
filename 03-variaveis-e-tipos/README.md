@@ -184,7 +184,7 @@ Atenção ao `True`: `bool("False")` dá `True`, porque **qualquer texto não va
 
 Temos dados com tipos. O próximo passo é **fazer algo com eles**: somar, subtrair, calcular percentuais e, principalmente, **comparar**. É a comparação que vai permitir ao programa tomar decisões.
 
-> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 01 · A ocorrência**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/01_a_ocorrencia.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-01--a-ocorrência)
+> 🕵️ **No laboratório virtual (Caso Lago Feio):** este conteúdo aparece no **Capítulo 01 · A ocorrência**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/01_a_ocorrencia.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-01--a-ocorrência)
 
 <div align="center">
 

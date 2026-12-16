@@ -333,7 +333,7 @@ O terminal continua sendo o laboratório desta aula: ele mostra o ciclo completo
 
 Hora de praticar sozinho: os [🏋️ exercícios da Parte 2](../exercicios/PARTE_2.md) cobrem repetição, listas, tuplas e dicionários, com gabaritos executáveis.
 
-> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 08 · Revisando os registros**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/08_revisando_os_registros.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-08--revisando-os-registros)
+> 🕵️ **No laboratório virtual (Caso Lago Feio):** este conteúdo aparece no **Capítulo 08 · Revisando os registros**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/08_revisando_os_registros.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-08--revisando-os-registros)
 
 <div align="center">
 

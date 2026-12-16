@@ -400,7 +400,7 @@ Resposta: `5 3 2` (linha 2, coluna 0; 3 linhas; 2 colunas).
 
 Na lista de notas, o **nome** do participante e a **nota** ficaram em listas separadas (`nomes` e `notas`), ligados só pela posição. E se quisermos manter **nome e nota juntos**, num pacote que não se desfaz? É o papel da **tupla**.
 
-> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 04 · Os primeiros registros**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/04_os_primeiros_registros.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-04--os-primeiros-registros)
+> 🕵️ **No laboratório virtual (Caso Lago Feio):** este conteúdo aparece no **Capítulo 04 · Os primeiros registros**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/04_os_primeiros_registros.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-04--os-primeiros-registros)
 
 <div align="center">
 

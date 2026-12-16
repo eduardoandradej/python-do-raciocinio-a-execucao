@@ -125,7 +125,7 @@ Dentro do prazo? True
 
 `True` e `False` são respostas, mas uma resposta sozinha não faz nada. **O que o programa deve fazer quando a resposta é `True`? E quando é `False`?** Esse é o coração da aula.
 
-> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 01 · A ocorrência**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/01_a_ocorrencia.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-01--a-ocorrência)
+> 🕵️ **No laboratório virtual (Caso Lago Feio):** este conteúdo aparece no **Capítulo 01 · A ocorrência**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/01_a_ocorrencia.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-01--a-ocorrência)
 
 <div align="center">
 

@@ -28,7 +28,7 @@ p = []
 mapa = "\n".join(f"| [{i:02d}]({ancora(i)}) | {c[1]} | {c[2]} | {mods_links(c[3])} | [![Open in Colab]({BADGE})]({URL(c[0])}) |" for i, c in enumerate(CAPS))
 p.append(f"""<div align="center">
 
-# 🕵️ Caso Rio Morto · laboratório virtual no Colab
+# 🕵️ Caso Lago Feio · laboratório virtual no Colab
 
 **Python: Do Raciocínio à Execução** · uma só história, do registro ao conhecimento
 
@@ -38,11 +38,11 @@ p.append(f"""<div align="center">
 
 </div>
 
-> ⚖️ **Material complementar, independente e não oficial.** História **inteiramente fictícia**: Rio Morto, o Vereador X, as unidades, os identificadores e todos os dados foram inventados; resultados de exames digitais e de inteligência são **conjuntos sintéticos**. Os programas organizam, conferem, contam e comparam registros. **Não** indicam autoria, suspeição ou culpabilidade, **não** avaliam a validade jurídica de atos e **não** substituem análise pericial, investigativa ou jurídica. Veja o [aviso de independência](../DISCLAIMER.md).
+> ⚖️ **Material complementar, independente e não oficial.** História **inteiramente fictícia**: Lago Feio, o Prefeito X, as unidades, os identificadores e todos os dados foram inventados; resultados de exames digitais e de inteligência são **conjuntos sintéticos**. Os programas organizam, conferem, contam e comparam registros. **Não** indicam autoria, suspeição ou culpabilidade, **não** avaliam a validade jurídica de atos e **não** substituem análise pericial, investigativa ou jurídica. Veja o [aviso de independência](../DISCLAIMER.md).
 
 ## 🎬 A história
 
-Segunda-feira, 16/03/2026, 07:40. A **Delegacia Fictícia de Rio Morto (DFRM)** recebe a comunicação de que o **Vereador X**, do município fictício de **Rio Morto**, foi encontrado sem vida em uma área rural, com indícios de morte violenta. Plantão, Investigação, Inteligência, Operações, Criminalística, Papiloscopia e Medicina Legal passam a produzir **registros**: documentos, vestígios, termos, apreensões, autos de prisão em flagrante, relatórios digitais.
+Quarta-feira, 14/10/2026, 06:10. A **Delegacia Fictícia de Lago Feio (DFLF)** recebe a comunicação de que o **Prefeito X**, do município fictício de **Lago Feio**, foi encontrado sem vida na ciclovia da **Avenida Beira-Lago**, logo no início da manhã, com indícios de morte violenta. Plantão, Investigação, Inteligência, Operações, Criminalística, Papiloscopia e Medicina Legal passam a produzir **registros**: documentos, vestígios, termos, apreensões, autos de prisão em flagrante, relatórios digitais.
 
 A cada capítulo a história avança **e** um novo conceito de Python aparece, exatamente o do módulo que você estudou no GitHub. A necessidade vem antes do comando: primeiro o problema da equipe, depois a estrutura que o resolve.
 
@@ -163,7 +163,7 @@ flowchart LR
 
 ## 🔐 Identificadores do caso
 
-`RO-0147/2026-DFRM` · `IP-0062/2026-DFRM` · vestígios `VST-01…06` · termos `DEP-01…04` · Operação Serra Velha · lacres `LC-1001…1005` · autos `APF-0031/2026` a `APF-0033/2026` · dispositivos `CEL-001…003` · procedimentos `PROC-001…006` · laudos `LAU-CRIM`, `LAU-ML`, `LAU-PAP`. Os dados do capítulo 10 também estão em [`dados/caso_rio_morto.json`](dados/caso_rio_morto.json).
+`RO-0147/2026-DFLF` · `IP-0062/2026-DFLF` · vestígios `VST-01…06` · termos `DEP-01…04` · Operação Serra Velha · lacres `LC-1001…1005` · autos `APF-0031/2026` a `APF-0033/2026` · dispositivos `CEL-001…003` · procedimentos `PROC-001…006` · laudos `LAU-CRIM`, `LAU-ML`, `LAU-PAP`. Os dados do capítulo 10 também estão em [`dados/caso_lago_feio.json`](dados/caso_lago_feio.json).
 
 ## ⚖️ Limites
 
@@ -199,7 +199,7 @@ with open("colab/README.md", "w", encoding="utf-8") as f:
 print("gerado: colab/README.md")
 
 # ---------------------------------------------------------------- gabarito
-g = ["# 🔑 Gabarito · Caso Rio Morto\n\n[🕵️ Caso Rio Morto](README.md) · [🏠 Início](../README.md)\n\n"
+g = ["# 🔑 Gabarito · Caso Lago Feio\n\n[🕵️ Caso Lago Feio](README.md) · [🏠 Início](../README.md)\n\n"
      "> Tente **antes** de consultar. As respostas também são verificadas automaticamente dentro de cada notebook.\n"]
 for i, c in enumerate(CAPS):
     itens = G.get(f"colab/{c[0]}.ipynb", [])

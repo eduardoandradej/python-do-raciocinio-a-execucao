@@ -1,4 +1,4 @@
-# Trilha única do laboratório virtual: o Caso Rio Morto, em 11 capítulos contínuos.
+# Trilha única do laboratório virtual: o Caso Lago Feio, em 11 capítulos contínuos.
 # Cada capítulo continua a história do anterior e ensina o conceito do módulo correspondente no GitHub.
 import textwrap
 from nb import NB, REPO, COLAB
@@ -23,18 +23,18 @@ NOMES_MOD = {"00": "Boas-vindas", "01": "Universo computacional", "02": "Ambient
              "05": "Lógica e condicionais", "06": "Aplicações práticas", "07": "Dados e IA", "08": "Próximos passos", "09": "Repetição",
              "10": "Listas", "11": "Tuplas", "12": "Dicionários", "13": "Do português ao Python"}
 
-AVISO = ("> ⚖️ **História inteiramente fictícia.** Rio Morto, o Vereador X, as unidades, os identificadores e todos os dados foram **inventados**. "
+AVISO = ("> ⚖️ **História inteiramente fictícia.** Lago Feio, o Prefeito X, as unidades, os identificadores e todos os dados foram **inventados**. "
          "Os programas **organizam, conferem, contam e comparam** registros: não indicam autoria, suspeição ou culpabilidade, não avaliam a validade jurídica de atos "
          "e não substituem análise pericial, investigativa ou jurídica.")
 
 ATE_AQUI = [
     "",
-    "Na segunda-feira, 16/03/2026, às 07:40, a Delegacia Fictícia de Rio Morto (DFRM) recebeu a comunicação: o **Vereador X** foi encontrado sem vida numa área rural. Abrimos o caso.",
-    "O plantão registrou o **RO-0147/2026-DFRM** em variáveis com o tipo certo e calculou os primeiros intervalos de tempo.",
-    "O plantão conferiu os campos mínimos e as requisições, e o **IP-0062/2026-DFRM** foi instaurado, com prazo acompanhado por condicionais.",
+    "Na quarta-feira, 14/10/2026, às 06:10, a Delegacia Fictícia de Lago Feio (DFLF) recebeu a comunicação: o **Prefeito X** foi encontrado sem vida na ciclovia da Avenida Beira-Lago. Abrimos o caso.",
+    "O plantão registrou o **RO-0147/2026-DFLF** em variáveis com o tipo certo e calculou os primeiros intervalos de tempo.",
+    "O plantão conferiu os campos mínimos e as requisições, e o **IP-0062/2026-DFLF** foi instaurado, com prazo acompanhado por condicionais.",
     "Equipes chegaram ao local, os vestígios foram numerados de VST-01 a VST-06 e as horas de trabalho foram somadas com repetição.",
     "A Investigação organizou numa **lista** os materiais encaminhados a exame e os documentos produzidos.",
-    "A Inteligência montou a **linha do tempo** da agenda pública do domingo com tuplas, e os termos de declaração foram formalizados.",
+    "A Inteligência montou a **linha do tempo** da agenda pública da véspera com tuplas, e os termos de declaração foram formalizados. Na sexta-feira, 16/10, um homem foi preso; o que ele declarou é um **registro**, não uma conclusão.",
     "A **Operação Serra Velha** gerou apreensões, consolidadas e conferidas com **dicionários**; os documentos do inquérito foram contados por categoria.",
     "Os autos de prisão em flagrante e os relatórios de dados digitais foram organizados como **listas de dicionários**.",
     "Todo o material foi **revisado**: algoritmos em português viraram Python e erros de registro foram lidos e corrigidos.",
@@ -52,7 +52,7 @@ def _nav(i):
 
 def cap(i, historia, problema):
     arq, titulo, conceito, mods, grupo = CAPS[i]
-    n = NB(f"🕵️ Capítulo {i:02d} · {titulo}", f"Caso Rio Morto · {conceito}",
+    n = NB(f"🕵️ Capítulo {i:02d} · {titulo}", f"Caso Lago Feio · {conceito}",
            refs=[(f"{m} · {NOMES_MOD[m]}", p) for m, p in mods])
     n.aprenda_de = lambda j: APRENDA[(i, j)]
     n.meta = {"i": i, "historia": textwrap.dedent(historia).strip(), "problema": problema}
@@ -90,7 +90,7 @@ def fim(n, fatos, hipoteses, lacunas, ponte):
 # ======================================================================= 00
 def c00():
     n = cap(0, """
-    Segunda-feira, 16/03/2026, 07:40. A **Delegacia Fictícia de Rio Morto (DFRM)** recebe a comunicação de que o **Vereador X**, do município fictício de **Rio Morto**, foi encontrado sem vida em uma área rural, com indícios de morte violenta. A autoridade policial de plantão determina as providências iniciais; Criminalística, Papiloscopia e Medicina Legal são acionadas.
+    Quarta-feira, 14/10/2026, 06:10. A **Delegacia Fictícia de Lago Feio (DFLF)** recebe a comunicação de que o **Prefeito X**, do município fictício de **Lago Feio**, foi encontrado sem vida na ciclovia da **Avenida Beira-Lago**, logo no início da manhã, com indícios de morte violenta. A autoridade policial de plantão determina as providências iniciais; Criminalística, Papiloscopia e Medicina Legal são acionadas.
 
     Nos dias seguintes chegam documentos, depoimentos, vestígios, relatórios de inteligência e dados digitais. Uma operação gera apreensões e autos de prisão em flagrante, cuja eventual relação com a morte **permanece objeto de investigação**. Todas as equipes passam a ter a mesma necessidade: **organizar, conferir, processar e interpretar dados**. É aí que entra o Python.
     """, "Como acompanhar esta história no laboratório, sem instalar nada?")
@@ -105,12 +105,12 @@ def c00():
     """)
     n.visual('ver_fluxo(["GitHub: compreender o conceito", "Colab: observar o comportamento", "Ubuntu: escrever e executar"], "Os três ambientes")', "Os três ambientes")
     n.secao("▶️ Primeira execução", "Clique na célula e pressione `Ctrl+Enter` (ou ▶️).")
-    n.code('''print("Caso Rio Morto: laboratório pronto.")
+    n.code('''print("Caso Lago Feio: laboratório pronto.")
 print("Programar é transformar raciocínio em instruções.")''')
     n.secao("🧪 Formulários: valores que você muda sem digitar código", """
     Campos, listas e controles deslizantes aparecem à direita de algumas células. Mude e execute de novo: o código é o mesmo, o resultado muda. No terminal, isso seria `input()`.
     """)
-    n.code('''unidade = "Delegacia Fictícia de Rio Morto (DFRM)" #@param ["Delegacia Fictícia de Rio Morto (DFRM)", "Seção Fictícia de Criminalística", "Posto Fictício de Medicina Legal"]
+    n.code('''unidade = "Delegacia Fictícia de Lago Feio (DFLF)" #@param ["Delegacia Fictícia de Lago Feio (DFLF)", "Seção Fictícia de Criminalística", "Posto Fictício de Medicina Legal"]
 equipes_acionadas = 5 #@param {type:"slider", min:1, max:10}
 local_preservado = True #@param {type:"boolean"}
 
@@ -133,19 +133,19 @@ print(faltam)''', pagina=True)
     n.secao("👥 Trabalho em grupo (opcional)", """
     Todos trabalham sobre **a mesma** história. Cada grupo assume uma perspectiva (vale escolher uma diferente da sua carreira): Delegacia e plantão · Investigação · Inteligência · Operações · Criminalística · Medicina Legal · Papiloscopia · Dados digitais · Análise de dados e gestão. No capítulo 10, os resultados de todos são consolidados.
     """)
-    fim(n, "comunicação às 07:40 de 16/03/2026; equipes acionadas", "nenhuma ainda", "praticamente tudo: o caso está começando",
+    fim(n, "comunicação às 06:10 de 14/10/2026; equipes acionadas", "nenhuma ainda", "praticamente tudo: o caso está começando",
         "dados não nascem prontos: eles são **produzidos** pelo trabalho das equipes, registro a registro.")
     return n
 
 # ======================================================================= 01
 def c01():
     n = cap(1, """
-    O plantão abre o **RO-0147/2026-DFRM**. Há poucos dados: município, natureza inicial, quantidade de vítimas. A identificação formal ainda depende da Papiloscopia. A equipe também anota horários para calcular intervalos.
+    O plantão abre o **RO-0147/2026-DFLF**. Há poucos dados: município, natureza inicial, quantidade de vítimas. A identificação formal ainda depende da Papiloscopia. A equipe também anota horários para calcular intervalos.
     """, "Como representar as primeiras informações em um programa, cada uma com o tipo certo?")
     n.secao("🧩 Atividade 1 · O registro inicial")
     n.previsao("Qual é o **tipo** de `vitimas`?", "type(vitimas).__name__", "Contagem de pessoas é número inteiro: int.")
-    n.code('''registro = "RO-0147/2026-DFRM"
-municipio = "Rio Morto"
+    n.code('''registro = "RO-0147/2026-DFLF"
+municipio = "Lago Feio"
 natureza = "Homicídio"
 vitimas = 1
 identificacao_confirmada = False
@@ -180,26 +180,26 @@ else:
     n.md("A célula abaixo junta texto com número **sem converter**. Execute e leia a última linha do erro.")
     n.code('''print("Equipes acionadas: " + 5)   # TypeError: texto + número''', erro=True)
     n.secao("🧩 Atividade 3 · Intervalos de tempo com operadores", """
-    A comunicação chegou às **07:40** e a Criminalística chegou ao local às **09:10**. Para calcular o intervalo, convertemos tudo para minutos.
+    A comunicação chegou às **06:10** e a Criminalística chegou ao local às **07:40**. Para calcular o intervalo, convertemos tudo para minutos.
 
     | Operador | Significado | Exemplo |
     |---|---|---|
-    | `+ - * /` | soma, subtração, multiplicação, divisão | `9 * 60 + 10` = 550 |
+    | `+ - * /` | soma, subtração, multiplicação, divisão | `7 * 60 + 40` = 460 |
     | `//` | divisão inteira (quantas horas cheias) | `90 // 60` = 1 |
     | `%` | resto (minutos que sobram) | `90 % 60` = 30 |
     """)
     n.previsao("Quantos minutos **sobram** além da hora cheia? (`intervalo % 60`)", "intervalo % 60", "90 minutos = 1 hora e 30 minutos.")
-    n.code('''comunicacao = 7 * 60 + 40      # 07:40 em minutos
-chegada_pericia = 9 * 60 + 10  # 09:10 em minutos
+    n.code('''comunicacao = 6 * 60 + 10      # 06:10 em minutos
+chegada_pericia = 7 * 60 + 40  # 07:40 em minutos
 
 intervalo = chegada_pericia - comunicacao
 print("Intervalo:", intervalo, "minutos")
 print("=", intervalo // 60, "hora(s) e", intervalo % 60, "minuto(s)")''', pagina=True)
     n.conferencia()
     n.code('''#@title 🧪 Experimentar: outro horário de chegada
-hora = 9 #@param {type:"slider", min:8, max:12}
-minuto = 10 #@param {type:"slider", min:0, max:59}
-intervalo = (hora * 60 + minuto) - (7 * 60 + 40)
+hora = 7 #@param {type:"slider", min:7, max:11}
+minuto = 40 #@param {type:"slider", min:0, max:59}
+intervalo = (hora * 60 + minuto) - (6 * 60 + 10)
 print(f"Chegada às {hora:02d}:{minuto:02d} -> {intervalo // 60} h {intervalo % 60} min depois da comunicação")''')
     n.secao("🧩 Atividade 4 · Comparar e combinar", """
     Comparações (`==`, `!=`, `>`, `<`, `>=`, `<=`) dão `True` ou `False`. `and`, `or` e `not` combinam esses resultados.
@@ -217,14 +217,14 @@ print("Identificação pendente?", not False)''', pagina=True)
     n.construir("Calcule o **percentual de campos preenchidos** do RO (9 de 12), com uma casa decimal, e guarde em `resultado`.",
                 'campos_preenchidos = 9\ncampos_obrigatorios = 12\nresultado = None   # 🛠️ preenchidos / obrigatórios * 100, com round(..., 1)\nprint(resultado)',
                 "75.0", "Divida, multiplique por 100 e use round(..., 1).")
-    fim(n, "RO-0147/2026-DFRM; comunicação 07:40; perícia no local às 09:10; 9 de 12 campos", "—", "identificação formal; 3 campos do RO",
+    fim(n, "RO-0147/2026-DFLF; comunicação 06:10; perícia no local às 07:40; 9 de 12 campos", "—", "identificação formal; 3 campos do RO",
         "tipo errado é o erro de **qualidade de dados** mais comum: número guardado como texto não soma.")
     return n
 
 # ======================================================================= 02
 def c02():
     n = cap(2, """
-    Antes de encaminhar o RO, o plantão confere campos mínimos e requisições. No mesmo dia é instaurado o **IP-0062/2026-DFRM**, e a Papiloscopia informa o andamento da identificação formal.
+    Antes de encaminhar o RO, o plantão confere campos mínimos e requisições. No mesmo dia é instaurado o **IP-0062/2026-DFLF**, e a Papiloscopia informa o andamento da identificação formal.
     """, "Que providências administrativas ainda faltam, a partir das condições registradas?")
     n.secao("🧩 Atividade 1 · O registro está completo?")
     n.code('''campos_preenchidos = 9 #@param {type:"slider", min:0, max:12}
@@ -278,7 +278,7 @@ print(mensagem)''')
     n.md("> 💡 A ordem dos testes importa: o Python executa **só o primeiro** bloco verdadeiro.")
     n.construir("A Medicina Legal já **realizou** o exame, mas o laudo **não foi emitido**. Guarde em `resultado` `\"concluída\"` (laudo emitido), `\"em andamento\"` (exame feito, laudo não) ou `\"aguardando\"` (demais casos).",
                 'exame_realizado = True\nlaudo_emitido = False\nresultado = None   # 🛠️ if / elif / else\nprint(resultado)', '"em andamento"', "Teste primeiro laudo_emitido, depois exame_realizado.")
-    fim(n, "IP-0062/2026-DFRM instaurado; requisição à ML pendente; impressões coletadas", "—", "confronto papiloscópico; laudo da ML",
+    fim(n, "IP-0062/2026-DFLF instaurado; requisição à ML pendente; impressões coletadas", "—", "confronto papiloscópico; laudo da ML",
         "regras `if` são **regras de validação**: todo sistema de registro tem dezenas delas na entrada de dados.")
     return n
 
@@ -398,7 +398,9 @@ print("Pendentes:", pendentes, "de", len(situacao_requisicoes))''', pagina=True)
 # ======================================================================= 05
 def c05():
     n = cap(5, """
-    A Inteligência organiza **registros temporais previamente documentados**: a **agenda pública** do Vereador X no domingo, 15/03, divulgada pela Câmara Municipal fictícia. Os locais aparecem só como pontos simbólicos. Ao mesmo tempo, a Investigação formaliza os **termos de declaração**.
+    A Inteligência organiza **registros temporais previamente documentados**: a **agenda pública** do Prefeito X na véspera, terça-feira, 13/10, divulgada pela Prefeitura Municipal fictícia. Os locais aparecem só como pontos simbólicos. Ao mesmo tempo, a Investigação formaliza os **termos de declaração**.
+
+    Na sexta-feira, 16/10, dois dias depois do fato, um homem é preso. No **termo de interrogatório**, ele declara ter efetuado os disparos, alegando antigas desavenças, e a prisão preventiva é decretada pela autoridade judicial competente. Para o laboratório, isso entra como **registro documentado de uma declaração**: não dispensa laudos, confrontos e a avaliação das demais provas, e nenhum programa daqui conclui autoria.
 
     > Fonte fictícia e pública. Nada aqui envolve monitoramento de pessoas ou localização de aparelhos.
     """, "Como organizar registros fixos (horário e local andam juntos) em ordem cronológica?")
@@ -431,28 +433,28 @@ ver_trajeto(registros, {"Ponto A": (1, 1), "Ponto B": (4, 3), "Ponto C": (7, 2),
     n.code('''linha_do_tempo = registros + [("19:00", "Ponto E")]   # último compromisso público conhecido
 for horario, local in linha_do_tempo:
     print(horario, "| agenda pública |", local)
-print("16/03 07:40 | comunicação à DFRM")''', pagina=True)
-    n.visual('ver_linha_do_tempo([(h, l, "agenda pública 15/03") for h, l in linha_do_tempo] + [("07:40", "comunicação à DFRM (16/03)", "RO-0147")], "Linha do tempo (fictícia)")', "Linha do tempo")
+print("14/10 06:10 | comunicação à DFLF")''', pagina=True)
+    n.visual('ver_linha_do_tempo([(h, l, "agenda pública 13/10") for h, l in linha_do_tempo] + [("06:10", "comunicação à DFLF (14/10)", "RO-0147")], "Linha do tempo (fictícia)")', "Linha do tempo")
     n.md("> ⚠️ A linha do tempo mostra **o que está documentado**. O intervalo entre o último compromisso e a comunicação é uma **lacuna**: os dados não dizem o que aconteceu nele.")
     n.secao("🧩 Atividade 3 · Os termos de declaração")
-    n.previsao("Quantos termos foram formalizados em `17/03/2026`?", "em_17", "Conte as tuplas com a data na posição 1.")
+    n.previsao("Quantos termos foram formalizados em `15/10/2026`?", "em_15", "Conte as tuplas com a data na posição 1.")
     n.code('''depoimentos = [
-    ("DEP-01", "16/03/2026", "T-01 testemunha"),
-    ("DEP-02", "17/03/2026", "T-02 testemunha"),
-    ("DEP-03", "17/03/2026", "T-03 familiar"),
-    ("DEP-04", "18/03/2026", "T-04 assessor"),
+    ("DEP-01", "14/10/2026", "T-01 testemunha"),
+    ("DEP-02", "15/10/2026", "T-02 testemunha"),
+    ("DEP-03", "15/10/2026", "T-03 familiar"),
+    ("DEP-04", "16/10/2026", "T-04 assessor"),
 ]
-em_17 = 0
+em_15 = 0
 for ident, data, condicao in depoimentos:
     print(ident, "|", data, "|", condicao)
-    if data == "17/03/2026":
-        em_17 += 1
-print("Termos em 17/03:", em_17)''', pagina=True)
+    if data == "15/10/2026":
+        em_15 += 1
+print("Termos em 15/10:", em_15)''', pagina=True)
     n.conferencia()
     n.construir("Acrescente a uma cópia os registros `(\"16:45\", \"Ponto F\")` e `(\"07:10\", \"Ponto G\")` e guarde em `resultado` a lista **em ordem cronológica** (`sorted`).",
                 'novos = list(registros)\n# 🛠️ novos.append(...) duas vezes\nresultado = None   # 🛠️ sorted(novos)\nprint(resultado)',
                 '[("07:10", "Ponto G"), ("08:00", "Ponto A"), ("09:30", "Ponto B"), ("11:20", "Ponto C"), ("14:10", "Ponto D"), ("16:45", "Ponto F")]', "sorted() ordena as tuplas pelo horário.")
-    fim(n, "agenda pública de 15/03 (08:00 a 19:00); 4 termos de declaração", "a sequência do restante do dia", "das 19:00 de 15/03 às 07:40 de 16/03",
+    fim(n, "agenda pública de 13/10 (08:00 a 19:00); 4 termos de declaração; termo de interrogatório de 16/10 (declaração do preso); prisão preventiva decretada", "a sequência do restante do dia; se a declaração se confirma diante de laudos e demais provas", "das 19:00 de 13/10 às 06:10 de 14/10; laudos ainda não concluídos",
         "ordenar eventos no tempo é a base da **análise temporal**; tuplas são **registros estruturados**.")
     return n
 
@@ -512,7 +514,7 @@ for documento in documentos:
         contagem[documento] = 1
     print("leu", documento, "->", contagem)''', pagina=True)
     n.conferencia()
-    n.visual('ver_barras(contagem, "Documentos do IP-0062/2026-DFRM por categoria", "documentos")', "Gráfico")
+    n.visual('ver_barras(contagem, "Documentos do IP-0062/2026-DFLF por categoria", "documentos")', "Gráfico")
     n.secao("🧩 Atividade 3 · Conferir o auto com o depósito", """
     Cada categoria foi lacrada (`LC-1001` a `LC-1005`). O depósito registrou o que recebeu. Comparar os dois dicionários mostra o que **confere**, o que **diverge** e o que **falta**.
     """)
@@ -624,7 +626,7 @@ for registro in redes_sociais:
         print(registro["id"], registro["categoria"])''', pagina=True)
     n.md("> 🧠 Mais de mil mensagens **não** significam mais informação relevante. Quantidade é volume; relevância depende de **análise profissional e de contexto**.")
     n.secao("🧩 Atividade 4 · A tabela de eventos do relatório e a agenda", """
-    O relatório do **CEL-001** traz uma tabela sintética de eventos de 15/03, com contatos codificados. Vamos contar por contato, ordenar no tempo e comparar horários com a agenda pública do capítulo 05.
+    O relatório do **CEL-001** traz uma tabela sintética de eventos de 13/10, com contatos codificados. Vamos contar por contato, ordenar no tempo e comparar horários com a agenda pública do capítulo 05.
     """)
     n.code('''eventos = [
     ("21:05", "mensagem enviada", "C-07"), ("18:40", "chamada recebida", "C-02"),
@@ -643,7 +645,7 @@ agenda = ["08:00", "09:30", "11:20", "14:10", "19:00"]
 for hora, tipo_evento, contato in eventos:
     if hora in agenda:
         print("Mesmo horário na agenda e no relatório:", hora, "-> marcar para revisão humana")''', pagina=True)
-    n.visual('ver_linha_do_tempo([(h, t, c) for h, t, c in sorted(eventos)], "Eventos do relatório (15/03), em ordem")', "Linha do tempo")
+    n.visual('ver_linha_do_tempo([(h, t, c) for h, t, c in sorted(eventos)], "Eventos do relatório (13/10), em ordem")', "Linha do tempo")
     n.md("> ⚠️ **Coincidência entre registros não comprova autoria, presença ou culpabilidade.** Contar eventos mostra frequência, não significado.")
     n.construir("Acrescente a uma cópia o dispositivo `{\"dispositivo\": \"CEL-004\", \"mensagens\": 150, \"imagens\": 40, \"videos\": 5}` e guarde em `resultado` a tupla `(mensagens, imagens, videos)` recalculada.",
                 'copia = list(dados_digitais)\n# 🛠️ inclua o CEL-004 e acumule os três totais\nresultado = None\nprint(resultado)', "(1260, 330, 52)", "Três acumuladores, como acima.")
@@ -739,7 +741,7 @@ print(resultado)''', "2", "320 e 580 passam de 300.")
 # ======================================================================= 09
 def c09():
     n = cap(9, """
-    Sexta-feira, 20/03/2026. Enquanto o IP-0062/2026-DFRM avança, a **rotina** da delegacia não para: plantão, cartório, investigação, operações, perícia e gestão produzem registros nas **24 horas**. Na mesma noite, o laudo papiloscópico **LAU-PAP-02** confirma formalmente a identificação do Vereador X. Cada grupo organiza a parte da sua área.
+    Sexta-feira, 23/10/2026. Enquanto o IP-0062/2026-DFLF avança, a **rotina** da delegacia não para: plantão, cartório, investigação, operações, perícia e gestão produzem registros nas **24 horas**. Na mesma noite, o laudo papiloscópico **LAU-PAP-02** confirma formalmente a identificação do Prefeito X. Cada grupo organiza a parte da sua área.
     """, "Como cada área transforma os próprios registros em informação útil?")
     n.code('''registros = [
     {"hora": "00:40", "setor": "Plantão",  "tipo": "RO",        "natureza": "furto",                "pendente": False},
@@ -758,7 +760,7 @@ def c09():
     {"hora": "23:20", "setor": "Plantão",  "tipo": "RO",        "natureza": "estelionato",          "pendente": False},
 ]
 print("Registros nas 24 horas:", len(registros))''', pagina=True)
-    n.visual('ver_linha_do_tempo([(r["hora"], r["tipo"] + " · " + r["natureza"], r["setor"]) for r in registros], "As 24 horas da DFRM (fictício)")', "Linha do tempo")
+    n.visual('ver_linha_do_tempo([(r["hora"], r["tipo"] + " · " + r["natureza"], r["setor"]) for r in registros], "As 24 horas da DFLF (fictício)")', "Linha do tempo")
     n.secao("🏢 Delegacia e plantão · Registros de ocorrência por natureza")
     n.previsao("Quantos registros do tipo `RO`?", "total_ro", "Conte os registros com tipo 'RO'.")
     n.code('''total_ro = 0
@@ -833,7 +835,7 @@ for i in range(len(bens)):
         if valor == "":
             print("Registro", i + 1, "-> campo vazio:", campo)''', pagina=True)
     n.secao("📄 Mandados · Situação administrativa por unidade", "> Apenas o controle do expediente (recebido, cumprido, devolvido).")
-    n.code('''mandados = [("DFRM", "cumprido"), ("DP Vale Seco", "recebido"), ("DFRM", "recebido"), ("DFRM", "cumprido")]
+    n.code('''mandados = [("DFLF", "cumprido"), ("DP Vale Seco", "recebido"), ("DFLF", "recebido"), ("DFLF", "cumprido")]
 resumo = {}
 for unidade, situacao in mandados:
     if unidade not in resumo:
@@ -869,7 +871,7 @@ dados_digitais = [
     {"dispositivo": "CEL-003", "mensagens": 210, "imagens": 65, "videos": 7},
 ]
 procedimentos = [
-    {"id": "PROC-001", "tipo": "Inquérito", "situacao": "Em andamento"},   # IP-0062/2026-DFRM
+    {"id": "PROC-001", "tipo": "Inquérito", "situacao": "Em andamento"},   # IP-0062/2026-DFLF
     {"id": "PROC-002", "tipo": "Flagrante", "situacao": "Formalizado"},    # APF-0031/2026
     {"id": "PROC-003", "tipo": "Flagrante", "situacao": "Formalizado"},    # APF-0032/2026
     {"id": "PROC-004", "tipo": "Flagrante", "situacao": "Formalizado"},    # APF-0033/2026
@@ -964,7 +966,7 @@ pendencias = 0
 for f in flagrantes:
     pendencias += f["documentos_pendentes"]
 
-print("RELATÓRIO DE SITUAÇÃO · IP-0062/2026-DFRM (fictício)")
+print("RELATÓRIO DE SITUAÇÃO · IP-0062/2026-DFLF (fictício)")
 print("-" * 52)
 print("Documentos:", len(documentos), contagem)
 print("Laudos concluídos:", laudos_concluidos, "de", len(laudos), f"({percentual_laudos} %)")
@@ -1025,7 +1027,7 @@ except NameError:
 
 # ======================================================================= gabarito do desafio
 def gabarito():
-    n = NB("🔑 Gabarito comentado · Desafio integrador", "Caso Rio Morto · capítulo 10", selo="🔑 Gabarito")
+    n = NB("🔑 Gabarito comentado · Desafio integrador", "Caso Lago Feio · capítulo 10", selo="🔑 Gabarito")
     n.md(AVISO + "\n\n> Notebook **autocontido**: começa com os registros do caso e as novidades do desafio.")
     n.code(DADOS_CASO + "\n\n# Novidades do desafio\n" + NOVIDADES)
     n.md("### Desafios 1 a 6 · atualizar\n\nAtualizar é **acrescentar** (`append`), **somar numa chave** (`get(k, 0) + v`) ou **trocar um valor** achado com `for` + `if`.")
@@ -1113,7 +1115,7 @@ for f in flagrantes:
     pendencias += f["documentos_pendentes"]
 
 print("=" * 52)
-print("RELATÓRIO CONSOLIDADO · IP-0062/2026-DFRM (fictício)")
+print("RELATÓRIO CONSOLIDADO · IP-0062/2026-DFLF (fictício)")
 print("=" * 52)
 print("Documentos:", len(documentos), contagem)
 print("Unidades apreendidas (soma de categorias):", total)

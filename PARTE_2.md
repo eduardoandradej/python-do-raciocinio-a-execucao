@@ -30,7 +30,7 @@ flowchart LR
 | [**🏋️ Exercícios da Parte 2**](exercicios/PARTE_2.md) | Consigo resolver sozinho? |
 
 
-> 🕵️ **Laboratório virtual:** pratique no Colab com uma só história, o [Caso Rio Morto](colab/README.md). Os módulos 09–13 aparecem nos capítulos 03 a 08; cada módulo indica o seu capítulo.
+> 🕵️ **Laboratório virtual:** pratique no Colab com uma só história, o [Caso Lago Feio](colab/README.md). Os módulos 09–13 aparecem nos capítulos 03 a 08; cada módulo indica o seu capítulo.
 
 ## 09 · Repetição ⭐
 

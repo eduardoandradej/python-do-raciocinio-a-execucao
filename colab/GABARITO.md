@@ -1,6 +1,6 @@
-# 🔑 Gabarito · Caso Rio Morto
+# 🔑 Gabarito · Caso Lago Feio
 
-[🕵️ Caso Rio Morto](README.md) · [🏠 Início](../README.md)
+[🕵️ Caso Lago Feio](README.md) · [🏠 Início](../README.md)
 
 > Tente **antes** de consultar. As respostas também são verificadas automaticamente dentro de cada notebook.
 

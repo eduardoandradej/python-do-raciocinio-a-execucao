@@ -1,6 +1,6 @@
-# ✅ Validação do laboratório virtual (Caso Rio Morto)
+# ✅ Validação do laboratório virtual (Caso Lago Feio)
 
-[🕵️ Caso Rio Morto](README.md) · [🏠 Início](../README.md)
+[🕵️ Caso Lago Feio](README.md) · [🏠 Início](../README.md)
 
 Este documento separa o que **foi testado** do que **não foi**. Vale para os 11 capítulos (`colab/00_…` a `colab/10_…`), o notebook `gabarito_desafio_integrador.ipynb` e as páginas `colab/README.md` e `colab/GABARITO.md`.
 

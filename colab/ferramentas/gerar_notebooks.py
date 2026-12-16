@@ -13,7 +13,7 @@ ns = {}
 exec(DADOS_CASO, ns)
 dados = {k: ns[k] for k in ["documentos", "materiais", "registros", "apreensoes", "flagrantes", "dados_digitais", "procedimentos", "laudos"]}
 os.makedirs("colab/dados", exist_ok=True)
-with open("colab/dados/caso_rio_morto.json", "w", encoding="utf-8") as f:
+with open("colab/dados/caso_lago_feio.json", "w", encoding="utf-8") as f:
     json.dump(dados, f, ensure_ascii=False, indent=2)
     f.write("\n")
-print("gerado: colab/dados/caso_rio_morto.json")
+print("gerado: colab/dados/caso_lago_feio.json")

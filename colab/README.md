@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🕵️ Caso Rio Morto · laboratório virtual no Colab
+# 🕵️ Caso Lago Feio · laboratório virtual no Colab
 
 **Python: Do Raciocínio à Execução** · uma só história, do registro ao conhecimento
 
@@ -10,11 +10,11 @@
 
 </div>
 
-> ⚖️ **Material complementar, independente e não oficial.** História **inteiramente fictícia**: Rio Morto, o Vereador X, as unidades, os identificadores e todos os dados foram inventados; resultados de exames digitais e de inteligência são **conjuntos sintéticos**. Os programas organizam, conferem, contam e comparam registros. **Não** indicam autoria, suspeição ou culpabilidade, **não** avaliam a validade jurídica de atos e **não** substituem análise pericial, investigativa ou jurídica. Veja o [aviso de independência](../DISCLAIMER.md).
+> ⚖️ **Material complementar, independente e não oficial.** História **inteiramente fictícia**: Lago Feio, o Prefeito X, as unidades, os identificadores e todos os dados foram inventados; resultados de exames digitais e de inteligência são **conjuntos sintéticos**. Os programas organizam, conferem, contam e comparam registros. **Não** indicam autoria, suspeição ou culpabilidade, **não** avaliam a validade jurídica de atos e **não** substituem análise pericial, investigativa ou jurídica. Veja o [aviso de independência](../DISCLAIMER.md).
 
 ## 🎬 A história
 
-Segunda-feira, 16/03/2026, 07:40. A **Delegacia Fictícia de Rio Morto (DFRM)** recebe a comunicação de que o **Vereador X**, do município fictício de **Rio Morto**, foi encontrado sem vida em uma área rural, com indícios de morte violenta. Plantão, Investigação, Inteligência, Operações, Criminalística, Papiloscopia e Medicina Legal passam a produzir **registros**: documentos, vestígios, termos, apreensões, autos de prisão em flagrante, relatórios digitais.
+Quarta-feira, 14/10/2026, 06:10. A **Delegacia Fictícia de Lago Feio (DFLF)** recebe a comunicação de que o **Prefeito X**, do município fictício de **Lago Feio**, foi encontrado sem vida na ciclovia da **Avenida Beira-Lago**, logo no início da manhã, com indícios de morte violenta. Plantão, Investigação, Inteligência, Operações, Criminalística, Papiloscopia e Medicina Legal passam a produzir **registros**: documentos, vestígios, termos, apreensões, autos de prisão em flagrante, relatórios digitais.
 
 A cada capítulo a história avança **e** um novo conceito de Python aparece, exatamente o do módulo que você estudou no GitHub. A necessidade vem antes do comando: primeiro o problema da equipe, depois a estrutura que o resolve.
 
@@ -106,7 +106,7 @@ flowchart LR
 
 `👥 Todos os grupos` · `🐍 o laboratório, os formulários e o caso` · 📚 [00 · Boas-vindas](../00-boas-vindas/README.md) · [01 · Universo computacional](../01-universo-computacional/README.md) · [02 · Ambiente de execução](../02-ambiente-de-execucao/README.md) · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/00_a_historia_comeca.ipynb)
 
-Segunda-feira, 16/03/2026, 07:40. A **Delegacia Fictícia de Rio Morto (DFRM)** recebe a comunicação de que o **Vereador X**, do município fictício de **Rio Morto**, foi encontrado sem vida em uma área rural, com indícios de morte violenta. A autoridade policial de plantão determina as providências iniciais; Criminalística, Papiloscopia e Medicina Legal são acionadas.
+Quarta-feira, 14/10/2026, 06:10. A **Delegacia Fictícia de Lago Feio (DFLF)** recebe a comunicação de que o **Prefeito X**, do município fictício de **Lago Feio**, foi encontrado sem vida na ciclovia da **Avenida Beira-Lago**, logo no início da manhã, com indícios de morte violenta. A autoridade policial de plantão determina as providências iniciais; Criminalística, Papiloscopia e Medicina Legal são acionadas.
 
 Nos dias seguintes chegam documentos, depoimentos, vestígios, relatórios de inteligência e dados digitais. Uma operação gera apreensões e autos de prisão em flagrante, cuja eventual relação com a morte **permanece objeto de investigação**. Todas as equipes passam a ter a mesma necessidade: **organizar, conferir, processar e interpretar dados**. É aí que entra o Python.
 
@@ -177,7 +177,7 @@ print(faltam)
 
 | 🧾 Registros documentados | Hipóteses | Lacunas |
 |---|---|---|
-| comunicação às 07:40 de 16/03/2026; equipes acionadas | nenhuma ainda | praticamente tudo: o caso está começando |
+| comunicação às 06:10 de 14/10/2026; equipes acionadas | nenhuma ainda | praticamente tudo: o caso está começando |
 
 **🔗 Ponte com os dados:** dados não nascem prontos: eles são **produzidos** pelo trabalho das equipes, registro a registro.
 
@@ -187,7 +187,7 @@ print(faltam)
 
 `👥 Delegacia e plantão` · `🐍 variáveis, tipos e operadores` · 📚 [03 · Variáveis e tipos](../03-variaveis-e-tipos/README.md) · [04 · Operadores](../04-operadores/README.md) · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/01_a_ocorrencia.ipynb)
 
-O plantão abre o **RO-0147/2026-DFRM**. Há poucos dados: município, natureza inicial, quantidade de vítimas. A identificação formal ainda depende da Papiloscopia. A equipe também anota horários para calcular intervalos.
+O plantão abre o **RO-0147/2026-DFLF**. Há poucos dados: município, natureza inicial, quantidade de vítimas. A identificação formal ainda depende da Papiloscopia. A equipe também anota horários para calcular intervalos.
 
 **❓ Problema:** Como representar as primeiras informações em um programa, cada uma com o tipo certo?
 
@@ -205,8 +205,8 @@ O plantão abre o **RO-0147/2026-DFRM**. Há poucos dados: município, natureza 
 > - Que intervalo de tempo você calcula com frequência (horas, prazos, dias)?
 
 ```python
-registro = "RO-0147/2026-DFRM"
-municipio = "Rio Morto"
+registro = "RO-0147/2026-DFLF"
+municipio = "Lago Feio"
 natureza = "Homicídio"
 vitimas = 1
 identificacao_confirmada = False
@@ -222,7 +222,7 @@ print(type(identificacao_confirmada))
 <details><summary><b>▶️ Resultado</b> (preveja antes de abrir)</summary>
 
 ```text
-RO-0147/2026-DFRM | Rio Morto | Homicídio
+RO-0147/2026-DFLF | Lago Feio | Homicídio
 vítimas: 1 | identificação confirmada: False
 <class 'str'>
 <class 'int'>
@@ -235,7 +235,7 @@ vítimas: 1 | identificação confirmada: False
 
 | Trecho | O que representa |
 |---|---|
-| `"RO-0147/2026-DFRM"` | texto (`str`): vai entre aspas; serve para identificadores, nomes, descrições |
+| `"RO-0147/2026-DFLF"` | texto (`str`): vai entre aspas; serve para identificadores, nomes, descrições |
 | `1` | número inteiro (`int`): contagens, quantidades |
 | `False` | valor lógico (`bool`): só `True` ou `False`; responde perguntas sim/não |
 | `type(x)` | pergunta ao Python **qual é o tipo** do valor guardado em `x` |
@@ -250,9 +250,9 @@ vítimas: 1 | identificação confirmada: False
 
 ```python
 # guarda um texto (str) na variável registro
-registro = "RO-0147/2026-DFRM"
+registro = "RO-0147/2026-DFLF"
 # guarda um texto (str) na variável municipio
-municipio = "Rio Morto"
+municipio = "Lago Feio"
 # guarda um texto (str) na variável natureza
 natureza = "Homicídio"
 # guarda o número 1 na variável vitimas
@@ -277,8 +277,8 @@ print(type(identificacao_confirmada))
 </details>
 
 ```python
-comunicacao = 7 * 60 + 40      # 07:40 em minutos
-chegada_pericia = 9 * 60 + 10  # 09:10 em minutos
+comunicacao = 6 * 60 + 10      # 06:10 em minutos
+chegada_pericia = 7 * 60 + 40  # 07:40 em minutos
 
 intervalo = chegada_pericia - comunicacao
 print("Intervalo:", intervalo, "minutos")
@@ -298,11 +298,11 @@ Intervalo: 90 minutos
 
 | Trecho | O que representa |
 |---|---|
-| `7 * 60 + 40` | converte 07:40 em minutos desde a meia-noite; `*` vem antes de `+` |
+| `6 * 60 + 10` | converte 06:10 em minutos desde a meia-noite; `*` vem antes de `+` |
 | `chegada_pericia - comunicacao` | diferença entre dois instantes, em minutos |
 | `intervalo // 60` | **divisão inteira**: quantas horas cheias cabem no intervalo |
 | `intervalo % 60` | **resto** da divisão: os minutos que sobram |
-| `# 07:40 em minutos` | **comentário**: o Python ignora tudo depois de `#`; serve para quem lê |
+| `# 06:10 em minutos` | **comentário**: o Python ignora tudo depois de `#`; serve para quem lê |
 
 💡 **Conceito:** converter tudo para **uma mesma unidade** (minutos) antes de calcular evita erros; `//` e `%` desfazem a conversão no final.
 
@@ -311,10 +311,10 @@ Intervalo: 90 minutos
 <details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
 
 ```python
-# calcula 7 * 60 + 40 e guarda o resultado em comunicacao
-comunicacao = 7 * 60 + 40
-# calcula 9 * 60 + 10 e guarda o resultado em chegada_pericia
-chegada_pericia = 9 * 60 + 10
+# calcula 6 * 60 + 10 e guarda o resultado em comunicacao
+comunicacao = 6 * 60 + 10
+# calcula 7 * 60 + 40 e guarda o resultado em chegada_pericia
+chegada_pericia = 7 * 60 + 40
 
 # calcula chegada_pericia - comunicacao e guarda o resultado em intervalo
 intervalo = chegada_pericia - comunicacao
@@ -388,7 +388,7 @@ print("Identificação pendente?", not False)
 
 | 🧾 Registros documentados | Hipóteses | Lacunas |
 |---|---|---|
-| RO-0147/2026-DFRM; comunicação 07:40; perícia no local às 09:10; 9 de 12 campos | — | identificação formal; 3 campos do RO |
+| RO-0147/2026-DFLF; comunicação 06:10; perícia no local às 07:40; 9 de 12 campos | — | identificação formal; 3 campos do RO |
 
 **🔗 Ponte com os dados:** tipo errado é o erro de **qualidade de dados** mais comum: número guardado como texto não soma.
 
@@ -398,7 +398,7 @@ print("Identificação pendente?", not False)
 
 `👥 Delegacia e plantão` · `🐍 lógica e condicionais` · 📚 [05 · Lógica e condicionais](../05-logica-e-condicionais/README.md) · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/02_as_primeiras_providencias.ipynb)
 
-Antes de encaminhar o RO, o plantão confere campos mínimos e requisições. No mesmo dia é instaurado o **IP-0062/2026-DFRM**, e a Papiloscopia informa o andamento da identificação formal.
+Antes de encaminhar o RO, o plantão confere campos mínimos e requisições. No mesmo dia é instaurado o **IP-0062/2026-DFLF**, e a Papiloscopia informa o andamento da identificação formal.
 
 **❓ Problema:** Que providências administrativas ainda faltam, a partir das condições registradas?
 
@@ -583,7 +583,7 @@ print("Etapa:", etapa)
 
 | 🧾 Registros documentados | Hipóteses | Lacunas |
 |---|---|---|
-| IP-0062/2026-DFRM instaurado; requisição à ML pendente; impressões coletadas | — | confronto papiloscópico; laudo da ML |
+| IP-0062/2026-DFLF instaurado; requisição à ML pendente; impressões coletadas | — | confronto papiloscópico; laudo da ML |
 
 **🔗 Ponte com os dados:** regras `if` são **regras de validação**: todo sistema de registro tem dezenas delas na entrada de dados.
 
@@ -973,7 +973,9 @@ print("Pendentes:", pendentes, "de", len(situacao_requisicoes))
 
 `👥 Inteligência` · `🐍 tuplas` · 📚 [11 · Tuplas](../11-tuplas/README.md) · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/05_a_linha_do_tempo.ipynb)
 
-A Inteligência organiza **registros temporais previamente documentados**: a **agenda pública** do Vereador X no domingo, 15/03, divulgada pela Câmara Municipal fictícia. Os locais aparecem só como pontos simbólicos. Ao mesmo tempo, a Investigação formaliza os **termos de declaração**.
+A Inteligência organiza **registros temporais previamente documentados**: a **agenda pública** do Prefeito X na véspera, terça-feira, 13/10, divulgada pela Prefeitura Municipal fictícia. Os locais aparecem só como pontos simbólicos. Ao mesmo tempo, a Investigação formaliza os **termos de declaração**.
+
+Na sexta-feira, 16/10, dois dias depois do fato, um homem é preso. No **termo de interrogatório**, ele declara ter efetuado os disparos, alegando antigas desavenças, e a prisão preventiva é decretada pela autoridade judicial competente. Para o laboratório, isso entra como **registro documentado de uma declaração**: não dispensa laudos, confrontos e a avaliação das demais provas, e nenhum programa daqui conclui autoria.
 
 > Fonte fictícia e pública. Nada aqui envolve monitoramento de pessoas ou localização de aparelhos.
 
@@ -1053,7 +1055,7 @@ for horario, local in registros:
 linha_do_tempo = registros + [("19:00", "Ponto E")]   # último compromisso público conhecido
 for horario, local in linha_do_tempo:
     print(horario, "| agenda pública |", local)
-print("16/03 07:40 | comunicação à DFRM")
+print("14/10 06:10 | comunicação à DFLF")
 ```
 
 <details><summary><b>▶️ Resultado</b> (preveja antes de abrir)</summary>
@@ -1064,7 +1066,7 @@ print("16/03 07:40 | comunicação à DFRM")
 11:20 | agenda pública | Ponto C
 14:10 | agenda pública | Ponto D
 19:00 | agenda pública | Ponto E
-16/03 07:40 | comunicação à DFRM
+14/10 06:10 | comunicação à DFLF
 ```
 
 </details>
@@ -1092,34 +1094,34 @@ for horario, local in linha_do_tempo:
     # mostra na tela o texto entre aspas e o valor de horario, local
     print(horario, "| agenda pública |", local)
 # mostra um texto fixo
-print("16/03 07:40 | comunicação à DFRM")
+print("14/10 06:10 | comunicação à DFLF")
 ```
 
 </details>
 
 ```python
 depoimentos = [
-    ("DEP-01", "16/03/2026", "T-01 testemunha"),
-    ("DEP-02", "17/03/2026", "T-02 testemunha"),
-    ("DEP-03", "17/03/2026", "T-03 familiar"),
-    ("DEP-04", "18/03/2026", "T-04 assessor"),
+    ("DEP-01", "14/10/2026", "T-01 testemunha"),
+    ("DEP-02", "15/10/2026", "T-02 testemunha"),
+    ("DEP-03", "15/10/2026", "T-03 familiar"),
+    ("DEP-04", "16/10/2026", "T-04 assessor"),
 ]
-em_17 = 0
+em_15 = 0
 for ident, data, condicao in depoimentos:
     print(ident, "|", data, "|", condicao)
-    if data == "17/03/2026":
-        em_17 += 1
-print("Termos em 17/03:", em_17)
+    if data == "15/10/2026":
+        em_15 += 1
+print("Termos em 15/10:", em_15)
 ```
 
 <details><summary><b>▶️ Resultado</b> (preveja antes de abrir)</summary>
 
 ```text
-DEP-01 | 16/03/2026 | T-01 testemunha
-DEP-02 | 17/03/2026 | T-02 testemunha
-DEP-03 | 17/03/2026 | T-03 familiar
-DEP-04 | 18/03/2026 | T-04 assessor
-Termos em 17/03: 2
+DEP-01 | 14/10/2026 | T-01 testemunha
+DEP-02 | 15/10/2026 | T-02 testemunha
+DEP-03 | 15/10/2026 | T-03 familiar
+DEP-04 | 16/10/2026 | T-04 assessor
+Termos em 15/10: 2
 ```
 
 </details>
@@ -1128,9 +1130,9 @@ Termos em 17/03: 2
 
 | Trecho | O que representa |
 |---|---|
-| `("DEP-01", "16/03/2026", "T-01 testemunha")` | termo de declaração: identificador, data, condição de quem declarou |
+| `("DEP-01", "14/10/2026", "T-01 testemunha")` | termo de declaração: identificador, data, condição de quem declarou |
 | `for ident, data, condicao in depoimentos:` | três nomes para os três campos, na mesma ordem |
-| `if data == "17/03/2026":` | filtro por data |
+| `if data == "15/10/2026":` | filtro por data |
 
 💡 **Conceito:** o número de variáveis no `for` deve ser **igual** ao número de campos da tupla; senão, `ValueError`.
 
@@ -1141,30 +1143,30 @@ Termos em 17/03: 2
 ```python
 # começa a lista depoimentos: as tuplas (um registro fixo por tupla) vêm nas linhas abaixo, até o ]
 depoimentos = [
-    ("DEP-01", "16/03/2026", "T-01 testemunha"),
-    ("DEP-02", "17/03/2026", "T-02 testemunha"),
-    ("DEP-03", "17/03/2026", "T-03 familiar"),
-    ("DEP-04", "18/03/2026", "T-04 assessor"),
+    ("DEP-01", "14/10/2026", "T-01 testemunha"),
+    ("DEP-02", "15/10/2026", "T-02 testemunha"),
+    ("DEP-03", "15/10/2026", "T-03 familiar"),
+    ("DEP-04", "16/10/2026", "T-04 assessor"),
 ]
-# em_17 começa em 0, antes do laço: será um contador (soma 1 a cada caso)
-em_17 = 0
+# em_15 começa em 0, antes do laço: será um contador (soma 1 a cada caso)
+em_15 = 0
 # repete para cada registro de depoimentos, desempacotando os campos em ident, data, condicao
 for ident, data, condicao in depoimentos:
     # mostra na tela o texto entre aspas e o valor de ident, data, condicao
     print(ident, "|", data, "|", condicao)
-    # testa: data == "17/03/2026"? Se for True, executa o bloco recuado abaixo
-    if data == "17/03/2026":
-        # contador: soma 1 a em_17
-        em_17 += 1
-# mostra na tela o texto entre aspas e o valor de em_17
-print("Termos em 17/03:", em_17)
+    # testa: data == "15/10/2026"? Se for True, executa o bloco recuado abaixo
+    if data == "15/10/2026":
+        # contador: soma 1 a em_15
+        em_15 += 1
+# mostra na tela o texto entre aspas e o valor de em_15
+print("Termos em 15/10:", em_15)
 ```
 
 </details>
 
 | 🧾 Registros documentados | Hipóteses | Lacunas |
 |---|---|---|
-| agenda pública de 15/03 (08:00 a 19:00); 4 termos de declaração | a sequência do restante do dia | das 19:00 de 15/03 às 07:40 de 16/03 |
+| agenda pública de 13/10 (08:00 a 19:00); 4 termos de declaração; termo de interrogatório de 16/10 (declaração do preso); prisão preventiva decretada | a sequência do restante do dia; se a declaração se confirma diante de laudos e demais provas | das 19:00 de 13/10 às 06:10 de 14/10; laudos ainda não concluídos |
 
 **🔗 Ponte com os dados:** ordenar eventos no tempo é a base da **análise temporal**; tuplas são **registros estruturados**.
 
@@ -1920,7 +1922,7 @@ print("Total:", total)
 
 `👥 Um grupo por área` · `🐍 aplicações em todas as áreas` · 📚 [06 · Aplicações práticas](../06-aplicacoes-praticas/README.md) · [09 · Repetição](../09-repeticao/README.md) · [12 · Dicionários](../12-dicionarios/README.md) · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/09_as_24_horas_da_delegacia.ipynb)
 
-Sexta-feira, 20/03/2026. Enquanto o IP-0062/2026-DFRM avança, a **rotina** da delegacia não para: plantão, cartório, investigação, operações, perícia e gestão produzem registros nas **24 horas**. Na mesma noite, o laudo papiloscópico **LAU-PAP-02** confirma formalmente a identificação do Vereador X. Cada grupo organiza a parte da sua área.
+Sexta-feira, 23/10/2026. Enquanto o IP-0062/2026-DFLF avança, a **rotina** da delegacia não para: plantão, cartório, investigação, operações, perícia e gestão produzem registros nas **24 horas**. Na mesma noite, o laudo papiloscópico **LAU-PAP-02** confirma formalmente a identificação do Prefeito X. Cada grupo organiza a parte da sua área.
 
 **❓ Problema:** Como cada área transforma os próprios registros em informação útil?
 
@@ -2411,7 +2413,7 @@ for i in range(len(bens)):
 </details>
 
 ```python
-mandados = [("DFRM", "cumprido"), ("DP Vale Seco", "recebido"), ("DFRM", "recebido"), ("DFRM", "cumprido")]
+mandados = [("DFLF", "cumprido"), ("DP Vale Seco", "recebido"), ("DFLF", "recebido"), ("DFLF", "cumprido")]
 resumo = {}
 for unidade, situacao in mandados:
     if unidade not in resumo:
@@ -2423,7 +2425,7 @@ print(resumo)
 <details><summary><b>▶️ Resultado</b> (preveja antes de abrir)</summary>
 
 ```text
-{'DFRM': {'cumprido': 2, 'recebido': 1}, 'DP Vale Seco': {'recebido': 1}}
+{'DFLF': {'cumprido': 2, 'recebido': 1}, 'DP Vale Seco': {'recebido': 1}}
 ```
 
 </details>
@@ -2444,7 +2446,7 @@ print(resumo)
 
 ```python
 # cria mandados: uma lista de tuplas (um registro fixo em cada tupla)
-mandados = [("DFRM", "cumprido"), ("DP Vale Seco", "recebido"), ("DFRM", "recebido"), ("DFRM", "cumprido")]
+mandados = [("DFLF", "cumprido"), ("DP Vale Seco", "recebido"), ("DFLF", "recebido"), ("DFLF", "cumprido")]
 # cria o dicionário vazio resumo
 resumo = {}
 # repete para cada registro de mandados, desempacotando os campos em unidade, situacao
@@ -2504,7 +2506,7 @@ dados_digitais = [
     {"dispositivo": "CEL-003", "mensagens": 210, "imagens": 65, "videos": 7},
 ]
 procedimentos = [
-    {"id": "PROC-001", "tipo": "Inquérito", "situacao": "Em andamento"},   # IP-0062/2026-DFRM
+    {"id": "PROC-001", "tipo": "Inquérito", "situacao": "Em andamento"},   # IP-0062/2026-DFLF
     {"id": "PROC-002", "tipo": "Flagrante", "situacao": "Formalizado"},    # APF-0031/2026
     {"id": "PROC-003", "tipo": "Flagrante", "situacao": "Formalizado"},    # APF-0032/2026
     {"id": "PROC-004", "tipo": "Flagrante", "situacao": "Formalizado"},    # APF-0033/2026
@@ -2773,7 +2775,7 @@ pendencias = 0
 for f in flagrantes:
     pendencias += f["documentos_pendentes"]
 
-print("RELATÓRIO DE SITUAÇÃO · IP-0062/2026-DFRM (fictício)")
+print("RELATÓRIO DE SITUAÇÃO · IP-0062/2026-DFLF (fictício)")
 print("-" * 52)
 print("Documentos:", len(documentos), contagem)
 print("Laudos concluídos:", laudos_concluidos, "de", len(laudos), f"({percentual_laudos} %)")
@@ -2787,7 +2789,7 @@ print("Situação: investigação em andamento. Conclusões cabem às autoridade
 <details><summary><b>▶️ Resultado</b> (preveja antes de abrir)</summary>
 
 ```text
-RELATÓRIO DE SITUAÇÃO · IP-0062/2026-DFRM (fictício)
+RELATÓRIO DE SITUAÇÃO · IP-0062/2026-DFLF (fictício)
 ----------------------------------------------------
 Documentos: 7 {'Depoimento': 3, 'Relatório': 2, 'Laudo': 2}
 Laudos concluídos: 3 de 4 (75.0 %)
@@ -2826,7 +2828,7 @@ for f in flagrantes:
     pendencias += f["documentos_pendentes"]
 
 # mostra um texto fixo
-print("RELATÓRIO DE SITUAÇÃO · IP-0062/2026-DFRM (fictício)")
+print("RELATÓRIO DE SITUAÇÃO · IP-0062/2026-DFLF (fictício)")
 # mostra uma linha separadora (o texto repetido várias vezes)
 print("-" * 52)
 # mostra na tela o texto entre aspas; o valor de contagem e quantos itens documentos tem
@@ -2916,7 +2918,7 @@ flowchart LR
 
 ## 🔐 Identificadores do caso
 
-`RO-0147/2026-DFRM` · `IP-0062/2026-DFRM` · vestígios `VST-01…06` · termos `DEP-01…04` · Operação Serra Velha · lacres `LC-1001…1005` · autos `APF-0031/2026` a `APF-0033/2026` · dispositivos `CEL-001…003` · procedimentos `PROC-001…006` · laudos `LAU-CRIM`, `LAU-ML`, `LAU-PAP`. Os dados do capítulo 10 também estão em [`dados/caso_rio_morto.json`](dados/caso_rio_morto.json).
+`RO-0147/2026-DFLF` · `IP-0062/2026-DFLF` · vestígios `VST-01…06` · termos `DEP-01…04` · Operação Serra Velha · lacres `LC-1001…1005` · autos `APF-0031/2026` a `APF-0033/2026` · dispositivos `CEL-001…003` · procedimentos `PROC-001…006` · laudos `LAU-CRIM`, `LAU-ML`, `LAU-PAP`. Os dados do capítulo 10 também estão em [`dados/caso_lago_feio.json`](dados/caso_lago_feio.json).
 
 ## ⚖️ Limites
 

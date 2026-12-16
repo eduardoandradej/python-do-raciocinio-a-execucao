@@ -56,12 +56,13 @@ bash ambiente/verificar_ambiente.sh
 bash ambiente/testar_exemplos.sh
 ```
 
-## Laboratório virtual (Colab · Caso Rio Morto)
+## Laboratório virtual (Colab · Caso Lago Feio)
 
 | Verificação | Resultado |
 |---|---|
 | 12 notebooks executados em kernel limpo, com gabarito e com parâmetros extremos | ✅ detalhes em [colab/VALIDACAO.md](colab/VALIDACAO.md) |
 | Links dos 14 módulos, das páginas das partes e desta página para os capítulos | ✅ verificados |
+| História trocada para o Caso Lago Feio (ficcional): nenhuma menção ao caso anterior em notebooks, páginas, módulos e SVGs; saídas e gabaritos regenerados e conferidos | ✅ |
 | Execução no Google Colab real | ❌ **não testada** |
 
 ## Manual de apoio (PDF)

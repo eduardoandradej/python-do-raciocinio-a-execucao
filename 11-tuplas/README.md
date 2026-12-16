@@ -182,7 +182,7 @@ Maior nota: 9.5 de Participante C
 
 Em `("PR-0042", "2026-12-01", "Unidade Alfa")` é preciso **lembrar** que a posição 1 é a data. E se cada valor tivesse uma **etiqueta com nome**, como os campos de um formulário? É o **dicionário**.
 
-> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 05 · A linha do tempo**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/05_a_linha_do_tempo.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-05--a-linha-do-tempo)
+> 🕵️ **No laboratório virtual (Caso Lago Feio):** este conteúdo aparece no **Capítulo 05 · A linha do tempo**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/05_a_linha_do_tempo.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-05--a-linha-do-tempo)
 
 <div align="center">
 

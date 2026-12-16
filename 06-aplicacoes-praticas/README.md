@@ -371,7 +371,7 @@ Exemplos para discussão, **sem código**, todos fictícios:
 
 Esses programas conferem **um** registro por vez, com regras escritas por nós. E quando são **milhares** de registros? E quando a regra não é tão óbvia? É aí que entram **dados em escala, Machine Learning e Inteligência Artificial**, e é aí que o seu MBA começa.
 
-> 🕵️ **No laboratório virtual (Caso Rio Morto):** este conteúdo aparece no **Capítulo 09 · As 24 horas da delegacia**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/09_as_24_horas_da_delegacia.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-09--as-24-horas-da-delegacia)
+> 🕵️ **No laboratório virtual (Caso Lago Feio):** este conteúdo aparece no **Capítulo 09 · As 24 horas da delegacia**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/09_as_24_horas_da_delegacia.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-09--as-24-horas-da-delegacia)
 
 <div align="center">
 

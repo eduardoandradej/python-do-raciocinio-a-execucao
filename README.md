@@ -52,11 +52,11 @@ O curso tem **duas partes**. Clique no título de cada uma para abrir a página 
 
 **▶ [Começar a Parte 2](09-repeticao/README.md)** · [📖 Página da Parte 2](PARTE_2.md) · [🏋️ Exercícios](exercicios/PARTE_2.md)
 
-### [🕵️ Laboratório virtual · Caso Rio Morto](colab/README.md)
+### [🕵️ Laboratório virtual · Caso Lago Feio](colab/README.md)
 
 <sub>Google Colab · capítulos 00–10 · sem instalar nada</sub>
 
-Uma só história fictícia acompanha o curso inteiro: a morte do Vereador X, no município fictício de Rio Morto, contada pelos registros das equipes. Cada capítulo continua o anterior e pratica o conceito do módulo correspondente (variáveis → condicionais → repetição → listas → tuplas → dicionários → integração), com formulários, previsões e verificação automática.
+Uma só história fictícia acompanha o curso inteiro: a morte do Prefeito X, no município fictício de Lago Feio, contada pelos registros das equipes. Cada capítulo continua o anterior e pratica o conceito do módulo correspondente (variáveis → condicionais → repetição → listas → tuplas → dicionários → integração), com formulários, previsões e verificação automática.
 
 **▶ [Ler a história e abrir os capítulos](colab/README.md)** · [🔑 Gabarito](colab/GABARITO.md)
 

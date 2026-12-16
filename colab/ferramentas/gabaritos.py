@@ -1,4 +1,4 @@
-# Respostas das previsões e soluções das construções da trilha (Caso Rio Morto).
+# Respostas das previsões e soluções das construções da trilha (Caso Lago Feio).
 # Usado para gerar colab/GABARITO.md e para o teste automático (validar_notebooks.py --respostas).
 # Formato: caminho -> lista, na ordem do notebook, de ("P", resposta) ou ("C", solução, comentário)
 B = "colab/"
