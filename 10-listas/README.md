@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 09 Repetição](../09-repeticao/README.md) · **10 Listas** · [11 Tuplas →](../11-tuplas/README.md) · [🕵️ Colab: cap. 04](../colab/README.md#capítulo-04--os-primeiros-registros)
 
-`🟩🟩⬜⬜⬜ Parte 2 · módulo 10 de 13`
+`🟩🟩⬜⬜⬜⬜ Parte 2 · módulo 10 de 14`
 
 </div>
 

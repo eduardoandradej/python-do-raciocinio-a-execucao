@@ -1,8 +1,8 @@
 <div align="center">
 
-[🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 12 Dicionários](../12-dicionarios/README.md) · **13 Do português ao Python** · [🏋️ Exercícios da Parte 2 →](../exercicios/PARTE_2.md) · [🕵️ Colab: cap. 08](../colab/README.md#capítulo-08--revisando-os-registros)
+[🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 12 Dicionários](../12-dicionarios/README.md) · **13 Do português ao Python** · [14 Funções →](../14-funcoes/README.md) · [🕵️ Colab: cap. 08](../colab/README.md#capítulo-08--revisando-os-registros)
 
-`🟩🟩🟩🟩🟩 Parte 2 · módulo 13 de 13`
+`🟩🟩🟩🟩🟩⬜ Parte 2 · módulo 13 de 14`
 
 </div>
 
@@ -331,12 +331,12 @@ O terminal continua sendo o laboratório desta aula: ele mostra o ciclo completo
 
 ### ➡️ E agora?
 
-Hora de praticar sozinho: os [🏋️ exercícios da Parte 2](../exercicios/PARTE_2.md) cobrem repetição, listas, tuplas e dicionários, com gabaritos executáveis.
+Falta um passo: dar **nome** a cada passo do algoritmo. No [módulo 14](../14-funcoes/README.md) você cria as próprias **funções**, devolve resultados com `return` e as testa com `assert`. Depois, os [🏋️ exercícios da Parte 2](../exercicios/PARTE_2.md) cobrem tudo, com gabaritos executáveis.
 
 > 🕵️ **No laboratório virtual (Caso Lago Feio):** este conteúdo aparece no **Capítulo 08 · Revisando os registros**, com a história continuando de onde parou. [▶️ Abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/08_revisando_os_registros.ipynb) · [📖 Ler o capítulo no GitHub](../colab/README.md#capítulo-08--revisando-os-registros)
 
 <div align="center">
 
-[← 12 Dicionários](../12-dicionarios/README.md) · [🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · **[🏋️ Exercícios da Parte 2 →](../exercicios/PARTE_2.md)**
+[← 12 Dicionários](../12-dicionarios/README.md) · [🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · **[14 Funções →](../14-funcoes/README.md)**
 
 </div>

@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 10 Listas](../10-listas/README.md) · **11 Tuplas** · [12 Dicionários →](../12-dicionarios/README.md) · [🕵️ Colab: cap. 05](../colab/README.md#capítulo-05--a-linha-do-tempo)
 
-`🟩🟩🟩⬜⬜ Parte 2 · módulo 11 de 13`
+`🟩🟩🟩⬜⬜⬜ Parte 2 · módulo 11 de 14`
 
 </div>
 

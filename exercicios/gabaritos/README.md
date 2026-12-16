@@ -93,6 +93,11 @@ Gabaritos dos [exercícios da Parte 2](../PARTE_2.md). Os que usam `input()` mos
 | P2-18 | `papel A4 -> 15` · `toner -> 3` · `caneta -> 50` · `Mais unidades: caneta (50)` | [p2_18_somar_por_material.py](p2_18_somar_por_material.py) |
 | P2-19 | (4, 8, 6, 10, 0) → `Média: 7.0` · `Acima da média: 2` | [p2_19_traducao.py](p2_19_traducao.py) |
 | P2-20 | Ver a ordem dos erros abaixo | [p2_20_corrigir_erros.py](p2_20_corrigir_erros.py) |
+| P2-21 | `90` · `90` · `Testes ok.` | [p2_21_converter_minutos.py](p2_21_converter_minutos.py) |
+| P2-22 | `no prazo` · `no prazo` · `vencido` · `Testes ok.` | [p2_22_situacao_prazo.py](p2_22_situacao_prazo.py) |
+| P2-23 | `58` · `-1` · `Testes ok.` Começando em `0`, `[-5, -1, -8]` daria `0`, que nem está na lista | [p2_23_maior_com_funcao.py](p2_23_maior_com_funcao.py) |
+| P2-24 | `aberto -> 3` · `concluído -> 1` · `em análise -> 1` · `Testes ok.` | [p2_24_contar_com_funcao.py](p2_24_contar_com_funcao.py) |
+| P2-25 | Ver os dois erros abaixo | [p2_25_corrigir_funcoes.py](p2_25_corrigir_funcoes.py) |
 
 ### P2-20 — os quatro erros, na ordem em que aparecem
 
@@ -103,3 +108,11 @@ Gabaritos dos [exercícios da Parte 2](../PARTE_2.md). Os que usam `input()` mos
 | 3ª | `NameError: name 'Total' is not defined. Did you mean: 'total'?` | `total = total + valor` |
 | 4ª | `NameError: name 'Lista' is not defined. Did you mean: 'lista'?` | `len(lista)` |
 | 5ª | `Lista: [8, 12, 10]` · `Média: 10.0` | ✅ |
+
+### P2-25 — os dois erros de função
+
+| Execução | O que aparece | Causa e correção |
+|---|---|---|
+| 1ª | `Soma: 4`, depois `1.0`, `Média: None` e, na última linha, `TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'` | **Sem mensagem para a soma**: o `return total` está dentro do `for` e devolve só o primeiro valor. Alinhe o `return` com o `for` |
+| 2ª | `Soma: 28`, depois `7.0`, `Média: None` e o mesmo `TypeError` | `media` usa `print` e devolve `None`. Troque `print(...)` por `return ...` |
+| 3ª | `Soma: 28` · `Média: 7.0` · `Média + 1: 8.0` · `Testes ok.` | ✅ |

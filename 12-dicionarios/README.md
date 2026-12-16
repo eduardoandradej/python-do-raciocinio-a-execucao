@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 11 Tuplas](../11-tuplas/README.md) · **12 Dicionários** · [13 Do português ao Python →](../13-do-portugues-ao-python/README.md) · [🕵️ Colab: cap. 06](../colab/README.md#capítulo-06--os-desdobramentos)
 
-`🟩🟩🟩🟩⬜ Parte 2 · módulo 12 de 13`
+`🟩🟩🟩🟩⬜⬜ Parte 2 · módulo 12 de 14`
 
 </div>
 

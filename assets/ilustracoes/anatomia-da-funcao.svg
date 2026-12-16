@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 520" width="1160" height="520" role="img" aria-labelledby="t d">
+<title id="t">Anatomia da função: def, parâmetros, corpo, return e chamada</title>
+<desc id="d">À esquerda, a definição: def media(nota1, nota2): com o corpo recuado resultado = (nota1 + nota2) / 2 e return resultado. Rótulos: 1 def cria a função e dá um nome; 2 parâmetros, os nomes que recebem os valores; 3 corpo recuado, o que a função faz; 4 return devolve o valor e encerra a função. À direita, a chamada m = media(7, 9): os argumentos 7 e 9 entram nos parâmetros nota1 e nota2, e o valor devolvido 8.0 é guardado em m. Aviso: def sozinho não executa nada; a função só trabalha quando é chamada.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#0F172A}
+.h2{font-size:20px;font-weight:700;fill:#0F2A4A}
+.h3{font-size:16px;font-weight:700;fill:#0F2A4A}
+.b{font-size:15px}
+.s{font-size:13px;fill:#475569}
+.mono{font-family:'Cascadia Code',Consolas,'DejaVu Sans Mono','Courier New',monospace}
+.c{text-anchor:middle}
+</style>
+<defs>
+<marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F5D8A"/></marker>
+<marker id="setaV" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F7A4C"/></marker>
+</defs>
+<rect x="1" y="1" width="1158" height="518" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="48" class="h2">função / def: criar uma vez, chamar quantas vezes precisar</text>
+
+<text x="40" y="88" class="h3">Definição (ensina o Python a fazer)</text>
+<rect x="40" y="100" width="600" height="190" rx="12" fill="#0F172A"/>
+<text x="64" y="148" class="mono" xml:space="preserve" style="font-size:22px"><tspan fill="#C4B5FD" font-weight="700">def</tspan> <tspan fill="#F2B705">media</tspan><tspan fill="#E2E8F0">(</tspan><tspan fill="#93C5FD">nota1, nota2</tspan><tspan fill="#E2E8F0">):</tspan></text>
+<text x="64" y="200" class="mono" xml:space="preserve" style="font-size:22px">    <tspan fill="#E2E8F0">resultado = (nota1 + nota2) / 2</tspan></text>
+<text x="64" y="252" class="mono" xml:space="preserve" style="font-size:22px">    <tspan fill="#86EFAC" font-weight="700">return</tspan> <tspan fill="#E2E8F0">resultado</tspan></text>
+
+<g class="b">
+<circle cx="680" cy="124" r="14" fill="#C4B5FD"/><text x="680" y="129" class="c" font-weight="700">1</text>
+<text x="704" y="129"><tspan font-weight="700">def</tspan> cria a função e dá um <tspan font-weight="700">nome</tspan></text>
+<circle cx="680" cy="160" r="14" fill="#93C5FD"/><text x="680" y="165" class="c" font-weight="700">2</text>
+<text x="704" y="165"><tspan font-weight="700">parâmetros</tspan>: nomes que recebem os valores</text>
+<circle cx="680" cy="200" r="14" fill="#E2E8F0" stroke="#475569"/><text x="680" y="205" class="c" font-weight="700">3</text>
+<text x="704" y="205"><tspan font-weight="700">corpo recuado</tspan>: o que a função faz</text>
+<circle cx="680" cy="250" r="14" fill="#86EFAC"/><text x="680" y="255" class="c" font-weight="700">4</text>
+<text x="704" y="255"><tspan font-weight="700">return</tspan> devolve o valor e encerra a função</text>
+</g>
+
+<text x="40" y="338" class="h3">Chamada (aí sim a função trabalha)</text>
+<rect x="40" y="350" width="360" height="70" rx="12" fill="#0F172A"/>
+<text x="64" y="394" class="mono" xml:space="preserve" style="font-size:22px"><tspan fill="#E2E8F0">m = </tspan><tspan fill="#F2B705">media</tspan><tspan fill="#E2E8F0">(</tspan><tspan fill="#FCA5A5">7</tspan><tspan fill="#E2E8F0">, </tspan><tspan fill="#FCA5A5">9</tspan><tspan fill="#E2E8F0">)</tspan></text>
+
+<rect x="470" y="350" width="290" height="70" rx="12" fill="#FFFFFF" stroke="#2F5D8A" stroke-width="2"/>
+<text x="615" y="380" class="b c">argumentos entram nos parâmetros</text>
+<text x="615" y="405" class="mono c" style="font-size:16px">nota1 = 7 · nota2 = 9</text>
+<line x1="405" y1="385" x2="465" y2="385" stroke="#2F5D8A" stroke-width="3" marker-end="url(#seta)"/>
+
+<rect x="830" y="350" width="290" height="70" rx="12" fill="#ECFDF5" stroke="#1F7A4C" stroke-width="2"/>
+<text x="975" y="380" class="b c">return devolve</text>
+<text x="975" y="405" class="mono c" style="font-size:16px">8.0  →  guardado em m</text>
+<line x1="765" y1="385" x2="825" y2="385" stroke="#1F7A4C" stroke-width="3" marker-end="url(#setaV)"/>
+
+<rect x="40" y="446" width="1080" height="46" rx="10" fill="#FFF7E0" stroke="#C99400"/>
+<text x="60" y="475" class="b">⚠ <tspan font-weight="700">def</tspan> sozinho não executa nada. E <tspan font-weight="700">print</tspan> não é <tspan font-weight="700">return</tspan>: print mostra na tela; return devolve o valor para o programa continuar.</text>
+</svg>

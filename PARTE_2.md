@@ -4,11 +4,11 @@
 
 </div>
 
-# 🟩 Parte 2 · Repetição e estruturas de dados
+# 🟩 Parte 2 · Repetição, estruturas de dados e funções
 
-`módulos 09–13`
+`módulos 09–14`
 
-Na Parte 1, o programa andava em linha reta e fazia bifurcações (`if`). Na Parte 2 ele ganha **voltas** (repetição) e **memória para vários valores** (listas, tuplas e dicionários). No fim, você traduz o **português estruturado** para Python e aprende a **ler mensagens de erro**.
+Na Parte 1, o programa andava em linha reta e fazia bifurcações (`if`). Na Parte 2 ele ganha **voltas** (repetição) e **memória para vários valores** (listas, tuplas e dicionários). Depois, você traduz o **português estruturado** para Python, aprende a **ler mensagens de erro** e, no fim, dá **nome** a cada passo do algoritmo com **funções**.
 
 ```mermaid
 flowchart LR
@@ -17,7 +17,8 @@ flowchart LR
     M10 --> M11["11<br/>Tuplas"]
     M11 --> M12["12<br/>Dicionários"]
     M12 --> M13["13<br/>Do português<br/>ao Python"]
-    M13 -.-> EX["🏋️ Exercícios<br/>da Parte 2"]
+    M13 --> M14["14<br/>Funções"]
+    M14 -.-> EX["🏋️ Exercícios<br/>da Parte 2"]
 ```
 
 | Módulo | Pergunta que ele responde |
@@ -27,10 +28,11 @@ flowchart LR
 | [**11 · Tuplas**](11-tuplas/README.md) | Como manter juntos valores que formam um registro? |
 | [**12 · Dicionários**](12-dicionarios/README.md) | Como buscar pelo nome do campo, contar e somar por categoria? |
 | [**13 · Do português ao Python**](13-do-portugues-ao-python/README.md) | Como traduzir o algoritmo e entender os erros? |
+| [**14 · Funções**](14-funcoes/README.md) | Como dar nome a cada passo, devolver resultados e testar? |
 | [**🏋️ Exercícios da Parte 2**](exercicios/PARTE_2.md) | Consigo resolver sozinho? |
 
 
-> 🕵️ **Laboratório virtual:** pratique no Colab com uma só história, o [Caso Lago Feio](colab/README.md). Os módulos 09–13 aparecem nos capítulos 03 a 08; cada módulo indica o seu capítulo.
+> 🕵️ **Laboratório virtual:** pratique no Colab com uma só história, o [Caso Lago Feio](colab/README.md). Os módulos 09–13 aparecem nos capítulos 03 a 08, e o módulo 14 no capítulo 11; cada módulo indica o seu capítulo.
 
 ## 09 · Repetição ⭐
 
@@ -83,7 +85,27 @@ Uma lista guarda vários valores **em ordem**, numa única variável. O índice 
 
 `escreva → print`, `leia → input`, `se/senão se/senão → if/elif/else`, `enquanto → while`, `para … em intervalo → for … in range`, `adicionar → append`, `tamanho → len`; colchetes, operadores, dois-pontos e recuo são os mesmos. As armadilhas: `input()` devolve texto, maiúsculas importam, o bloco é o recuo. E quando der erro: **leia a última linha**.
 
-**[▶ Abrir o módulo 13](13-do-portugues-ao-python/README.md)** · **[🏋️ Exercícios da Parte 2](exercicios/PARTE_2.md)**
+**[▶ Abrir o módulo 13](13-do-portugues-ao-python/README.md)**
+
+> ⬇️ *O programa cresceu. Como dar nome a cada passo e testá-lo sozinho?*
+
+## 14 · Funções
+
+![Anatomia da função: def, parâmetros, corpo, return e chamada](assets/ilustracoes/anatomia-da-funcao.svg)
+
+`def media(nota1, nota2):` cria a função; `media(7, 9)` a chama; `return` **devolve** o resultado (e `print` não é `return`). Funções podem ter decisão, repetição e chamar outras funções: **cada passo do algoritmo, uma função**, testada com `assert`.
+
+```python
+def soma(numeros):
+    total = 0
+    for numero in numeros:
+        total = total + numero
+    return total
+
+print(soma([7, 9, 5, 8]))
+```
+
+**[▶ Abrir o módulo 14](14-funcoes/README.md)** · **[🏋️ Exercícios da Parte 2](exercicios/PARTE_2.md)**
 
 ---
 

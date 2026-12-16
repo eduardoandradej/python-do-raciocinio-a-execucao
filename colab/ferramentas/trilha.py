@@ -1,4 +1,4 @@
-# Trilha única do laboratório virtual: o Caso Lago Feio, em 11 capítulos contínuos.
+# Trilha única do laboratório virtual: o Caso Lago Feio, em 12 capítulos contínuos.
 # Cada capítulo continua a história do anterior e ensina o conceito do módulo correspondente no GitHub.
 import textwrap
 from nb import NB, REPO, COLAB
@@ -18,10 +18,11 @@ CAPS = [
     ("08_revisando_os_registros", "Revisando os registros", "do português ao Python e mensagens de erro", [("13", "13-do-portugues-ao-python")], "Todos os grupos"),
     ("09_as_24_horas_da_delegacia", "As 24 horas da delegacia", "aplicações em todas as áreas", [("06", "06-aplicacoes-praticas"), ("09", "09-repeticao"), ("12", "12-dicionarios")], "Um grupo por área"),
     ("10_do_dado_ao_conhecimento", "Do dado ao conhecimento", "integração, desafio integrador e painel", [("07", "07-conexao-com-dados-e-ia"), ("08", "08-proximos-passos")], "Análise de dados e gestão, com todos"),
+    ("11_cada_passo_uma_funcao", "Cada passo, uma função", "funções: def, return e testes com assert", [("14", "14-funcoes")], "Análise de dados e gestão"),
 ]
 NOMES_MOD = {"00": "Boas-vindas", "01": "Universo computacional", "02": "Ambiente de execução", "03": "Variáveis e tipos", "04": "Operadores",
              "05": "Lógica e condicionais", "06": "Aplicações práticas", "07": "Dados e IA", "08": "Próximos passos", "09": "Repetição",
-             "10": "Listas", "11": "Tuplas", "12": "Dicionários", "13": "Do português ao Python"}
+             "10": "Listas", "11": "Tuplas", "12": "Dicionários", "13": "Do português ao Python", "14": "Funções"}
 
 AVISO = ("> ⚖️ **História inteiramente fictícia.** Lago Feio, o Prefeito X, as unidades, os identificadores e todos os dados foram **inventados**. "
          "Os programas **organizam, conferem, contam e comparam** registros: não indicam autoria, suspeição ou culpabilidade, não avaliam a validade jurídica de atos "
@@ -39,6 +40,7 @@ ATE_AQUI = [
     "Os autos de prisão em flagrante e os relatórios de dados digitais foram organizados como **listas de dicionários**.",
     "Todo o material foi **revisado**: algoritmos em português viraram Python e erros de registro foram lidos e corrigidos.",
     "Enquanto o caso avançava, a **rotina de 24 horas** da delegacia continuou, e cada área organizou os próprios registros.",
+    "As equipes **integraram** todos os registros num relatório de situação com indicadores calculados, e o atualizaram quando novas informações chegaram.",
 ]
 
 def _nav(i):
@@ -1016,6 +1018,7 @@ except NameError:
     | Listas de dicionários | 07 | conjuntos de registros (JSON, tabelas) |
     | Leitura de erros | 08 | depuração e dados reais |
     | Integração e painel | 09 · 10 | Engenharia de Dados, Analytics e BI |
+    | Funções e testes | 11 | reuso, bibliotecas de dados e qualidade |
     | Interpretação | todos | apoio à decisão (humana) |
 
     > Regras programadas (`if`, contagens) **não são inteligência artificial**. São a base sobre a qual dados confiáveis são construídos.
@@ -1023,6 +1026,158 @@ except NameError:
     n.visual('ver_fluxo(["Dados brutos", "Dados estruturados", "Processamento", "Informação", "Conhecimento", "Apoio à decisão"], "Do dado à decisão")', "Do dado à decisão")
     fim(n, "relatório de situação com indicadores calculados", "as linhas investigativas (fora do escopo do programa)", "LAU-CRIM-08; PROC-005 e PROC-006; pendências dos flagrantes",
         "integrar fontes e produzir indicadores é o trabalho da **Engenharia de Dados** e do **BI**; a decisão continua **humana**, com governança e responsabilidade.")
+    return n
+
+# ======================================================================= 11
+def c11():
+    n = cap(11, """
+    Segunda-feira, 26/10/2026. Depois da reunião de integração, a gestão pede o **relatório de situação toda semana**, com os dados atualizados. Copiar e colar o código do capítulo 10 a cada semana é arriscado: basta mudar um trecho e esquecer outro. A equipe decide dar **um nome a cada passo** do algoritmo, escrever cada passo **uma única vez** e **testá-lo** com valores conhecidos antes de confiar no resultado.
+    """, "Como escrever cada passo uma única vez, reaproveitá-lo e ter certeza de que ele calcula o que deveria?")
+    n.secao("🧩 Atividade 1 · Criar e chamar: `def` e `return`", """
+    | Termo | No exemplo |
+    |---|---|
+    | **definição** | `def percentual(parte, total):` e o corpo recuado |
+    | **parâmetros** | `parte`, `total` (nomes que recebem os valores) |
+    | **chamada** e **argumentos** | `percentual(3, 4)`: `3` e `4` |
+    | **valor de retorno** | o que o `return` devolve |
+
+    O `def` sozinho **não executa nada**: só ensina o Python a fazer. A função trabalha quando é **chamada**.
+    """)
+    n.previsao("O que `percentual(3, 4)` devolve?", "percentual(3, 4)", "3 de 4 laudos: 3 / 4 * 100 = 75,0.")
+    n.code('''def percentual(parte, total):
+    if total == 0:
+        return 0.0
+    return round(parte / total * 100, 1)
+
+def em_minutos(horas, minutos):
+    return horas * 60 + minutos
+
+print(percentual(3, 4))
+print(percentual(9, 12))
+intervalo = em_minutos(7, 40) - em_minutos(6, 10)
+print("Comunicação → perícia:", intervalo, "minutos")''', pagina=True)
+    n.conferencia()
+    n.code('''#@title 🧪 Experimentar: a ordem dos argumentos importa
+parte = 3 #@param {type:"slider", min:0, max:4}
+total = 4 #@param {type:"slider", min:1, max:4}
+print("percentual(parte, total) =", percentual(parte, total))
+print("percentual(total, parte) =", percentual(total, parte), " ← ordem trocada: não dá erro, dá resultado sem sentido")''', form=True)
+    n.secao("🧩 Atividade 2 · Funções com repetição e decisão, e uma que chama outra", """
+    Os mesmos padrões do capítulo 10 (contar, somar), agora com **nome**. `contar_por` serve para **qualquer** lista de dicionários e **qualquer** campo: é escrita uma vez e usada várias.
+    """)
+    n.previsao('Quantos laudos estão `"concluído"` segundo `contar_por(laudos, "situacao")`?', 'contar_por(laudos, "situacao")["concluído"]', "LAU-CRIM-07, LAU-ML-03 e LAU-PAP-02.")
+    n.code('''laudos = [
+    {"id": "LAU-CRIM-07/2026", "setor": "CRIM", "situacao": "concluído"},
+    {"id": "LAU-CRIM-08/2026", "setor": "CRIM", "situacao": "em andamento"},
+    {"id": "LAU-ML-03/2026", "setor": "ML", "situacao": "concluído"},
+    {"id": "LAU-PAP-02/2026", "setor": "PAP", "situacao": "concluído"},
+]
+flagrantes = [
+    {"id": "APF-0031/2026", "documentos_pendentes": 0},
+    {"id": "APF-0032/2026", "documentos_pendentes": 2},
+    {"id": "APF-0033/2026", "documentos_pendentes": 1},
+]
+
+def contar_por(lista, campo):
+    contagem = {}
+    for registro in lista:
+        valor = registro[campo]
+        contagem[valor] = contagem.get(valor, 0) + 1
+    return contagem
+
+def total_pendencias(lista):
+    total = 0
+    for registro in lista:
+        total = total + registro["documentos_pendentes"]
+    return total
+
+def situacao_documental(flagrante):
+    if flagrante["documentos_pendentes"] == 0:
+        return "completo"
+    else:
+        return "com pendências"
+
+print(contar_por(laudos, "situacao"))
+print(contar_por(laudos, "setor"))
+print("Pendências:", total_pendencias(flagrantes))
+for flagrante in flagrantes:
+    print(flagrante["id"], "→", situacao_documental(flagrante))''', pagina=True)
+    n.conferencia()
+    n.md("> 💡 O `return total` fica **alinhado com o `for`**: só depois de percorrer a lista toda. Recuado para dentro do `for`, a função terminaria na **primeira volta**.")
+    n.visual('ver_fluxo(["chamada: contar_por(laudos, \\"situacao\\")", "parâmetros: lista = laudos · campo = \\"situacao\\"", "corpo: percorre e conta", "return contagem", "o valor volta para quem chamou"], "O caminho de uma chamada")', "O caminho de uma chamada")
+    n.secao("🧩 Atividade 3 · `print` não é `return`", "`print` **mostra** na tela; `return` **devolve** o valor para o programa continuar. Uma função sem `return` devolve `None` (\u201cnada\u201d).")
+    n.code('''def mostrar_pendencias(lista):
+    total = 0
+    for registro in lista:
+        total = total + registro["documentos_pendentes"]
+    print(total)               # mostra, mas não devolve
+
+resultado = mostrar_pendencias(flagrantes)
+print("guardado:", resultado)
+print(resultado + 1)           # TypeError: None não soma''', erro=True)
+    n.md("Leia a **última linha**: `TypeError: unsupported operand type(s) for +: 'NoneType' and 'int'`. O `3` apareceu na tela, mas **não voltou** para o programa. A correção é trocar `print(total)` por `return total`.")
+    n.code('''#@title 🎯 Quiz: print ou return? { display-mode: "form" }
+pergunta_1 = "escolha" #@param ["escolha", "print", "return"]
+pergunta_2 = "escolha" #@param ["escolha", "print", "return"]
+pergunta_3 = "escolha" #@param ["escolha", "o total", "None"]
+_q = [("1. Para guardar o resultado numa variável e continuar calculando, use", pergunta_1, "return"),
+      ("2. Para apenas mostrar uma mensagem a quem lê, use", pergunta_2, "print"),
+      ("3. Uma função sem return devolve", pergunta_3, "None")]
+for _t, _r, _c in _q:
+    if _r == "escolha":
+        print(_t, "→ escolha uma opção")
+    else:
+        conferir(_r, _c, _t + " " + _c + ".")''', form=True)
+    n.secao("🧩 Atividade 4 · Testar antes de confiar: `assert`", """
+    Cada função é conferida com valores **conhecidos**, como no teste de mesa: o caso comum, o caso **vazio** e o caso **no limite**. `assert condição` segue em silêncio se a condição for verdadeira e **para** com `AssertionError` se for falsa.
+    """)
+    n.code('''assert percentual(3, 4) == 75.0
+assert percentual(0, 4) == 0.0
+assert percentual(1, 0) == 0.0
+assert em_minutos(6, 10) == 370
+assert contar_por([], "situacao") == {}
+assert contar_por(laudos, "setor") == {"CRIM": 2, "ML": 1, "PAP": 1}
+assert total_pendencias([]) == 0
+assert total_pendencias(flagrantes) == 3
+assert situacao_documental({"id": "X", "documentos_pendentes": 0}) == "completo"
+print("Todos os testes passaram.")''', pagina=True)
+    n.md("> ✏️ **Mudança ao vivo:** na Atividade 2, recue `return total` para dentro do `for` em `total_pendencias`, execute a célula e depois os testes. Qual `assert` falha primeiro? (Resposta: `total_pendencias([]) == 0`. Com a lista vazia o `for` não dá nenhuma volta, nenhum `return` é alcançado e a função devolve `None`. Com a lista do caso, devolveria só o primeiro valor, `0`, em vez de `3`.)")
+    n.secao("🧩 Atividade 5 · Cada passo, uma função: o relatório semanal", """
+    O algoritmo do relatório, em português: **(1)** contar os laudos por situação; **(2)** calcular o percentual concluído; **(3)** somar as pendências; **(4)** escrever o relatório. Cada passo já existe como função; falta a função que **chama as outras**.
+    """)
+    n.code('''def relatorio_semanal(semana, laudos, flagrantes):
+    situacoes = contar_por(laudos, "situacao")
+    concluidos = situacoes.get("concluído", 0)
+    print("RELATÓRIO SEMANAL ·", semana, "· IP-0062/2026-DFLF (fictício)")
+    print("Laudos concluídos:", concluidos, "de", len(laudos), f"({percentual(concluidos, len(laudos))} %)")
+    print("Pendências documentais em flagrantes:", total_pendencias(flagrantes))
+    for flagrante in flagrantes:
+        if situacao_documental(flagrante) != "completo":
+            print("  conferir:", flagrante["id"])
+    print("Situação: investigação em andamento. Conclusões cabem às autoridades competentes.")
+
+relatorio_semanal("26/10/2026", laudos, flagrantes)''', pagina=True)
+    n.md("Na semana seguinte, chegam atualizações: o **LAU-CRIM-08** é concluído e o **APF-0032/2026** recebe os documentos pendentes. Nenhuma linha das funções muda: só os **dados**.")
+    n.code('''laudos[1]["situacao"] = "concluído"
+flagrantes[1]["documentos_pendentes"] = 0
+relatorio_semanal("02/11/2026", laudos, flagrantes)''', pagina=True)
+    n.visual('''ver_indicadores({"laudos concluídos": f"{percentual(contar_por(laudos, 'situacao').get('concluído', 0), len(laudos))} %", "pendências": total_pendencias(flagrantes)}, "Painel da semana (calculado pelas funções)")''', "Painel")
+    n.md("> ⚖️ O relatório **organiza e resume** registros; não avalia provas, não indica autoria e não conclui nada sobre a investigação. Quem interpreta são as equipes e as autoridades competentes.")
+    n.construir("""
+    Crie a função `percentual_concluido(lista)` que **devolve** o percentual de laudos com situação `"concluído"` (use `contar_por` e `percentual`). Guarde em `resultado` o valor para esta lista de teste:
+    ```python
+    teste = [{"situacao": "concluído"}, {"situacao": "em andamento"}, {"situacao": "concluído"}, {"situacao": "concluído"}]
+    ```
+    """, '''teste = [{"situacao": "concluído"}, {"situacao": "em andamento"}, {"situacao": "concluído"}, {"situacao": "concluído"}]
+
+# 🛠️ def percentual_concluido(lista):
+#        ...
+#        return ...
+
+resultado = None   # 🛠️ percentual_concluido(teste)
+print(resultado)''', "75.0", "contar_por(lista, 'situacao').get('concluído', 0) dá a parte; len(lista) dá o total.")
+    fim(n, "relatório semanal gerado por funções testadas; em 02/11, 4 de 4 laudos concluídos e 1 pendência documental", "—", "PROC-005 e PROC-006 seguem pendentes",
+        "funções são a unidade de **reuso** e de **teste**: bibliotecas de dados são coleções de funções, e testar com valores conhecidos é parte da **qualidade de dados**.")
     return n
 
 # ======================================================================= gabarito do desafio
@@ -1133,5 +1288,5 @@ print("Situação geral: investigação em andamento.")''')
 - **Quem decide:** autoridade policial, perícia, Ministério Público e Judiciário, cada um na sua competência. O programa organizou os dados para essa análise.""")
     return n
 
-NOTEBOOKS = {c[0]: f for c, f in zip(CAPS, [c00, c01, c02, c03, c04, c05, c06, c07, c08, c09, c10])}
+NOTEBOOKS = {c[0]: f for c, f in zip(CAPS, [c00, c01, c02, c03, c04, c05, c06, c07, c08, c09, c10, c11])}
 NOTEBOOKS["gabarito_desafio_integrador"] = gabarito

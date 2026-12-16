@@ -260,4 +260,43 @@ A = {
     ("vários `print` com rótulos", "relatório **textual**: cada indicador com o seu nome"),
     ("última linha", "deixa explícito que a conclusão é das autoridades competentes"),
 ) + "\n\n💡 **Conceito:** o relatório transforma **dados** em **informação** para a gestão. Decidir continua sendo humano."),
+
+(11, 0): ("criar e chamar funções", T(
+    ("`def percentual(parte, total):`", "**definição**: cria a função `percentual`; `parte` e `total` são os **parâmetros**"),
+    ("corpo recuado", "o que a função faz; só executa quando ela é **chamada**"),
+    ("`if total == 0: return 0.0`", "protege contra a divisão por zero; o primeiro `return` alcançado **encerra** a função"),
+    ("`return round(...)`", "**devolve** o valor calculado a quem chamou e encerra a função"),
+    ("`percentual(3, 4)`", "**chamada**: os **argumentos** 3 e 4 entram em `parte` e `total`, nessa ordem"),
+    ("`em_minutos(7, 40) - em_minutos(6, 10)`", "a mesma função usada duas vezes: a conversão é escrita **uma única vez**"),
+) + "\n\n💡 **Conceito:** função é um procedimento com **nome**, **entradas** (parâmetros) e **resultado** (`return`). `print`, `len` e `round` também são funções.\n\n⚠️ **Cuidado:** os argumentos entram **pela ordem**: `percentual(4, 3)` não dá erro, mas dá um resultado sem sentido."),
+
+(11, 1): ("funções com repetição, decisão e reuso", T(
+    ("`def contar_por(lista, campo):`", "contagem por categoria (capítulo 06) com nome: serve para **qualquer** lista e **qualquer** campo"),
+    ("`return contagem`", "alinhado com o `for`: devolve só **depois** de percorrer a lista toda"),
+    ("`def total_pendencias(lista):`", "acumulador (capítulo 03) dentro de uma função"),
+    ("`def situacao_documental(flagrante):`", "decisão (capítulo 02): cada caminho do `if` termina num `return`"),
+    ('`contar_por(laudos, "setor")`', "a **mesma** função respondendo a outra pergunta"),
+) + "\n\n💡 **Conceito:** funções guardam os **padrões** já vistos (contar, somar, decidir) com um nome claro. O programa principal fica curto e legível.\n\n⚠️ **Cuidado:** o recuo do `return` decide **quando** a função termina: dentro do `for`, na primeira volta."),
+
+(11, 2): ("testes com assert", T(
+    ("`assert percentual(3, 4) == 75.0`", "caso comum: o valor é conhecido de antemão"),
+    ("`assert percentual(1, 0) == 0.0`", "caso **no limite**: total zero não pode quebrar a função"),
+    ('`assert contar_por([], "situacao") == {}`', "caso **vazio**: a função não pode quebrar sem registros"),
+    ("`assert situacao_documental({...}) == \"completo\"`", "caso **no limite**: exatamente zero pendências"),
+    ('`print("Todos os testes passaram.")`', "só é alcançado se **nenhum** `assert` falhar"),
+) + "\n\n💡 **Conceito:** `assert` é o **teste de mesa** automatizado: confere a função com respostas conhecidas antes de usá-la nos dados do caso.\n\n⚠️ **Cuidado:** passar nos testes mostra que a função faz o que foi pedido nesses casos; não garante que os **dados** estejam corretos nem substitui a conferência humana."),
+
+(11, 3): ("uma função que chama as outras", T(
+    ("`def relatorio_semanal(semana, laudos, flagrantes):`", "o algoritmo inteiro com um nome; recebe a semana e os dados"),
+    ('`contar_por(laudos, "situacao")`', "passo 1, reaproveitado"),
+    ('`situacoes.get("concluído", 0)`', "lê a contagem sem `KeyError` se ainda não houver concluídos"),
+    ("`percentual(...)` · `total_pendencias(...)`", "passos 2 e 3, reaproveitados"),
+    ("função sem `return`", "aqui é de propósito: o trabalho dela é **escrever** o relatório (devolve `None`)"),
+) + "\n\n💡 **Conceito:** cada passo do algoritmo vira uma função pequena e testada; a função principal só **combina** as peças."),
+
+(11, 4): ("mesmas funções, dados novos", T(
+    ('`laudos[1]["situacao"] = "concluído"`', "atualiza o registro do LAU-CRIM-08 (lista de dicionários, capítulo 07)"),
+    ('`flagrantes[1]["documentos_pendentes"] = 0`', "o APF-0032/2026 recebeu os documentos"),
+    ('`relatorio_semanal("02/11/2026", ...)`', "a mesma função, chamada de novo com os dados atualizados"),
+) + "\n\n💡 **Conceito:** separar **funções** (o que fazer) de **dados** (sobre o quê) permite repetir o relatório toda semana sem tocar no código."),
 }

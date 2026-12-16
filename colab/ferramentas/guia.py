@@ -78,6 +78,9 @@ RELEMBRE = {
     10: ["Dado → informação → conhecimento: o programa **organiza e resume**; a interpretação é humana.",
          "Integrar registros de várias áreas exige **identificadores consistentes**.",
          "`if` não é Inteligência Artificial: é uma regra escrita por alguém. Ferramentas de dados apoiam, mas não substituem a avaliação profissional."],
+    11: ["`def nome(parametros):` cria a função; ela só trabalha quando é **chamada** com argumentos.",
+         "`return` **devolve** o valor e encerra a função; **`print` não é `return`** (sem `return`, a função devolve `None`).",
+         "As variáveis de dentro **ficam dentro**. Cada passo do algoritmo, uma função; cada função, testada com `assert`."],
 }
 
 REALIDADE = {
@@ -103,6 +106,8 @@ REALIDADE = {
         "Que resumo de fim de turno ou de semana poderia ser montado automaticamente a partir dos registros?"],
     10: ["Que decisão do seu setor depende de dados de **outras** áreas? Que identificador liga esses dados?",
          "Onde termina o que o programa pode organizar e começa o que só a avaliação profissional pode concluir?"],
+    11: ["Que conferência você repete toda semana e poderia ganhar um **nome** (uma função) escrita uma única vez?",
+         "Que valores **conhecidos** (caso comum, caso vazio, caso no limite) você usaria para testar essa conferência antes de confiar nela?"],
 }
 
 def bloco_relembre(i):

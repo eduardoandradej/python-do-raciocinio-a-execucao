@@ -20,7 +20,7 @@ A cada capítulo a história avança **e** um novo conceito de Python aparece, e
 
 > A história **não** termina com a solução do caso. Termina com você sabendo organizar, processar, relacionar e interpretar informações com Python.
 
-![Percurso da trilha: onze capítulos, cada um com o conceito de Python e o módulo do GitHub correspondentes](assets/percurso-da-trilha.svg)
+![Percurso da trilha: doze capítulos, cada um com o conceito de Python e o módulo do GitHub correspondentes](assets/percurso-da-trilha.svg)
 
 ## 🗺️ A trilha
 
@@ -37,6 +37,7 @@ A cada capítulo a história avança **e** um novo conceito de Python aparece, e
 | [08](#capítulo-08--revisando-os-registros) | Revisando os registros | do português ao Python e mensagens de erro | [13 · Do português ao Python](../13-do-portugues-ao-python/README.md) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/08_revisando_os_registros.ipynb) |
 | [09](#capítulo-09--as-24-horas-da-delegacia) | As 24 horas da delegacia | aplicações em todas as áreas | [06 · Aplicações práticas](../06-aplicacoes-praticas/README.md) · [09 · Repetição](../09-repeticao/README.md) · [12 · Dicionários](../12-dicionarios/README.md) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/09_as_24_horas_da_delegacia.ipynb) |
 | [10](#capítulo-10--do-dado-ao-conhecimento) | Do dado ao conhecimento | integração, desafio integrador e painel | [07 · Dados e IA](../07-conexao-com-dados-e-ia/README.md) · [08 · Próximos passos](../08-proximos-passos/README.md) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/10_do_dado_ao_conhecimento.ipynb) |
+| [11](#capítulo-11--cada-passo-uma-função) | Cada passo, uma função | funções: def, return e testes com assert | [14 · Funções](../14-funcoes/README.md) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/11_cada_passo_uma_funcao.ipynb) |
 
 ## 🏫 Três ambientes, um mesmo aprendizado
 
@@ -2895,6 +2896,415 @@ flowchart TD
 
 ---
 
+## Capítulo 11 · Cada passo, uma função
+
+`👥 Análise de dados e gestão` · `🐍 funções: def, return e testes com assert` · 📚 [14 · Funções](../14-funcoes/README.md) · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/11_cada_passo_uma_funcao.ipynb)
+
+Segunda-feira, 26/10/2026. Depois da reunião de integração, a gestão pede o **relatório de situação toda semana**, com os dados atualizados. Copiar e colar o código do capítulo 10 a cada semana é arriscado: basta mudar um trecho e esquecer outro. A equipe decide dar **um nome a cada passo** do algoritmo, escrever cada passo **uma única vez** e **testá-lo** com valores conhecidos antes de confiar no resultado.
+
+**❓ Problema:** Como escrever cada passo uma única vez, reaproveitá-lo e ter certeza de que ele calcula o que deveria?
+
+> **🔁 Relembre da aula**
+>
+> - `def nome(parametros):` cria a função; ela só trabalha quando é **chamada** com argumentos.
+> - `return` **devolve** o valor e encerra a função; **`print` não é `return`** (sem `return`, a função devolve `None`).
+> - As variáveis de dentro **ficam dentro**. Cada passo do algoritmo, uma função; cada função, testada com `assert`.
+
+> **🏢 Na sua realidade** (pense num caso seu; não use dados reais)
+>
+> - Que conferência você repete toda semana e poderia ganhar um **nome** (uma função) escrita uma única vez?
+> - Que valores **conhecidos** (caso comum, caso vazio, caso no limite) você usaria para testar essa conferência antes de confiar nela?
+
+```python
+def percentual(parte, total):
+    if total == 0:
+        return 0.0
+    return round(parte / total * 100, 1)
+
+def em_minutos(horas, minutos):
+    return horas * 60 + minutos
+
+print(percentual(3, 4))
+print(percentual(9, 12))
+intervalo = em_minutos(7, 40) - em_minutos(6, 10)
+print("Comunicação → perícia:", intervalo, "minutos")
+```
+
+<details><summary><b>▶️ Resultado</b> (preveja antes de abrir)</summary>
+
+```text
+75.0
+75.0
+Comunicação → perícia: 90 minutos
+```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: criar e chamar funções</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `def percentual(parte, total):` | **definição**: cria a função `percentual`; `parte` e `total` são os **parâmetros** |
+| corpo recuado | o que a função faz; só executa quando ela é **chamada** |
+| `if total == 0: return 0.0` | protege contra a divisão por zero; o primeiro `return` alcançado **encerra** a função |
+| `return round(...)` | **devolve** o valor calculado a quem chamou e encerra a função |
+| `percentual(3, 4)` | **chamada**: os **argumentos** 3 e 4 entram em `parte` e `total`, nessa ordem |
+| `em_minutos(7, 40) - em_minutos(6, 10)` | a mesma função usada duas vezes: a conversão é escrita **uma única vez** |
+
+💡 **Conceito:** função é um procedimento com **nome**, **entradas** (parâmetros) e **resultado** (`return`). `print`, `len` e `round` também são funções.
+
+⚠️ **Cuidado:** os argumentos entram **pela ordem**: `percentual(4, 3)` não dá erro, mas dá um resultado sem sentido.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria a função percentual; os parâmetros parte, total recebem os valores da chamada, na ordem; o corpo recuado só executa quando ela for chamada
+def percentual(parte, total):
+    # testa: total == 0? Se for True, executa o bloco recuado abaixo
+    if total == 0:
+        # devolve 0.0 a quem chamou a função e encerra a função
+        return 0.0
+    # devolve round(parte / total * 100, 1) a quem chamou a função e encerra a função
+    return round(parte / total * 100, 1)
+
+# cria a função em_minutos; os parâmetros horas, minutos recebem os valores da chamada, na ordem; o corpo recuado só executa quando ela for chamada
+def em_minutos(horas, minutos):
+    # devolve horas * 60 + minutos a quem chamou a função e encerra a função
+    return horas * 60 + minutos
+
+# mostra na tela o resultado de percentual(3, 4)
+print(percentual(3, 4))
+# mostra na tela o resultado de percentual(9, 12)
+print(percentual(9, 12))
+# calcula em_minutos(7, 40) - em_minutos(6, 10) e guarda o resultado em intervalo
+intervalo = em_minutos(7, 40) - em_minutos(6, 10)
+# mostra na tela o texto entre aspas e o valor de intervalo
+print("Comunicação → perícia:", intervalo, "minutos")
+```
+
+</details>
+
+```python
+laudos = [
+    {"id": "LAU-CRIM-07/2026", "setor": "CRIM", "situacao": "concluído"},
+    {"id": "LAU-CRIM-08/2026", "setor": "CRIM", "situacao": "em andamento"},
+    {"id": "LAU-ML-03/2026", "setor": "ML", "situacao": "concluído"},
+    {"id": "LAU-PAP-02/2026", "setor": "PAP", "situacao": "concluído"},
+]
+flagrantes = [
+    {"id": "APF-0031/2026", "documentos_pendentes": 0},
+    {"id": "APF-0032/2026", "documentos_pendentes": 2},
+    {"id": "APF-0033/2026", "documentos_pendentes": 1},
+]
+
+def contar_por(lista, campo):
+    contagem = {}
+    for registro in lista:
+        valor = registro[campo]
+        contagem[valor] = contagem.get(valor, 0) + 1
+    return contagem
+
+def total_pendencias(lista):
+    total = 0
+    for registro in lista:
+        total = total + registro["documentos_pendentes"]
+    return total
+
+def situacao_documental(flagrante):
+    if flagrante["documentos_pendentes"] == 0:
+        return "completo"
+    else:
+        return "com pendências"
+
+print(contar_por(laudos, "situacao"))
+print(contar_por(laudos, "setor"))
+print("Pendências:", total_pendencias(flagrantes))
+for flagrante in flagrantes:
+    print(flagrante["id"], "→", situacao_documental(flagrante))
+```
+
+<details><summary><b>▶️ Resultado</b> (preveja antes de abrir)</summary>
+
+```text
+{'concluído': 3, 'em andamento': 1}
+{'CRIM': 2, 'ML': 1, 'PAP': 1}
+Pendências: 3
+APF-0031/2026 → completo
+APF-0032/2026 → com pendências
+APF-0033/2026 → com pendências
+```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: funções com repetição, decisão e reuso</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `def contar_por(lista, campo):` | contagem por categoria (capítulo 06) com nome: serve para **qualquer** lista e **qualquer** campo |
+| `return contagem` | alinhado com o `for`: devolve só **depois** de percorrer a lista toda |
+| `def total_pendencias(lista):` | acumulador (capítulo 03) dentro de uma função |
+| `def situacao_documental(flagrante):` | decisão (capítulo 02): cada caminho do `if` termina num `return` |
+| `contar_por(laudos, "setor")` | a **mesma** função respondendo a outra pergunta |
+
+💡 **Conceito:** funções guardam os **padrões** já vistos (contar, somar, decidir) com um nome claro. O programa principal fica curto e legível.
+
+⚠️ **Cuidado:** o recuo do `return` decide **quando** a função termina: dentro do `for`, na primeira volta.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# começa a lista laudos: os dicionários (um registro com campos em cada um) vêm nas linhas abaixo, até o ]
+laudos = [
+    {"id": "LAU-CRIM-07/2026", "setor": "CRIM", "situacao": "concluído"},
+    {"id": "LAU-CRIM-08/2026", "setor": "CRIM", "situacao": "em andamento"},
+    {"id": "LAU-ML-03/2026", "setor": "ML", "situacao": "concluído"},
+    {"id": "LAU-PAP-02/2026", "setor": "PAP", "situacao": "concluído"},
+]
+# começa a lista flagrantes: os dicionários (um registro com campos em cada um) vêm nas linhas abaixo, até o ]
+flagrantes = [
+    {"id": "APF-0031/2026", "documentos_pendentes": 0},
+    {"id": "APF-0032/2026", "documentos_pendentes": 2},
+    {"id": "APF-0033/2026", "documentos_pendentes": 1},
+]
+
+# cria a função contar_por; os parâmetros lista, campo recebem os valores da chamada, na ordem; o corpo recuado só executa quando ela for chamada
+def contar_por(lista, campo):
+    # cria o dicionário vazio contagem
+    contagem = {}
+    # repete para cada item de lista; a cada volta, o item atual se chama registro
+    for registro in lista:
+        # calcula registro[campo] e guarda o resultado em valor
+        valor = registro[campo]
+        # conta mais um em contagem[valor]: get devolve o valor atual (ou 0) e soma 1
+        contagem[valor] = contagem.get(valor, 0) + 1
+    # devolve contagem a quem chamou a função e encerra a função
+    return contagem
+
+# cria a função total_pendencias; o parâmetro lista recebe o valor da chamada; o corpo recuado só executa quando ela for chamada
+def total_pendencias(lista):
+    # total começa em 0, antes do laço: será um acumulador (soma valores)
+    total = 0
+    # repete para cada item de lista; a cada volta, o item atual se chama registro
+    for registro in lista:
+        # acumulador: soma registro["documentos_pendentes"] ao valor atual de total
+        total = total + registro["documentos_pendentes"]
+    # devolve total a quem chamou a função e encerra a função
+    return total
+
+# cria a função situacao_documental; o parâmetro flagrante recebe o valor da chamada; o corpo recuado só executa quando ela for chamada
+def situacao_documental(flagrante):
+    # testa: flagrante["documentos_pendentes"] == 0? Se for True, executa o bloco recuado abaixo
+    if flagrante["documentos_pendentes"] == 0:
+        # devolve "completo" a quem chamou a função e encerra a função
+        return "completo"
+    # senão: nenhum teste anterior foi verdadeiro
+    else:
+        # devolve "com pendências" a quem chamou a função e encerra a função
+        return "com pendências"
+
+# mostra na tela o resultado de contar_por(laudos, "situacao")
+print(contar_por(laudos, "situacao"))
+# mostra na tela o resultado de contar_por(laudos, "setor")
+print(contar_por(laudos, "setor"))
+# mostra na tela o texto entre aspas e o resultado de total_pendencias(flagrantes)
+print("Pendências:", total_pendencias(flagrantes))
+# repete para cada item de flagrantes; a cada volta, o item atual se chama flagrante
+for flagrante in flagrantes:
+    # mostra na tela o texto entre aspas; o campo "id" de flagrante e o resultado de situacao_documental(flagrante)
+    print(flagrante["id"], "→", situacao_documental(flagrante))
+```
+
+</details>
+
+```python
+assert percentual(3, 4) == 75.0
+assert percentual(0, 4) == 0.0
+assert percentual(1, 0) == 0.0
+assert em_minutos(6, 10) == 370
+assert contar_por([], "situacao") == {}
+assert contar_por(laudos, "setor") == {"CRIM": 2, "ML": 1, "PAP": 1}
+assert total_pendencias([]) == 0
+assert total_pendencias(flagrantes) == 3
+assert situacao_documental({"id": "X", "documentos_pendentes": 0}) == "completo"
+print("Todos os testes passaram.")
+```
+
+<details><summary><b>▶️ Resultado</b> (preveja antes de abrir)</summary>
+
+```text
+Todos os testes passaram.
+```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: testes com assert</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `assert percentual(3, 4) == 75.0` | caso comum: o valor é conhecido de antemão |
+| `assert percentual(1, 0) == 0.0` | caso **no limite**: total zero não pode quebrar a função |
+| `assert contar_por([], "situacao") == {}` | caso **vazio**: a função não pode quebrar sem registros |
+| `assert situacao_documental({...}) == "completo"` | caso **no limite**: exatamente zero pendências |
+| `print("Todos os testes passaram.")` | só é alcançado se **nenhum** `assert` falhar |
+
+💡 **Conceito:** `assert` é o **teste de mesa** automatizado: confere a função com respostas conhecidas antes de usá-la nos dados do caso.
+
+⚠️ **Cuidado:** passar nos testes mostra que a função faz o que foi pedido nesses casos; não garante que os **dados** estejam corretos nem substitui a conferência humana.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# teste: se percentual(3, 4) == 75.0 for falso, o programa para com AssertionError
+assert percentual(3, 4) == 75.0
+# teste: se percentual(0, 4) == 0.0 for falso, o programa para com AssertionError
+assert percentual(0, 4) == 0.0
+# teste: se percentual(1, 0) == 0.0 for falso, o programa para com AssertionError
+assert percentual(1, 0) == 0.0
+# teste: se em_minutos(6, 10) == 370 for falso, o programa para com AssertionError
+assert em_minutos(6, 10) == 370
+# teste: se contar_por([], "situacao") == {} for falso, o programa para com AssertionError
+assert contar_por([], "situacao") == {}
+# teste: se contar_por(laudos, "setor") == {"CRIM": 2, "ML": 1, "PAP": 1} for falso, o programa para com AssertionError
+assert contar_por(laudos, "setor") == {"CRIM": 2, "ML": 1, "PAP": 1}
+# teste: se total_pendencias([]) == 0 for falso, o programa para com AssertionError
+assert total_pendencias([]) == 0
+# teste: se total_pendencias(flagrantes) == 3 for falso, o programa para com AssertionError
+assert total_pendencias(flagrantes) == 3
+# teste: se situacao_documental({"id": "X", "documentos_pendentes": 0}) == "completo" for falso, o programa para com AssertionError
+assert situacao_documental({"id": "X", "documentos_pendentes": 0}) == "completo"
+# mostra um texto fixo
+print("Todos os testes passaram.")
+```
+
+</details>
+
+```python
+def relatorio_semanal(semana, laudos, flagrantes):
+    situacoes = contar_por(laudos, "situacao")
+    concluidos = situacoes.get("concluído", 0)
+    print("RELATÓRIO SEMANAL ·", semana, "· IP-0062/2026-DFLF (fictício)")
+    print("Laudos concluídos:", concluidos, "de", len(laudos), f"({percentual(concluidos, len(laudos))} %)")
+    print("Pendências documentais em flagrantes:", total_pendencias(flagrantes))
+    for flagrante in flagrantes:
+        if situacao_documental(flagrante) != "completo":
+            print("  conferir:", flagrante["id"])
+    print("Situação: investigação em andamento. Conclusões cabem às autoridades competentes.")
+
+relatorio_semanal("26/10/2026", laudos, flagrantes)
+```
+
+<details><summary><b>▶️ Resultado</b> (preveja antes de abrir)</summary>
+
+```text
+RELATÓRIO SEMANAL · 26/10/2026 · IP-0062/2026-DFLF (fictício)
+Laudos concluídos: 3 de 4 (75.0 %)
+Pendências documentais em flagrantes: 3
+  conferir: APF-0032/2026
+  conferir: APF-0033/2026
+Situação: investigação em andamento. Conclusões cabem às autoridades competentes.
+```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: uma função que chama as outras</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `def relatorio_semanal(semana, laudos, flagrantes):` | o algoritmo inteiro com um nome; recebe a semana e os dados |
+| `contar_por(laudos, "situacao")` | passo 1, reaproveitado |
+| `situacoes.get("concluído", 0)` | lê a contagem sem `KeyError` se ainda não houver concluídos |
+| `percentual(...)` · `total_pendencias(...)` | passos 2 e 3, reaproveitados |
+| função sem `return` | aqui é de propósito: o trabalho dela é **escrever** o relatório (devolve `None`) |
+
+💡 **Conceito:** cada passo do algoritmo vira uma função pequena e testada; a função principal só **combina** as peças.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# cria a função relatorio_semanal; os parâmetros semana, laudos, flagrantes recebem os valores da chamada, na ordem; o corpo recuado só executa quando ela for chamada
+def relatorio_semanal(semana, laudos, flagrantes):
+    # calcula contar_por(laudos, "situacao") e guarda o resultado em situacoes
+    situacoes = contar_por(laudos, "situacao")
+    # calcula situacoes.get("concluído", 0) e guarda o resultado em concluidos
+    concluidos = situacoes.get("concluído", 0)
+    # mostra na tela o texto entre aspas e o valor de semana
+    print("RELATÓRIO SEMANAL ·", semana, "· IP-0062/2026-DFLF (fictício)")
+    # mostra na tela o texto entre aspas; o valor de concluidos; quantos itens laudos tem e um texto formatado
+    print("Laudos concluídos:", concluidos, "de", len(laudos), f"({percentual(concluidos, len(laudos))} %)")
+    # mostra na tela o texto entre aspas e o resultado de total_pendencias(flagrantes)
+    print("Pendências documentais em flagrantes:", total_pendencias(flagrantes))
+    # repete para cada item de flagrantes; a cada volta, o item atual se chama flagrante
+    for flagrante in flagrantes:
+        # testa: situacao_documental(flagrante) != "completo"? Se for True, executa o bloco recuado abaixo
+        if situacao_documental(flagrante) != "completo":
+            # mostra na tela o texto entre aspas e o campo "id" de flagrante
+            print("  conferir:", flagrante["id"])
+    # mostra um texto fixo
+    print("Situação: investigação em andamento. Conclusões cabem às autoridades competentes.")
+
+relatorio_semanal("26/10/2026", laudos, flagrantes)
+```
+
+</details>
+
+```python
+laudos[1]["situacao"] = "concluído"
+flagrantes[1]["documentos_pendentes"] = 0
+relatorio_semanal("02/11/2026", laudos, flagrantes)
+```
+
+<details><summary><b>▶️ Resultado</b> (preveja antes de abrir)</summary>
+
+```text
+RELATÓRIO SEMANAL · 02/11/2026 · IP-0062/2026-DFLF (fictício)
+Laudos concluídos: 4 de 4 (100.0 %)
+Pendências documentais em flagrantes: 1
+  conferir: APF-0033/2026
+Situação: investigação em andamento. Conclusões cabem às autoridades competentes.
+```
+
+</details>
+
+<details><summary><b>📘 Aprenda sobre: mesmas funções, dados novos</b> (o que cada parte do código representa)</summary>
+
+| Trecho | O que representa |
+|---|---|
+| `laudos[1]["situacao"] = "concluído"` | atualiza o registro do LAU-CRIM-08 (lista de dicionários, capítulo 07) |
+| `flagrantes[1]["documentos_pendentes"] = 0` | o APF-0032/2026 recebeu os documentos |
+| `relatorio_semanal("02/11/2026", ...)` | a mesma função, chamada de novo com os dados atualizados |
+
+💡 **Conceito:** separar **funções** (o que fazer) de **dados** (sobre o quê) permite repetir o relatório toda semana sem tocar no código.
+
+</details>
+
+<details><summary><b>💬 Código comentado</b> (o mesmo código, com um comentário em cada linha)</summary>
+
+```python
+# altera (ou cria) o item laudos[1]["situacao"]
+laudos[1]["situacao"] = "concluído"
+# altera (ou cria) o item flagrantes[1]["documentos_pendentes"]
+flagrantes[1]["documentos_pendentes"] = 0
+relatorio_semanal("02/11/2026", laudos, flagrantes)
+```
+
+</details>
+
+| 🧾 Registros documentados | Hipóteses | Lacunas |
+|---|---|---|
+| relatório semanal gerado por funções testadas; em 02/11, 4 de 4 laudos concluídos e 1 pendência documental | — | PROC-005 e PROC-006 seguem pendentes |
+
+**🔗 Ponte com os dados:** funções são a unidade de **reuso** e de **teste**: bibliotecas de dados são coleções de funções, e testar com valores conhecidos é parte da **qualidade de dados**.
+
+---
+
 ## 🔗 Do dado à decisão: ponte com o MBA
 
 | Fundamento praticado | Cap. | Aplicação futura |
@@ -2907,6 +3317,7 @@ flowchart TD
 | Listas de dicionários | 07 | conjuntos de registros (JSON, tabelas) |
 | Leitura de erros | 08 | depuração e dados reais |
 | Integração e painel | 09 · 10 | Engenharia de Dados, Analytics e BI |
+| Funções e testes | 11 | reuso, bibliotecas de dados e qualidade |
 | Interpretação | todos | apoio à decisão (humana) |
 
 ```mermaid
@@ -2925,7 +3336,7 @@ flowchart LR
 - Nada aqui ensina vigilância, interceptação, acesso a dispositivos, planejamento tático ou rastreamento de pessoas.
 - A agenda do capítulo 05 é **pública e fictícia**; os relatórios digitais do capítulo 07 **já chegam prontos** e são sintéticos.
 - **Coincidência entre registros não comprova autoria, presença ou culpabilidade.**
-- Nenhuma descrição gráfica de violência. O conteúdo usa só o que foi visto no curso: sem funções próprias, classes, Pandas, NumPy, bancos de dados, APIs ou modelos de IA. Gráficos e tabelas formatadas ficam na célula de infraestrutura.
+- Nenhuma descrição gráfica de violência. O conteúdo usa só o que foi visto no curso: funções próprias só a partir do capítulo 11 (módulo 14); sem classes, Pandas, NumPy, bancos de dados, APIs ou modelos de IA. Gráficos e tabelas formatadas ficam na célula de infraestrutura.
 
 ## 🛠️ Para quem mantém o material
 

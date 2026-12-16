@@ -1,6 +1,6 @@
-# 🏋️ Exercícios da Parte 2: repetição, listas, tuplas e dicionários
+# 🏋️ Exercícios da Parte 2: repetição, listas, tuplas, dicionários e funções
 
-[🏠 Início](../README.md) · [← 13 Do português ao Python](../13-do-portugues-ao-python/README.md) · **Exercícios da Parte 2** · [Gabaritos](gabaritos/README.md#parte-2) · [Exercícios da Parte 1](README.md)
+[🏠 Início](../README.md) · [← 14 Funções](../14-funcoes/README.md) · **Exercícios da Parte 2** · [Gabaritos](gabaritos/README.md#parte-2) · [Exercícios da Parte 1](README.md)
 
 > **Preveja o resultado antes de executar.** Para os exercícios de repetição, faça o **teste de mesa** no papel.
 > Crie seus arquivos numa pasta própria (`mkdir -p ~/meus-exercicios`) e edite com `nano`. Todos os dados são fictícios.
@@ -28,6 +28,11 @@
 | P2-18 | Somar por material | 🟡 | [12](../12-dicionarios/README.md) |
 | P2-19 | Traduzir do português estruturado | 🟡 | [13](../13-do-portugues-ao-python/README.md) |
 | P2-20 | Corrigir quatro erros | 🔴 | [13](../13-do-portugues-ao-python/README.md) |
+| P2-21 | Função que converte em minutos | 🟢 | [14](../14-funcoes/README.md) |
+| P2-22 | Função com decisão: situação do prazo | 🟢 | [14](../14-funcoes/README.md) |
+| P2-23 | Função com repetição: o maior valor | 🟡 | [14](../14-funcoes/README.md) |
+| P2-24 | Função que devolve uma contagem | 🟡 | [14](../14-funcoes/README.md) |
+| P2-25 | Corrigir duas funções | 🔴 | [14](../14-funcoes/README.md) |
 
 ---
 
@@ -168,6 +173,53 @@ print("Média:", total / len(Lista))
 ```
 
 > 💡 Repare que o Python só mostra **um erro de cada vez**: depois de corrigir um, o próximo aparece.
+
+---
+
+## 🧩 Funções (módulo 14)
+
+> Em cada exercício, termine com **testes `assert`** usando valores que você já sabe a resposta, incluindo o caso **no limite**.
+
+### P2-21 · Função que converte em minutos 🟢
+Crie `em_minutos(horas, minutos)` que **devolve** (com `return`) o total em minutos. Mostre `em_minutos(1, 30)` e o intervalo entre 06:10 e 07:40 usando a função duas vezes. Teste: `assert em_minutos(1, 30) == 90`.
+
+### P2-22 · Função com decisão: situação do prazo 🟢
+Crie `situacao_prazo(dias_decorridos, prazo)` que devolve `"no prazo"` ou `"vencido"`. O último dia (`dias_decorridos == prazo`) ainda está no prazo. Escreva três `assert`: antes, **exatamente no** e depois do limite.
+
+### P2-23 · Função com repetição: o maior valor 🟡
+Crie `maior(numeros)` **sem usar `max()`**. Teste com `[42, 35, 58, 27]` e com `[-5, -1, -8]`. Por que o resultado inicial não pode ser `0`?
+
+### P2-24 · Função que devolve uma contagem 🟡
+Crie `contar(itens)` que **devolve um dicionário** item → quantidade (módulo 12). Use com a lista abaixo e mostre um item por linha. Teste também `contar([]) == {}`.
+
+```python
+situacoes = ["aberto", "concluído", "aberto", "em análise", "aberto"]
+```
+
+### P2-25 · Corrigir duas funções 🔴
+O programa abaixo tem **dois erros de função**. Execute, observe a saída e a última linha do erro, corrija **um por vez** e confirme com os `assert` do final. Resultado correto: `Soma: 28`, `Média: 7.0`, `Média + 1: 8.0`.
+
+```python
+def soma(numeros):
+    total = 0
+    for numero in numeros:
+        total = total + numero
+        return total
+
+def media(numeros):
+    print(soma(numeros) / len(numeros))
+
+horas = [4, 8, 6, 10]
+print("Soma:", soma(horas))
+print("Média:", media(horas))
+print("Média + 1:", media(horas) + 1)
+
+assert soma(horas) == 28
+assert media(horas) == 7.0
+print("Testes ok.")
+```
+
+> 💡 Um dos erros **não** gera mensagem: a soma sai errada em silêncio. É para isso que servem os testes.
 
 ---
 

@@ -131,6 +131,20 @@ def _explicar(s, form):
     m = re.match(r"^(\w+)\.append\((.+)\)$", s)
     if m:
         return f"inclui {m.group(2)} no fim da lista {m.group(1)}"
+    m = re.match(r"^def (\w+)\((.*)\):$", s)
+    if m:
+        ps = m.group(2)
+        if not ps:
+            return f"cria a função {m.group(1)}, sem parâmetros; o corpo recuado só executa quando ela for chamada"
+        if "," in ps:
+            return f"cria a função {m.group(1)}; os parâmetros {ps} recebem os valores da chamada, na ordem; o corpo recuado só executa quando ela for chamada"
+        return f"cria a função {m.group(1)}; o parâmetro {ps} recebe o valor da chamada; o corpo recuado só executa quando ela for chamada"
+    m = re.match(r"^return (.+)$", s)
+    if m:
+        return f"devolve {m.group(1)} a quem chamou a função e encerra a função"
+    m = re.match(r"^assert (.+)$", s)
+    if m:
+        return f"teste: se {m.group(1)} for falso, o programa para com AssertionError"
     if s.startswith("print(") and s.endswith(")"):
         return _print(s[6:-1])
     return None

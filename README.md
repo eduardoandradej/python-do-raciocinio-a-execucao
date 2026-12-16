@@ -38,9 +38,9 @@ O curso tem **duas partes**. Clique no título de cada uma para abrir a página 
 
 **▶ [Começar a Parte 1](00-boas-vindas/README.md)** · [📖 Página da Parte 1](PARTE_1.md) · [🏋️ Exercícios](exercicios/README.md)
 
-### [🟩 Parte 2 · Repetição e estruturas de dados](PARTE_2.md)
+### [🟩 Parte 2 · Repetição, estruturas de dados e funções](PARTE_2.md)
 
-<sub>módulos 09–13</sub>
+<sub>módulos 09–14</sub>
 
 | Módulo | Assuntos |
 |---|---|
@@ -49,14 +49,15 @@ O curso tem **duas partes**. Clique no título de cada uma para abrir a página 
 | [**11 · Tuplas**](11-tuplas/README.md) | imutabilidade, desempacotar, lista de tuplas |
 | [**12 · Dicionários**](12-dicionarios/README.md) | chave e valor, `in`, `get`, percorrer, contar, somar por categoria |
 | [**13 · Do português ao Python**](13-do-portugues-ao-python/README.md) | tradução lado a lado, `input()` é texto, maiúsculas, mensagens de erro |
+| [**14 · Funções**](14-funcoes/README.md) | `def`, parâmetros, `return`, `print` × `return`, escopo, cada passo uma função, `assert` |
 
 **▶ [Começar a Parte 2](09-repeticao/README.md)** · [📖 Página da Parte 2](PARTE_2.md) · [🏋️ Exercícios](exercicios/PARTE_2.md)
 
 ### [🕵️ Laboratório virtual · Caso Lago Feio](colab/README.md)
 
-<sub>Google Colab · capítulos 00–10 · sem instalar nada</sub>
+<sub>Google Colab · capítulos 00–11 · sem instalar nada</sub>
 
-Uma só história fictícia acompanha o curso inteiro: a morte do Prefeito X, no município fictício de Lago Feio, contada pelos registros das equipes. Cada capítulo continua o anterior e pratica o conceito do módulo correspondente (variáveis → condicionais → repetição → listas → tuplas → dicionários → integração), com formulários, previsões e verificação automática.
+Uma só história fictícia acompanha o curso inteiro: a morte do Prefeito X, no município fictício de Lago Feio, contada pelos registros das equipes. Cada capítulo continua o anterior e pratica o conceito do módulo correspondente (variáveis → condicionais → repetição → listas → tuplas → dicionários → integração → funções), com formulários, previsões e verificação automática.
 
 **▶ [Ler a história e abrir os capítulos](colab/README.md)** · [🔑 Gabarito](colab/GABARITO.md)
 

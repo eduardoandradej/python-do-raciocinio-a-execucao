@@ -184,6 +184,26 @@ print(resultado)
 - 🔮 **Previsão 1:** `3`
 - 🔮 **Previsão 2:** `75.0`
 
+## Capítulo 11 · Cada passo, uma função
+
+[▶️ abrir no Colab](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/11_cada_passo_uma_funcao.ipynb)
+
+- 🔮 **Previsão 1:** `75.0`
+- 🔮 **Previsão 2:** `3`
+
+**🛠️ Construção 1.** 3 de 4 concluídos: 75,0. A função reaproveita contar_por e percentual, já testadas.
+
+```python
+teste = [{"situacao": "concluído"}, {"situacao": "em andamento"}, {"situacao": "concluído"}, {"situacao": "concluído"}]
+
+def percentual_concluido(lista):
+    concluidos = contar_por(lista, "situacao").get("concluído", 0)
+    return percentual(concluidos, len(lista))
+
+resultado = percentual_concluido(teste)
+print(resultado)
+```
+
 ## Desafio integrador
 
 Gabarito comentado em notebook: [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/eduardoandradej/python-do-raciocinio-a-execucao/blob/main/colab/gabarito_desafio_integrador.ipynb)

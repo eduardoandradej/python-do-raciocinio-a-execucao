@@ -2,7 +2,7 @@
 
 [🏠 Início](../README.md) · [🟩 Parte 2](../PARTE_2.md) · [← 08 Próximos passos](../08-proximos-passos/README.md) · **09 Repetição** · [10 Listas →](../10-listas/README.md) · [🕵️ Colab: cap. 03](../colab/README.md#capítulo-03--o-atendimento-ao-local)
 
-`🟩⬜⬜⬜⬜ Parte 2 · módulo 09 de 13` · ⭐ **núcleo da Parte 2**
+`🟩⬜⬜⬜⬜⬜ Parte 2 · módulo 09 de 14` · ⭐ **núcleo da Parte 2**
 
 </div>
 
@@ -18,7 +18,7 @@ Na Parte 1 o programa andava **em linha reta**, e o `if` (módulo 05) criou **bi
 
 ```mermaid
 flowchart LR
-    A["Parte 1<br/>sequência<br/>e decisão"] --> B["09<br/>repetição"]:::agora --> C["10<br/>listas"] --> D["11<br/>tuplas"] --> E["12<br/>dicionários"] --> F["13<br/>português<br/>→ Python"]
+    A["Parte 1<br/>sequência<br/>e decisão"] --> B["09<br/>repetição"]:::agora --> C["10<br/>listas"] --> D["11<br/>tuplas"] --> E["12<br/>dicionários"] --> F["13<br/>português<br/>→ Python"] --> G["14<br/>funções"]
     classDef agora fill:#F2B705,stroke:#0F2A4A,color:#0F172A
 ```
 

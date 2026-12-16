@@ -90,4 +90,15 @@ resultado = round(total / len(esperas), 1)
 print(resultado)''', "90 / 5 = 18,0."),
     ],
     B + "10_do_dado_ao_conhecimento.ipynb": [("P", "3"), ("P", "75.0")],
+    B + "11_cada_passo_uma_funcao.ipynb": [
+        ("P", "75.0"), ("P", "3"),
+        ("C", '''teste = [{"situacao": "concluído"}, {"situacao": "em andamento"}, {"situacao": "concluído"}, {"situacao": "concluído"}]
+
+def percentual_concluido(lista):
+    concluidos = contar_por(lista, "situacao").get("concluído", 0)
+    return percentual(concluidos, len(lista))
+
+resultado = percentual_concluido(teste)
+print(resultado)''', "3 de 4 concluídos: 75,0. A função reaproveita contar_por e percentual, já testadas."),
+    ],
 }

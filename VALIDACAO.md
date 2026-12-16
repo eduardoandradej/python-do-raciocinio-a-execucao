@@ -38,6 +38,19 @@ Registro do que foi **efetivamente testado** e do que **depende de conferência*
 | Desafios "Qual é a saída?" e "Quantas voltas?" | executados | respostas conferem |
 | Ilustrações novas | 13 SVGs gerados por script, renderizados em PNG sobre fundo escuro e inspecionados; os textos de código e o traceback desenhados conferem com os scripts | legíveis; 1 SVG inválido (`<` sem escape) e 3 desalinhamentos corrigidos |
 | Links, imagens e âncoras | mesmo verificador da Parte 1, em todos os `.md` | 424 verificados, 0 quebrados; 54 SVGs válidos, 0 órfãos |
+
+### Módulo 14 · Funções (acréscimo à Parte 2)
+
+| Verificação | Como | Resultado |
+|---|---|---|
+| Execução dos scripts | `bash ambiente/testar_exemplos.sh`: 10 scripts de `14-funcoes/` e 5 gabaritos `p2_21` a `p2_25` | todos sem erro |
+| Código e saída no README = arquivo e execução real | comparação automática bloco a bloco (o 09 omite no README só o comentário inicial com o algoritmo, que aparece como fluxograma) | 10/10 saídas idênticas |
+| Versões do Python | mesmos scripts em **3.11, 3.12 e 3.13** | saídas idênticas nas três |
+| Mensagens de erro citadas | tabela de erros comuns, exercício P2-25 (duas execuções com erro) e "Qual é a saída?" | idênticas em 3.11, 3.12 e 3.13 |
+| Alterações ao vivo sugeridas | `print(a + 1)` (`TypeError` com `NoneType`); `print(total)` fora da função (`NameError`); `>` no lugar de `>=` (`AssertionError` no teste de fronteira) | conforme o texto |
+| Ilustração `anatomia-da-funcao.svg` | XML válido, `<title>`/`<desc>`, fundo próprio; renderizada e conferida | legível |
+| Links e âncoras | verificador em todos os `.md` (30 arquivos, 571 links) | 0 quebrados; 55 SVGs, 0 órfãos |
+| Uso em sala com participantes | — | ❌ **não testado** |
 | Mermaid | 18 blocos no total (6 novos) analisados e renderizados com Mermaid 11 | 0 erros |
 | Dados sensíveis e codificação | mesma busca da Parte 1 nos arquivos novos | nenhum dado real; UTF-8, LF |
 
@@ -60,8 +73,8 @@ bash ambiente/testar_exemplos.sh
 
 | Verificação | Resultado |
 |---|---|
-| 12 notebooks executados em kernel limpo, com gabarito e com parâmetros extremos | ✅ detalhes em [colab/VALIDACAO.md](colab/VALIDACAO.md) |
-| Links dos 14 módulos, das páginas das partes e desta página para os capítulos | ✅ verificados |
+| 13 notebooks executados em kernel limpo, com gabarito e com parâmetros extremos | ✅ detalhes em [colab/VALIDACAO.md](colab/VALIDACAO.md) |
+| Links dos 15 módulos, das páginas das partes e desta página para os capítulos | ✅ verificados |
 | História trocada para o Caso Lago Feio (ficcional): nenhuma menção ao caso anterior em notebooks, páginas, módulos e SVGs; saídas e gabaritos regenerados e conferidos | ✅ |
 | Execução no Google Colab real | ❌ **não testada** |
 

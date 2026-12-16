@@ -22,7 +22,8 @@ def mods_links(mods):
     return " · ".join(f"[{m} · {NOMES_MOD[m]}](../{p}/README.md)" for m, p in mods)
 
 def ancora(i):
-    return f"#capítulo-{i:02d}--" + CAPS[i][1].lower().replace(" ", "-")
+    import re   # como o GitHub: minúsculas, sem pontuação, espaço vira hífen
+    return f"#capítulo-{i:02d}--" + re.sub(r"[^\w\- ]", "", CAPS[i][1].lower()).replace(" ", "-")
 
 p = []
 mapa = "\n".join(f"| [{i:02d}]({ancora(i)}) | {c[1]} | {c[2]} | {mods_links(c[3])} | [![Open in Colab]({BADGE})]({URL(c[0])}) |" for i, c in enumerate(CAPS))
@@ -48,7 +49,7 @@ A cada capítulo a história avança **e** um novo conceito de Python aparece, e
 
 > A história **não** termina com a solução do caso. Termina com você sabendo organizar, processar, relacionar e interpretar informações com Python.
 
-![Percurso da trilha: onze capítulos, cada um com o conceito de Python e o módulo do GitHub correspondentes](assets/percurso-da-trilha.svg)
+![Percurso da trilha: doze capítulos, cada um com o conceito de Python e o módulo do GitHub correspondentes](assets/percurso-da-trilha.svg)
 
 ## 🗺️ A trilha
 
@@ -152,6 +153,7 @@ p.append(f"""
 | Listas de dicionários | 07 | conjuntos de registros (JSON, tabelas) |
 | Leitura de erros | 08 | depuração e dados reais |
 | Integração e painel | 09 · 10 | Engenharia de Dados, Analytics e BI |
+| Funções e testes | 11 | reuso, bibliotecas de dados e qualidade |
 | Interpretação | todos | apoio à decisão (humana) |
 
 ```mermaid
@@ -170,7 +172,7 @@ flowchart LR
 - Nada aqui ensina vigilância, interceptação, acesso a dispositivos, planejamento tático ou rastreamento de pessoas.
 - A agenda do capítulo 05 é **pública e fictícia**; os relatórios digitais do capítulo 07 **já chegam prontos** e são sintéticos.
 - **Coincidência entre registros não comprova autoria, presença ou culpabilidade.**
-- Nenhuma descrição gráfica de violência. O conteúdo usa só o que foi visto no curso: sem funções próprias, classes, Pandas, NumPy, bancos de dados, APIs ou modelos de IA. Gráficos e tabelas formatadas ficam na célula de infraestrutura.
+- Nenhuma descrição gráfica de violência. O conteúdo usa só o que foi visto no curso: funções próprias só a partir do capítulo 11 (módulo 14); sem classes, Pandas, NumPy, bancos de dados, APIs ou modelos de IA. Gráficos e tabelas formatadas ficam na célula de infraestrutura.
 
 ## 🛠️ Para quem mantém o material
 

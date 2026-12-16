@@ -34,7 +34,7 @@ com_entrada="09-repeticao/05_repetir_ate_zero.py 09-repeticao/06_contador_e_acum
 exercicios/gabaritos/p2_05_media_sentinela.py exercicios/gabaritos/p2_06_tabuada.py \
 exercicios/gabaritos/p2_12_ler_para_lista.py exercicios/gabaritos/p2_19_traducao.py"
 
-for arquivo in 09-*/*.py 10-*/*.py 11-*/*.py 12-*/*.py 13-*/*.py exercicios/gabaritos/p2_*.py; do
+for arquivo in 09-*/*.py 10-*/*.py 11-*/*.py 12-*/*.py 13-*/*.py 14-*/*.py exercicios/gabaritos/p2_*.py; do
     case " $com_entrada " in *" $arquivo "*) continue ;; esac
     rodar "$arquivo"
 done
